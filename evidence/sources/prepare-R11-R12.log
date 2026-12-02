@@ -1,0 +1,44 @@
+
+7-Zip (z) 26.06 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+ 64-bit arm_v:8.5-A locale=en_US.UTF-8 Threads:10 OPEN_MAX:1048575, ASM
+
+Scanning the drive for archives:
+1 file, 1029175224 bytes (982 MiB)
+
+Extracting archive: /Users/panic/Downloads/R11.7z
+--
+Path = /Users/panic/Downloads/R11.7z
+Type = 7z
+Physical Size = 1029175224
+Headers Size = 4024
+Method = LZMA2:16
+Solid = -
+Blocks = 303
+
+Everything is Ok
+
+Files: 20
+Size:       160896312
+Compressed: 1029175224
+
+7-Zip (z) 26.06 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+ 64-bit arm_v:8.5-A locale=en_US.UTF-8 Threads:10 OPEN_MAX:1048575, ASM
+
+Scanning the drive for archives:
+1 file, 1033802251 bytes (986 MiB)
+
+Extracting archive: /Users/panic/Downloads/R12.7z
+--
+Path = /Users/panic/Downloads/R12.7z
+Type = 7z
+Physical Size = 1033802251
+Headers Size = 3995
+Method = LZMA2:16
+Solid = -
+Blocks = 303
+
+Everything is Ok
+
+Files: 20
+Size:       160899824
+Compressed: 1033802251

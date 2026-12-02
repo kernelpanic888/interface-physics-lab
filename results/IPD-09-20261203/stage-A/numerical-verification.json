@@ -1,0 +1,86 @@
+[
+  {
+    "network": "R11",
+    "ridge": 0,
+    "svd_max_prediction_difference": 0.0,
+    "gram_mse_max_difference": 1.0298944856657055e-14
+  },
+  {
+    "network": "R11",
+    "ridge": 1e-06,
+    "svd_max_prediction_difference": 1.3089529460330596e-12,
+    "gram_mse_max_difference": 1.0210799220033984e-14
+  },
+  {
+    "network": "R11",
+    "ridge": 0.0001,
+    "svd_max_prediction_difference": 1.2609913113692528e-12,
+    "gram_mse_max_difference": 1.0331145661179875e-14
+  },
+  {
+    "network": "R11",
+    "ridge": 0.001,
+    "svd_max_prediction_difference": 7.125411372044255e-13,
+    "gram_mse_max_difference": 1.2606235499923457e-14
+  },
+  {
+    "network": "R11",
+    "ridge": 0.01,
+    "svd_max_prediction_difference": 1.9245716131877089e-13,
+    "gram_mse_max_difference": 1.1671219546371958e-14
+  },
+  {
+    "network": "R11",
+    "ridge": 0.1,
+    "svd_max_prediction_difference": 2.708944180085382e-14,
+    "gram_mse_max_difference": 1.1546319456101628e-14
+  },
+  {
+    "network": "R11",
+    "ridge": 1.0,
+    "svd_max_prediction_difference": 6.8833827526759706e-15,
+    "gram_mse_max_difference": 1.1324274851176597e-14
+  },
+  {
+    "network": "R12",
+    "ridge": 0,
+    "svd_max_prediction_difference": 0.0,
+    "gram_mse_max_difference": 1.1370407653615855e-14
+  },
+  {
+    "network": "R12",
+    "ridge": 1e-06,
+    "svd_max_prediction_difference": 1.1528451804299067e-12,
+    "gram_mse_max_difference": 1.113258790708116e-14
+  },
+  {
+    "network": "R12",
+    "ridge": 0.0001,
+    "svd_max_prediction_difference": 1.088202444821107e-12,
+    "gram_mse_max_difference": 1.2862432473281782e-14
+  },
+  {
+    "network": "R12",
+    "ridge": 0.001,
+    "svd_max_prediction_difference": 6.911277106169678e-13,
+    "gram_mse_max_difference": 1.0783149546889081e-14
+  },
+  {
+    "network": "R12",
+    "ridge": 0.01,
+    "svd_max_prediction_difference": 1.1790568521519162e-13,
+    "gram_mse_max_difference": 1.1214987272190058e-14
+  },
+  {
+    "network": "R12",
+    "ridge": 0.1,
+    "svd_max_prediction_difference": 1.7930101847696278e-14,
+    "gram_mse_max_difference": 9.547918011776346e-15
+  },
+  {
+    "network": "R12",
+    "ridge": 1.0,
+    "svd_max_prediction_difference": 5.551115123125783e-15,
+    "gram_mse_max_difference": 9.769962616701378e-15
+  }
+]

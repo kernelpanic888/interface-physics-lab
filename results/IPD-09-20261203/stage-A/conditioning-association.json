@@ -1,0 +1,72 @@
+[
+  {
+    "network": "R11",
+    "ridge": 0,
+    "spearman_condition_D": -0.04242424242424241
+  },
+  {
+    "network": "R11",
+    "ridge": 1e-06,
+    "spearman_condition_D": -0.23636363636363633
+  },
+  {
+    "network": "R11",
+    "ridge": 0.0001,
+    "spearman_condition_D": 0.04242424242424241
+  },
+  {
+    "network": "R11",
+    "ridge": 0.001,
+    "spearman_condition_D": 0.24848484848484845
+  },
+  {
+    "network": "R11",
+    "ridge": 0.01,
+    "spearman_condition_D": 0.09090909090909088
+  },
+  {
+    "network": "R11",
+    "ridge": 0.1,
+    "spearman_condition_D": -0.05454545454545454
+  },
+  {
+    "network": "R11",
+    "ridge": 1.0,
+    "spearman_condition_D": -0.06666666666666665
+  },
+  {
+    "network": "R12",
+    "ridge": 0,
+    "spearman_condition_D": -0.2121212121212121
+  },
+  {
+    "network": "R12",
+    "ridge": 1e-06,
+    "spearman_condition_D": -0.2121212121212121
+  },
+  {
+    "network": "R12",
+    "ridge": 0.0001,
+    "spearman_condition_D": 0.006060606060606061
+  },
+  {
+    "network": "R12",
+    "ridge": 0.001,
+    "spearman_condition_D": 0.38181818181818183
+  },
+  {
+    "network": "R12",
+    "ridge": 0.01,
+    "spearman_condition_D": -0.2121212121212121
+  },
+  {
+    "network": "R12",
+    "ridge": 0.1,
+    "spearman_condition_D": -0.22424242424242422
+  },
+  {
+    "network": "R12",
+    "ridge": 1.0,
+    "spearman_condition_D": -0.28484848484848485
+  }
+]
