@@ -29,6 +29,38 @@ def validate_adjacency(a, n=28):
         raise ValueError("Both edge and nonedge classes required")
     return a.astype(int)
 
+def decode_topology(raw, n=28):
+    """Decode a symmetric matrix or a complete-coverage undirected edge list.
+
+    The base is inferred only from the actual node labels, never from prediction
+    scores. Return the adjacency and input encoding metadata.
+    """
+    raw = np.asarray(raw)
+    if raw.shape == (n, n):
+        return validate_adjacency(raw, n), {"format": "adjacency_matrix", "node_id_base": None}
+    if raw.ndim != 2 or raw.shape[1] != 2 or len(raw) == 0:
+        raise ValueError(f"Expected {n}x{n} matrix or two-column edge list; got {raw.shape}")
+    if not np.isfinite(raw).all() or not np.equal(raw, np.floor(raw)).all():
+        raise ValueError("Edge list must contain finite integer node labels")
+    labels = set(raw.ravel().tolist())
+    if labels == set(range(n)):
+        base = 0
+    elif labels == set(range(1, n+1)):
+        base = 1
+    else:
+        raise ValueError("Cannot establish a complete 0-based or 1-based node range; inspect source labels")
+    edges = raw.astype(int) - base
+    if np.any(edges[:, 0] == edges[:, 1]):
+        raise ValueError("Self-loop in undirected physical edge list")
+    canonical = np.sort(edges, axis=1)
+    if len(np.unique(canonical, axis=0)) != len(edges):
+        raise ValueError("Repeated undirected edge (including reversed duplicates)")
+    adjacency = np.zeros((n, n), dtype=int)
+    i, j = edges.T
+    adjacency[i, j] = adjacency[j, i] = 1
+    return validate_adjacency(adjacency, n), {"format": "undirected_edge_list", "node_id_base": base}
+
+
 def prediction_scores(train, test):
     """Directed score [target,source], then symmetric scores. No truth input."""
     n=train.shape[1]
@@ -107,7 +139,10 @@ def main():
     if not a.mapping_note.strip():
         p.error("Mapping evidence or explicit assumption required")
     truth_file=unique(a.structure,"Net_"+a.network[1:]+".dat")
-    truth=validate_adjacency(np.loadtxt(truth_file,delimiter=a.structure_delimiter))
+    truth, encoding = decode_topology(np.loadtxt(truth_file, delimiter=a.structure_delimiter))
+    if truth.sum() != 84 or np.any(truth.sum(axis=1) == 0):
+        raise ValueError("Expected 42 undirected edges and no isolated nodes in this dataset")
+    print(f"Physical topology: {encoding}; 28 nodes, 42 edges", flush=True)
     tri=np.triu_indices(28,1)
     y=truth[tri]
     if a.out.exists() and any(a.out.iterdir()):
@@ -151,6 +186,7 @@ def main():
     passed=primary["conditional"]["auc"]>=.8 and primary["conditional"]["ap"]>max(primary["correlation"]["ap"],primary["pairwise"]["ap"])
     meta=dict(dataset="10.5281/zenodo.3521009",network=a.network,indices=INDICES,primary_index=20,
               primary_pass=bool(passed),physical_edges=int(y.sum()),candidate_pairs=len(y),
+              topology_encoding=encoding,
               train_repeat=1,test_repeat=3,lag=2,ridge=RIDGE,mapping_note=a.mapping_note,
               git_commit=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),
               numpy=np.__version__,sha256=hashes,metrics=metrics,

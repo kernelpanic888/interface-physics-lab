@@ -1,6 +1,6 @@
 import unittest
 import numpy as np
-from src.topology import prediction_scores,validate_adjacency,ranking_metrics
+from src.topology import prediction_scores,validate_adjacency,ranking_metrics,decode_topology
 
 class TopologyTests(unittest.TestCase):
     def test_adjacency(self):
@@ -8,6 +8,24 @@ class TopologyTests(unittest.TestCase):
         np.testing.assert_array_equal(validate_adjacency(a,3),a)
         with self.assertRaises(ValueError):
             validate_adjacency(a+np.eye(3),3)
+    def test_edge_list_bases(self):
+        edges=np.array([[0,1],[1,2]])
+        expected=np.array([[0,1,0],[1,0,1],[0,1,0]])
+        for base in (0,1):
+            matrix,meta=decode_topology(edges+base,3)
+            np.testing.assert_array_equal(matrix,expected)
+            self.assertEqual(meta["node_id_base"],base)
+        matrix,meta=decode_topology(expected,3)
+        np.testing.assert_array_equal(matrix,expected)
+        self.assertEqual(meta["format"],"adjacency_matrix")
+
+    def test_invalid_edge_lists(self):
+        for edges in ([[0,1],[1,2],[1,0]], [[0,0],[0,1],[1,2]],
+                      [[0,1.5],[1,2]], [[0,1],[1,3]], [[0,1],[1,1]]):
+            with self.subTest(edges=edges):
+                with self.assertRaises(ValueError):
+                    decode_topology(np.asarray(edges),3)
+
     def test_metrics_and_ties(self):
         y=np.array([1,0,1,0])
         self.assertAlmostEqual(ranking_metrics(y,np.ones(4))["precision_at_true_k"],.5)
