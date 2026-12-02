@@ -1,0 +1,7 @@
+{
+  "coverage_pass": true,
+  "metrics_rows": 240,
+  "numerical_verification_pass": true,
+  "canonical_replay_max_error": null,
+  "input_hash_replay": null
+}

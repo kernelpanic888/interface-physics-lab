@@ -1,0 +1,13 @@
+{
+  "html_parsed": true,
+  "unique_ids": 49,
+  "bilingual_elements": 341,
+  "inline_svg": 17,
+  "anchors_pass": true,
+  "original_v010_preserved": true,
+  "reader_sha256": "27df557d7054f87e96efb93f4e86e65841fd0ff165c1bbf0a7c8d4cb0f968b74",
+  "browser_ru_en_pass": true,
+  "browser_svg_tables_visually_inspected": true,
+  "browser_console_errors": [],
+  "viewport_note": "Observed browser approximately786 CSSpx wide; no separate390px test"
+}

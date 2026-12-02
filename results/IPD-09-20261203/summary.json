@@ -1,0 +1,30 @@
+{
+  "stage-A": {
+    "primary_contrasts_passed": 4,
+    "primary_total": 4,
+    "primary_pass": true,
+    "ridge_contrasts_passed": 27,
+    "ridge_total": 28,
+    "all_methods_contrasts_passed": 39,
+    "all_methods_total": 48,
+    "robustness_pass": false,
+    "unregularized_condition_min": 2786.261511592867,
+    "unregularized_condition_max": 234145808.3050129,
+    "max_svd_prediction_difference": 1.3089529460330596e-12,
+    "max_gram_mse_difference": 1.2862432473281782e-14
+  },
+  "stage-B": {
+    "primary_contrasts_passed": 4,
+    "primary_total": 4,
+    "primary_pass": true,
+    "ridge_contrasts_passed": 27,
+    "ridge_total": 28,
+    "all_methods_contrasts_passed": 39,
+    "all_methods_total": 48,
+    "robustness_pass": false,
+    "unregularized_condition_min": 3227.1280418658457,
+    "unregularized_condition_max": 197942716.3189532,
+    "max_svd_prediction_difference": 4.189204538818103e-12,
+    "max_gram_mse_difference": 1.5431666361420682e-14
+  }
+}

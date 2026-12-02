@@ -5,7 +5,43 @@
   "metrics_rows": 1212,
   "pairs_rows": 458136,
   "recomputed_local_D_groups": 1212,
+  "recomputed_local_edge_rows": 50904,
+  "global_auc_ap_precision_pass": true,
   "decisions": {
+    "conditional": {
+      "R11": {
+        "weak": 0.7141374164602392,
+        "middle": 0.4965208489325214,
+        "strong": 0.659354001891976,
+        "weak_minus_middle": 0.2176165675277178,
+        "strong_minus_middle": 0.1628331529594546,
+        "weak_above_middle": true,
+        "strong_above_middle": true,
+        "passed": true,
+        "anchor_weak_minus_middle": 0.14399181973156083,
+        "anchor_strong_minus_middle": 0.16931428241268554,
+        "descriptive_min_D": 0.40814423865894445,
+        "descriptive_min_indices": [
+          19
+        ]
+      },
+      "R12": {
+        "weak": 0.7813086635958394,
+        "middle": 0.4843058147872293,
+        "strong": 0.6321476261049788,
+        "weak_minus_middle": 0.2970028488086101,
+        "strong_minus_middle": 0.14784181131774948,
+        "weak_above_middle": true,
+        "strong_above_middle": true,
+        "passed": true,
+        "anchor_weak_minus_middle": 0.22934478610893916,
+        "anchor_strong_minus_middle": 0.10198455758723912,
+        "descriptive_min_D": 0.39215446067406523,
+        "descriptive_min_indices": [
+          23
+        ]
+      }
+    },
     "conditional_lag1": {
       "R11": {
         "weak": 0.8467467099994069,
@@ -105,40 +141,6 @@
         "descriptive_min_D": 0.5104640503962418,
         "descriptive_min_indices": [
           12
-        ]
-      }
-    },
-    "conditional": {
-      "R11": {
-        "weak": 0.7141374164602392,
-        "middle": 0.4965208489325214,
-        "strong": 0.659354001891976,
-        "weak_minus_middle": 0.2176165675277178,
-        "strong_minus_middle": 0.1628331529594546,
-        "weak_above_middle": true,
-        "strong_above_middle": true,
-        "passed": true,
-        "anchor_weak_minus_middle": 0.14399181973156083,
-        "anchor_strong_minus_middle": 0.16931428241268554,
-        "descriptive_min_D": 0.40814423865894445,
-        "descriptive_min_indices": [
-          19
-        ]
-      },
-      "R12": {
-        "weak": 0.7813086635958394,
-        "middle": 0.4843058147872293,
-        "strong": 0.6321476261049788,
-        "weak_minus_middle": 0.2970028488086101,
-        "strong_minus_middle": 0.14784181131774948,
-        "weak_above_middle": true,
-        "strong_above_middle": true,
-        "passed": true,
-        "anchor_weak_minus_middle": 0.22934478610893916,
-        "anchor_strong_minus_middle": 0.10198455758723912,
-        "descriptive_min_D": 0.39215446067406523,
-        "descriptive_min_indices": [
-          23
         ]
       }
     },

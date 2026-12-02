@@ -20,3 +20,5 @@ Only in-search-of-interface-physics-v0.10.html located in Downloads and searched
 
 ## Claim boundary
 Source describes simultaneous structure and 28 node-voltage columns. Explicit column-number to graph-node-ID table not found in inspected source. Identity ordering remains an assumption. No causal mechanism, universal law, calibrated physical coefficient or independent apparatus replication established. The prior broad wording “confirmed regularity” is restricted here to the four operational model-specific contrasts.
+
+Additional verification: all archived global ROC AUC, AP, prevalence and fractional precision@42 values recomputed from pair scores, and all 50904 local-edge D rows compared to reconstructed matrices (see machine report for exact count). Raw-signal phase coherence and PLV have not been independently replayed across the full 101-index grid.

@@ -1,0 +1,35 @@
+test_singular_design (test_conditioning.ConditioningTests.test_singular_design) ... ok
+test_svd_ridge_and_gram (test_conditioning.ConditioningTests.test_svd_ridge_and_gram) ... ok
+test_lags (test_detector.DetectorTests.test_lags) ... ok
+test_no_cross_channel_features (test_detector.DetectorTests.test_no_cross_channel_features) ... ok
+test_threshold (test_detector.DetectorTests.test_threshold) ... ok
+test_zero_and_shift (test_detector.DetectorTests.test_zero_and_shift) ... ok
+test_bridge (test_geometric_conditions.GeometryTests.test_bridge) ... ok
+test_held_network (test_geometric_conditions.GeometryTests.test_held_network) ... ok
+test_square (test_geometric_conditions.GeometryTests.test_square) ... ok
+test_triangle (test_geometric_conditions.GeometryTests.test_triangle) ... ok
+test_cross_predictable_signal (test_ipd02.IPD02Tests.test_cross_predictable_signal) ... ok
+test_independent_signal (test_ipd02.IPD02Tests.test_independent_signal) ... ok
+test_symmetric_log (test_ipd02.IPD02Tests.test_symmetric_log) ... ok
+test_window_alignment (test_ipd02.IPD02Tests.test_window_alignment) ... ok
+test_distance_two_candidates (test_local_geometry.LocalGeometryTests.test_distance_two_candidates) ... ok
+test_phase_locking (test_local_geometry.LocalGeometryTests.test_phase_locking) ... ok
+test_rank_and_ties (test_local_geometry.LocalGeometryTests.test_rank_and_ties) ... ok
+test_joint_requires_all_networks (test_regimes.RegimeTests.test_joint_requires_all_networks) ... ok
+test_strict_contrasts (test_regimes.RegimeTests.test_strict_contrasts) ... ok
+test_band_decision (test_spectroscopy.SpectroscopyTests.test_band_decision) ... ok
+test_canonical_equivalence (test_spectroscopy.SpectroscopyTests.test_canonical_equivalence) ... ok
+test_other_lags (test_spectroscopy.SpectroscopyTests.test_other_lags) ... ok
+test_adjacency (test_topology.TopologyTests.test_adjacency) ... ok
+test_edge_list_bases (test_topology.TopologyTests.test_edge_list_bases) ... ok
+test_invalid_edge_lists (test_topology.TopologyTests.test_invalid_edge_lists) ... ok
+test_metrics_and_ties (test_topology.TopologyTests.test_metrics_and_ties) ... ok
+test_predictive_chain (test_topology.TopologyTests.test_predictive_chain) ... ok
+test_coherence (test_window.WindowTests.test_coherence) ... ok
+test_constant_channel_rejected (test_window.WindowTests.test_constant_channel_rejected) ... ok
+test_criteria (test_window.WindowTests.test_criteria) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.037s
+
+OK
