@@ -1,0 +1,209 @@
+{
+  "model_conditions": 1584,
+  "failed_literal_conditions": 132,
+  "summary": [
+    {
+      "model": "circuit_sign_variant",
+      "filter": "none",
+      "ridge": 0.01,
+      "valleys": 4,
+      "total": 12,
+      "weak_minus_middle_mean": 0.020833333333333353,
+      "strong_minus_middle_mean": 0.013888888888888867,
+      "weak_minus_middle_sd": 0.0780074171269873,
+      "strong_minus_middle_sd": 0.0698222048621136,
+      "sufficient_by_protocol": false
+    },
+    {
+      "model": "circuit_sign_variant",
+      "filter": "none",
+      "ridge": 1e-06,
+      "valleys": 8,
+      "total": 12,
+      "weak_minus_middle_mean": 0.30555555555555564,
+      "strong_minus_middle_mean": 0.07060185185185185,
+      "weak_minus_middle_sd": 0.12784363695805193,
+      "strong_minus_middle_sd": 0.17692130469398046,
+      "sufficient_by_protocol": false
+    },
+    {
+      "model": "circuit_sign_variant",
+      "filter": "causal",
+      "ridge": 0.01,
+      "valleys": 6,
+      "total": 12,
+      "weak_minus_middle_mean": 0.04629629629629633,
+      "strong_minus_middle_mean": 0.043981481481481476,
+      "weak_minus_middle_sd": 0.06812723841124664,
+      "strong_minus_middle_sd": 0.06876774674868942,
+      "sufficient_by_protocol": false
+    },
+    {
+      "model": "circuit_sign_variant",
+      "filter": "causal",
+      "ridge": 1e-06,
+      "valleys": 1,
+      "total": 12,
+      "weak_minus_middle_mean": 0.2152777777777778,
+      "strong_minus_middle_mean": -0.1574074074074074,
+      "weak_minus_middle_sd": 0.09391936628041116,
+      "strong_minus_middle_sd": 0.08810682901097325,
+      "sufficient_by_protocol": false
+    },
+    {
+      "model": "circuit_sign_variant",
+      "filter": "forward_backward",
+      "ridge": 0.01,
+      "valleys": 5,
+      "total": 12,
+      "weak_minus_middle_mean": 0.056712962962962986,
+      "strong_minus_middle_mean": 0.0497685185185185,
+      "weak_minus_middle_sd": 0.06252337759573055,
+      "strong_minus_middle_sd": 0.07068545996105899,
+      "sufficient_by_protocol": false
+    },
+    {
+      "model": "circuit_sign_variant",
+      "filter": "forward_backward",
+      "ridge": 1e-06,
+      "valleys": 0,
+      "total": 12,
+      "weak_minus_middle_mean": 0.21180555555555555,
+      "strong_minus_middle_mean": -0.22569444444444445,
+      "weak_minus_middle_sd": 0.07610138734612196,
+      "strong_minus_middle_sd": 0.09514833507628497,
+      "sufficient_by_protocol": false
+    },
+    {
+      "model": "linear",
+      "filter": "none",
+      "ridge": 0.01,
+      "valleys": 0,
+      "total": 12,
+      "weak_minus_middle_mean": -0.019097222222222227,
+      "strong_minus_middle_mean": 0.0,
+      "weak_minus_middle_sd": 0.03918593712481773,
+      "strong_minus_middle_sd": 0.0,
+      "sufficient_by_protocol": false
+    },
+    {
+      "model": "linear",
+      "filter": "none",
+      "ridge": 1e-06,
+      "valleys": 0,
+      "total": 12,
+      "weak_minus_middle_mean": -0.019097222222222227,
+      "strong_minus_middle_mean": 0.0,
+      "weak_minus_middle_sd": 0.03918593712481773,
+      "strong_minus_middle_sd": 0.0,
+      "sufficient_by_protocol": false
+    },
+    {
+      "model": "linear",
+      "filter": "causal",
+      "ridge": 0.01,
+      "valleys": 0,
+      "total": 12,
+      "weak_minus_middle_mean": -0.22627314814814814,
+      "strong_minus_middle_mean": 0.0046296296296296224,
+      "weak_minus_middle_sd": 0.13214227372084691,
+      "strong_minus_middle_sd": 0.01603750747748958,
+      "sufficient_by_protocol": false
+    },
+    {
+      "model": "linear",
+      "filter": "causal",
+      "ridge": 1e-06,
+      "valleys": 0,
+      "total": 12,
+      "weak_minus_middle_mean": -0.10243055555555554,
+      "strong_minus_middle_mean": -0.038194444444444454,
+      "weak_minus_middle_sd": 0.10163700269616123,
+      "strong_minus_middle_sd": 0.04630155694017402,
+      "sufficient_by_protocol": false
+    },
+    {
+      "model": "linear",
+      "filter": "forward_backward",
+      "ridge": 0.01,
+      "valleys": 0,
+      "total": 12,
+      "weak_minus_middle_mean": -0.16319444444444445,
+      "strong_minus_middle_mean": 0.003472222222222219,
+      "weak_minus_middle_sd": 0.11124912514315716,
+      "strong_minus_middle_sd": 0.012028130608117195,
+      "sufficient_by_protocol": false
+    },
+    {
+      "model": "linear",
+      "filter": "forward_backward",
+      "ridge": 1e-06,
+      "valleys": 0,
+      "total": 12,
+      "weak_minus_middle_mean": -0.07175925925925927,
+      "strong_minus_middle_mean": -0.11458333333333333,
+      "weak_minus_middle_sd": 0.10743334616548422,
+      "strong_minus_middle_sd": 0.11393584274768968,
+      "sufficient_by_protocol": false
+    }
+  ],
+  "attribution": [
+    {
+      "network": "R11",
+      "reference": "weak",
+      "edge_component": "-0.21923402028471087",
+      "competitor_component": "-0.027593527647060214",
+      "D_change": "-0.24682754793177109"
+    },
+    {
+      "network": "R11",
+      "reference": "strong",
+      "edge_component": "-0.14877854448929878",
+      "competitor_component": "-0.010832582129981238",
+      "D_change": "-0.15961112661928"
+    },
+    {
+      "network": "R12",
+      "reference": "weak",
+      "edge_component": "-0.2964436256581928",
+      "competitor_component": "-0.03657681631581908",
+      "D_change": "-0.333020441974012"
+    },
+    {
+      "network": "R12",
+      "reference": "strong",
+      "edge_component": "-0.21258924032245935",
+      "competitor_component": "0.05185627119658503",
+      "D_change": "-0.16073296912587431"
+    },
+    {
+      "network": "R13",
+      "reference": "weak",
+      "edge_component": "-0.19766155144794156",
+      "competitor_component": "-0.06487802858946712",
+      "D_change": "-0.2625395800374086"
+    },
+    {
+      "network": "R13",
+      "reference": "strong",
+      "edge_component": "-0.13397276708278263",
+      "competitor_component": "0.013540616586100606",
+      "D_change": "-0.12043215049668203"
+    },
+    {
+      "network": "R14",
+      "reference": "weak",
+      "edge_component": "-0.18149469406098095",
+      "competitor_component": "-0.022939878418127405",
+      "D_change": "-0.20443457247910837"
+    },
+    {
+      "network": "R14",
+      "reference": "strong",
+      "edge_component": "-0.17241251023198836",
+      "competitor_component": "0.019494131009493636",
+      "D_change": "-0.1529183792224947"
+    }
+  ],
+  "ceiling_conditions": 804
+}

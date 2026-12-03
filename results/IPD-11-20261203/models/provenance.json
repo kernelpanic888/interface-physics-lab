@@ -1,0 +1,24 @@
+{
+  "commit": "b4a64fc682ef0eaf9906aedd06dc2477208ce253",
+  "python": "3.11.18",
+  "numpy": "2.2.6",
+  "scipy": "1.17.1",
+  "inputs": {
+    "results/IPD-10-20261203/toy/raw-seed-0.npz": "107b31a351f6b5ac718adabfa71983c885d1d837997a3ee80ae9634160479dac",
+    "results/IPD-10-20261203/toy/raw-seed-1.npz": "fc791ac6aa4b27ab6f67c28ae80cecca594fb0c5d923538f7d1d74946ae857f0",
+    "results/IPD-10-20261203/toy/raw-seed-2.npz": "7a4d5278310302b6f62d27e8f0f196cb8a378c3469a47280c3ba42434607f46d",
+    "results/IPD-10-20261203/toy/raw-seed-3.npz": "279ecd7501e5475e39b1079959d6fe8e2e9678117a7c76610c829000ea36a41d",
+    "results/IPD-10-20261203/toy/raw-seed-4.npz": "9f1a2e6ebd28f0d97cee5c05ddba6158d8155f2a33aa06d357fee77a5d213f60",
+    "results/IPD-10-20261203/toy/raw-seed-5.npz": "697a09ed11c46e84249c476a662e46cc6fa18ae7b30e89f4fed6b112dc14ca65",
+    "results/IPD-10-20261203/toy/raw-seed-6.npz": "5c311ad56e4889654c1c92e5363780cfa56b29113a900375f0cc27b32c2665ed",
+    "results/IPD-10-20261203/toy/raw-seed-7.npz": "ba24354ed51f38d384001e3c57f354d574fd893ec78a752c4062330e2d2fcee9",
+    "results/IPD-10-20261203/toy/raw-seed-8.npz": "3f6bd3e15325ef00b2a06dde8bfcf25aa23247326943fcf1975cdfa7644dc5b1",
+    "results/IPD-10-20261203/toy/raw-seed-9.npz": "84953a0b9ddaee9b84f0939d47a9b4b016213cbc1ec32562f96324ab05b2e433",
+    "results/IPD-10-20261203/toy/raw-seed-10.npz": "8bf3464aa8c922c0f9db5bf6d11d4fa0fa50b4cb501348dab50855920e267e31",
+    "results/IPD-10-20261203/toy/raw-seed-11.npz": "a079fc49c31c154aef5cff7dd5cf50798fc46f56b564ccca0d7b0311af61fcda"
+  },
+  "protocol": "experiments/IPD-11/PROTOCOL.md",
+  "status": "complete",
+  "binary_sha256": "023fae298d6f96d3e57bbdefb93bf3dee81ad4e608923019e7e0ec9b948705f0",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+}

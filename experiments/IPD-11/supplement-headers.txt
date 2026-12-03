@@ -1,0 +1,9 @@
+HTTP/2 200 
+vary: Origin
+vary: Access-Control-Request-Method
+vary: Access-Control-Request-Headers
+content-type: application/zip
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+date: Thu, 03 Dec 2026 17:27:02 GMT
+content-disposition: attachment; filename="PMC6961064_SupplementaryFiles.zip"
+
