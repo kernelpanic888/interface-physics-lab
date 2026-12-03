@@ -1,4 +1,8 @@
 # Interface Physics Lab
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24764728.svg)](https://doi.org/10.5281/zenodo.24764728)
+
+Archived v0.12.0: **[10.5281/zenodo.24764728](https://doi.org/10.5281/zenodo.24764728)**. All versions: [10.5281/zenodo.24764727](https://doi.org/10.5281/zenodo.24764727).
 TMI · Experimental Interface Physics Laboratory
 
 **Public research repository. IPD-08 audited; IPD-09 completed with model-dependent results. See current state below.**
@@ -50,4 +54,4 @@ Original 1GB-per-network archives remain unchanged locally and publicly availabl
 
 ## Archival citation
 
-The v0.12.0 GitHub release is prepared for automatic Zenodo archiving. `.zenodo.json` supplies author/ORCID, secondary-dataset attribution, scientific limitations and archive metadata; `CITATION.cff` supports citation. The DOI will be inserted only after Zenodo confirms successful preservation. `reader/published/` fixes the current public RU/EN reading, including the findings-first editorial view. Source dataset DOI3521009 identifies the original data, not this software release.
+The v0.12.0 GitHub release was automatically archived by the enabled Zenodo–GitHub integration. `.zenodo.json` supplies author/ORCID, secondary-dataset attribution, scientific limitations and archive metadata; `CITATION.cff` supports citation. Zenodo preservation is confirmed; release/zenodo-v0.12.0-verification.json records the download checksum and exact tagged-file comparison. `reader/published/` fixes the current public RU/EN reading, including the findings-first editorial view. Source dataset DOI3521009 identifies the original data, not this software release.

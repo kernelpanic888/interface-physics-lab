@@ -1,0 +1,17 @@
+{
+  "doi": "10.5281/zenodo.24764728",
+  "conceptdoi": "10.5281/zenodo.24764727",
+  "record_url": "https://zenodo.org/records/24764728",
+  "version": "0.12.0",
+  "release_url": "https://github.com/kernelpanic888/interface-physics-lab/releases/tag/v0.12.0",
+  "tagged_commit": "28792b8af9db0ebdeb03856141bdd94b7e68a2be",
+  "state": "done",
+  "archive_bytes": 38093315,
+  "md5": "0499dcb756f1d61d4a5d3955517e96a1",
+  "sha256": "9e18223674fd8668b5c0ec0a10c366ab7adce5364cb0b1bd0ab5bc5e9f2bd7d4",
+  "zip_crc_pass": true,
+  "all_tagged_files_matched": 114,
+  "github_zenodo_integration_enabled": true,
+  "license": "cc-by-4.0",
+  "limits": "DOI preserves software/evidence; no independent scientific certification or raised claim ceiling."
+}
