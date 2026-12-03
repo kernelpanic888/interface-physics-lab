@@ -46,7 +46,7 @@ python -m src.explanation --mode toy --out THIRD_EMPTY_PATH
 python -m scripts.summarize_ipd10
 ```
 
-Summary script targets the fixed results directory and must only be run once there (CSV append); regenerate elsewhere or remove only independently reproduced summary files in a new copy. Pipeline refuses preexisting run directories. Existing DOI10.5281/zenodo.24764728 archives v0.12.0, which precedes IPD-10; new results are in Git and are not represented as included in that DOI.
+Summary script accepts an optional results-root path and refuses to overwrite or append existing summary files; reproduce in a fresh copy. Pipeline refuses preexisting run directories. Existing DOI10.5281/zenodo.24764728 archives v0.12.0, which precedes IPD-10; new results are in Git and are not represented as included in that DOI.
 
 ## Execution notes and remaining boundary
 

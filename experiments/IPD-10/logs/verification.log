@@ -1,0 +1,1 @@
+{'status': 'PASS', 'manifest_files': 1599, 'npz_CRC': 'all pass', 'prior_IPD09_D_comparisons': 96, 'prior_max_difference': 0, 'real_D_recomputed': 432, 'toy_D_recomputed': 1320, 'raw_toy_arrays_reproduced': 880}

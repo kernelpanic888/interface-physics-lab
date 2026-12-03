@@ -1,0 +1,5 @@
+# Source correspondence check, IPD-10
+
+Primary article DOI10.1016/j.dib.2019.105012, PMC6961064, source data Zenodo3521009. A fresh complete XML was obtained via https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6961064/fullTextXML (HTTP200); retained byte-for-byte as europepmc-fulltext.xml. It describes28columns of v2 measurements, DAQ AI0..AI27,1500Hz lowpass, and supplementary mmc1.zip/mmc2.xml. No explicit column-number ↔ graph-node table was found in the inspected text. Statements about columns and sequential ports alone do not verify graph-node ordering.
+
+Two attempted NCBI OA API URLs returned error HTML rather than OA XML; responses retained with original attempted names (their extensions do not imply successful XML). https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6961064/supplementaryFiles timed out after60seconds, zero bytes (curl28,HTTP000); no downloaded archive exists. This supplement inspection remains blocked by unavailable download, not a demonstrated absence of mapping documentation. Prior inspected sources remain unchanged. No author contact sent; no ordering inferred by optimizing graph fit.

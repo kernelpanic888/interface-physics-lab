@@ -4,7 +4,9 @@ import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-root=Path('results/IPD-10-20261203')
+root=Path(sys.argv[1]) if len(sys.argv)>1 else Path('results/IPD-10-20261203')
+for name in ('real-contrasts.csv','toy-contrasts.csv','summary.json','controls.svg','controls.png'):
+ if (root/name).exists(): raise SystemExit('Refusing to overwrite or append existing summary: '+str(root/name))
 def read(mode): return list(csv.DictReader(open(root/mode/'metrics.csv')))
 def mean(v): return float(np.mean(v))
 real=read('real');toy=read('toy');audit=read('audit')
