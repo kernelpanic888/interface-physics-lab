@@ -47,3 +47,7 @@ See [protocol](experiments/IPD-01/PROTOCOL.md). Raw data, generated arrays and l
 This repository is public. IPD-08 archive audit and restored RESULT-R11-R12.md are available; canonical 4/4 and conditional-family16/16 pass, method-general20/24 fails. IPD-09 is preregistered at 6a8c006 before R13/R14 access. See experiments/IPD-09/RESULT.md and cumulative reader/index.html (RU/EN v0.12). reader/history preserves original v0.10 and explicitly reconstructed v0.11; original v0.11 was not recovered.
 
 Original 1GB-per-network archives remain unchanged locally and publicly available from Zenodo 3521009, with independently checked MD5/SHA256 manifests in evidence/sources. They are not duplicated as oversized Git blobs. The received IPD-08 result ZIP and Structure.zip are committed unchanged. Source provenance, input hashes, environment and failed criteria are retained. Historical protocols and results remain in Git without rewritten commits. No universal or causal claim is made; channel↔node ordering remains assumed.
+
+## Archival citation
+
+The v0.12.0 GitHub release is prepared for automatic Zenodo archiving. `.zenodo.json` supplies author/ORCID, secondary-dataset attribution, scientific limitations and archive metadata; `CITATION.cff` supports citation. The DOI will be inserted only after Zenodo confirms successful preservation. `reader/published/` fixes the current public RU/EN reading, including the findings-first editorial view. Source dataset DOI3521009 identifies the original data, not this software release.

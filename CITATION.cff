@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the Zenodo release DOI for this software and evidence snapshot; cite Vera-Avila et al. separately for the original data."
+title: "Interface Physics Lab: IPD-01–09 observability and regularization audit"
+authors:
+  - family-names: Salkutsan
+    given-names: Aleksey
+    orcid: "https://orcid.org/0009-0006-8717-0492"
+version: 0.12.0
+date-released: 2026-12-03
+url: "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-physics-lab/"
+repository-code: "https://github.com/kernelpanic888/interface-physics-lab"
+license: CC-BY-4.0

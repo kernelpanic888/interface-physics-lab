@@ -1,0 +1,11 @@
+{
+  "siteVersion": 210,
+  "siteSourceCommit": "f2bd841b0d43678fe87719d6ad99168772b23198",
+  "githubSiteCommit": "7cbeb76",
+  "scientificEvidenceCommit": "05651de1887d5a021153dd84adee450df5cc6dd0",
+  "scope": "Published RU/EN reader with bounded findings on first screen; editorial update only",
+  "sha256": {
+    "reader/published/index.html": "ca8b7a1c5c40b1af2a9e1238c08c63426fd803bc92bba0ec358672ff823702ef",
+    "reader/published/en.html": "455ba97521cf52cc680501b3bc42fd4f0af3fb53a432bd75eb17a691f5bdccd4"
+  }
+}

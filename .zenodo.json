@@ -1,0 +1,36 @@
+{
+  "title": "Interface Physics Lab: IPD-01–09 observability and regularization audit",
+  "upload_type": "software",
+  "description": "<p>Research software, protocols, numerical evidence and a cumulative Russian/English reader for analysis of electronic Rossler oscillator network recordings. This release fixes the IPD-01–09 research state and preserves negative results and provenance.</p><p>IPD-08: canonical contrasts4/4 and conditional-family16/16 pass; all-method20/24 fails. IPD-09 preregistered R13/R14 replication: canonical4/4 passes; ridge-family27/28 and all-method39/48 fail their full robustness criteria. The observed distinguishability profile is estimator-dependent. Thirty unit tests and numerical replay checks are recorded; tests are not independent scientific review.</p><p>Boundary: configurations of one apparatus, dependent edges, and unverified channel-to-node ordering. No physical causal mechanism, universal law, calibrated coupling coefficient or prediction of interaction onset is established. The DOI archives software and evidence, not proof of such claims. Original recordings are by Vera-Avila et al., Zenodo3521009; this is a secondary analysis, not a new experimental acquisition. Original gigabyte source archives remain at their cited Zenodo origin with checked checksum provenance; they are not duplicated in this repository snapshot. The received IPD-08 results ZIP is preserved unchanged.</p><p>Aleksey Salkutsan: research direction. Lina, AI assistant: implementation, computation, verification and editorial integration under the project owner’s direction. The original v0.11 reader was not recovered; reconstruction is explicitly labelled. The published v0.12 reader and its findings-first editorial view are included.</p>",
+  "creators": [
+    {
+      "name": "Salkutsan, Aleksey",
+      "orcid": "0009-0006-8717-0492"
+    }
+  ],
+  "version": "0.12.0",
+  "publication_date": "2026-12-03",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "network reconstruction",
+    "observability",
+    "conditional autoregression",
+    "regularization",
+    "reproducibility",
+    "negative results",
+    "electronic oscillators"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.3521009",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-physics-lab/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
