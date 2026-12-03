@@ -1,0 +1,21 @@
+# IPD-11 — decomposition, filtering and nonlinear circuit controls
+
+Frozen before new IPD-11 outputs. Exploratory diagnosis on previously inspected R11–R14; no R15+ access, no causal or universal claims.
+
+## A. What changes in recognition?
+Use IPD-10 baseline ridge .01 saved matrices at indices3,5,7 /15,20,25 /90,95,100. Recompute per-edge D and distance-two candidate comparisons. Export all pair scores, edge D, full/reduced prediction errors. Replace each condition's378 pair scores by pooled percentile ranks (average ties); this preserves D and removes arbitrary monotone score scaling. Decompose middle-minus-weak and middle-minus-strong D using symmetric two-factor Shapley swaps of true-edge percentile scores and competitor percentile scores, matching identical pairs across conditions and averaging all3x3 index combinations. This is a descriptive counterfactual on scores, not an intervention on the apparatus. Negative attribution means that factor reduces middle D. Report each network separately, no edge-IID pvalues.
+
+## B. Filter control
+Article DOI10.1016/j.dib.2019.105012 specifies30kS/s, Butterworth order3 cutoff1500Hz; analogue/digital realization, phase and state initialization unspecified. Test no added filter, causal digital SOS filter and forward-backward SOS filter (latter squares magnitude, explicitly not equivalent to order3 causal). No deconvolution or double-filtering of real recordings. Linear source: exact IPD-10 stored five-node trajectories, seeds0..11, k0..1 step.1, separate train/test. Filter entire7000 samples, discard first300 before predictors; last boundary20 discarded for all settings. Use2000 centred training targets and ridge .01/1e-6; all common test targets. Linear sample clock is a declared convention matching the normalized cutoff, not physically calibrated dynamics.
+
+## C. Nonlinear circuit control
+Five-node path, components from article Table1, equations1–3 and piecewise G. In SI units:
+dv1=-500*v1-5000*v2-10000*v3;
+dv2=-10000*v1+( (5e6*1e4)/(58e3*1e5)-1)/(.005)*v2 +2000*k*sum Aij*(v2j-v2i);
+dv3=10000*(G(v1)-v3), G=max(0,15*v1-9*150/68-.7*(150/68+15)).
+Multiply each node's three derivatives by fixed omega_i=1+Uniform(-.01,.01) from seed; known illustrative1% heterogeneity, not measured tolerances. Same omega for train/test and all k in each seed. Separate initial states Uniform(-.5,.5), Python SeedSequence[20261203,11,seed,rep], rep0/1; omega uses rep2. No added process/measurement noise. RK4,120kHz integration (4substeps per30kHz observation),500ms burn then30000 recorded samples, observe v2. Save all unfiltered measured trajectories and parameters. Same3filter conditions; filter burn+record before discard, exclude final20samples, fit5000centred training targets with offsets[1,2], ridges .01/1e-6. All available test anchors after first20samples. Seeds0..11,k0..1 step.1; no tuning for valley. Escape/nonfinite |state|>1e6 marks failed condition, retained, no automatic parameter rescue.
+
+Before full nonlinear run: check analytic derivative against direct resistor formula; RK4 vs SciPy DOP853 and doubled-substep integration over2ms from fixed initial state at k0,.5,1. Require max state difference<1e-4. These short tests validate integration locally, not chaotic long-time trajectory equality. Record synchronization proxy as mean across-time node variance divided by mean node temporal variance; not a causal explanation.
+
+## Outcomes and limits
+For each model/filter/ridge/seed: band means weak(.1,.2),middle(.4,.5,.6),strong(.8,.9,1), valley iff both contrasts>0. Report all individual contrasts, means/SD, ceiling/failure counts. Filter changes versus unfiltered paired by seed, no independent-settings counting. A mechanism is sufficient only in the tested model if both mean contrasts>0 and at least9/12 seeds have a valley. This deliberately descriptive rule is not a significance test. All other outcomes retained. Real diagnostic attribution supported if same factor has negative attribution in all4networks for both contrasts; otherwise mixed. Even a sufficient model mechanism does not prove a real physical cause. Continue source mapping audit, document unavailable downloads. Complete with explanation ledger, reproducible artifacts, all negatives and cumulative RU/EN publication.
