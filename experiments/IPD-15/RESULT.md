@@ -1,0 +1,9 @@
+# IPD-15 — Phase lags in direct and distance-two comparisons
+
+At the middle anchor, the median matched difference in absolute phase lag (edge minus alternative) was negative in all eight network-by-repeat groups, including the fixed subset of comparisons on which IPD-11 ranked the alternative higher only in the middle. In that subset the eight median gaps ranged from −9.44° to −6.05° (mean −7.89°). The mean of group median angles was 17.38° for edges and 27.68° for alternatives. At the strong anchor these were 6.61° and 6.90°, with median gaps of mixed sign and mean −1.04°. A smaller absolute angle ranked the edge higher in the middle with mean edge-weighted D=0.632 on the flip subset and 0.627 on all local comparisons. At the strong anchor these were 0.545 and 0.553. The flip subset was selected by prior predictor scores and these descriptive results are not independent validation.
+
+Both signals in every middle and strong comparison passed the band-coherence requirement for both pairs. At the weak anchor only 184/5560 all-group comparisons and 26/1490 flip-group comparisons passed. Weak-anchor phase scores without this gate are retained for transparency and are not directly comparable as reliable phase evidence. Counts include repeated pairs across matched comparisons and repeats.
+
+The single-frequency phase cue remains present even among errors; it does not disappear in the middle. Its weaker separation at the strong anchor runs opposite to the recovery of the original predictor. This limits a one-feature explanation. Absolute cross-spectral angles do not establish directional delay or a physical mechanism. Channel ordering remains assumed. No R15+ was used.
+
+All 48 coverage counts and all available matched medians were independently reconstructed from exported comparisons. Inputs and complete pair rows are retained.
