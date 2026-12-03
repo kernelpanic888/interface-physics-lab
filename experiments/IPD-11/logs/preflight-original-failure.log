@@ -1,0 +1,124 @@
+....................F...............                                [100%]
+=================================== FAILURES ===================================
+_______________________ test_source_circuit_integration ________________________
+
+    def test_source_circuit_integration():
+     assert BIN.exists(),'compile source integrator first'
+     with tempfile.TemporaryDirectory() as folder:
+      for k in (0,.5,1):
+       x,w=parameters(0,0);count=61;t=np.arange(count)/30000
+       reference=solve_ivp(physical_rhs,(0,t[-1]),x,args=(w,k),method='DOP853',rtol=1e-11,atol=1e-12,t_eval=t).y.T
+>      a=circuit(0,0,k,Path(folder),sub=4,count=count,full=True);b=circuit(0,0,k,Path(folder),sub=8,count=count,full=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_mechanisms.py:25: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/mechanisms.py:23: in circuit
+    subprocess.run([str(BIN),str(inp),str(out),str(k),str(sub),str(count),str(int(full))],check=True)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['data/processed/ipd11-circuit', '/var/folders/t_/mpbvrqv94v17mv1bh12050m00000gn/T/tmpjcne4ht5/integration-input.bin', '/var/folders/t_/mpbvrqv94v17mv1bh12050m00000gn/T/tmpjcne4ht5/integration-output.bin', '0', '4', '61', ...],)
+kwargs = {}
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout is given, and the process takes too long, a TimeoutExpired
+        exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['data/processed/ipd11-circuit', '/var/folders/t_/mpbvrqv94v17mv1bh12050m00000gn/T/tmpjcne4ht5/integration-input.bin', '/var/folders/t_/mpbvrqv94v17mv1bh12050m00000gn/T/tmpjcne4ht5/integration-output.bin', '0', '4', '61', '1']' returned non-zero exit status 5.
+
+/opt/homebrew/Cellar/python@3.11/3.11.18/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py:571: CalledProcessError
+=============================== warnings summary ===============================
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:64
+  /Users/panic/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/work/interface-physics-lab/.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85
+  /Users/panic/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/work/interface-physics-lab/.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89
+  /Users/panic/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/work/interface-physics-lab/.venv/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+.venv/lib/python3.11/site-packages/matplotlib/_mathtext.py:45
+  /Users/panic/Documents/Codex/2026-12-03/referenced-chatgpt-conversation-this-is-an/work/interface-physics-lab/.venv/lib/python3.11/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_mechanisms.py::test_source_circuit_integration - subprocess...
+1 failed, 35 passed, 14 warnings, 5 subtests passed in 2.99s

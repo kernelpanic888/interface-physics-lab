@@ -1,0 +1,9 @@
+# Preflight source-equation issue and declared sign sensitivity
+
+Before any full model or real-decomposition outputs: literal published Eq2 gives negative v1 contribution (-10000*v1) while Eq1 also has negative v2 contribution. Independent Python resistor-formula DOP853 integration from preregistered seed0 initial state reaches |state|1.7256e6 within2ms at k0; compiled RK4 hits the predeclared1e6 escape guard. This is a failed source-model gate, not evidence that the actual apparatus diverges. It could reflect a source/transcription/convention issue; no source correction is established.
+
+Preserve original failed test log. Keep literal equations and guard unchanged. For all12seeds/11couplings, attempt literal trajectories, retain first failed repetition's partial states and parameters and exit code; classify unavailable valley estimates as failed, never as no-valley. This covers the originally specified source model even if all conditions fail.
+
+Add one explicitly unverified sign variant: change ONLY the v1 contribution in dv2 to +10000*v1. All other components, seeds, initialization, time grid, burn-in, filter grid and ridges identical to protocol. Label model `circuit_sign_variant`; never call it an exact apparatus reconstruction or silent source repair. Its two-ms integration gate uses independent resistor-formula DOP853 with the same explicit sign change and RK4 substeps4/8, tolerance1e-4. If that gate fails, retain and block it without tuning parameters. The literal model gate's failure is tested as an expected diagnostic, not erased by changing the assertion. Compare its partial trajectory against independent integration up to the guard to validate code, not physical adequacy.
+
+A successful variant can establish only sufficiency in that unverified model. Its failure cannot exclude the real nonlinear mechanism. Protocol criteria unchanged; additional variation declared before viewing any coupling-sweep valley results. No R15+.
