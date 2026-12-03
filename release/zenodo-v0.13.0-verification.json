@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "doi": "10.5281/zenodo.24787525",
+  "conceptdoi": "10.5281/zenodo.24764727",
+  "tag": "v0.13.0",
+  "commit": "cf9bf9399a7beee33328e3461fa1f2d65c5c0c67",
+  "bytes": 294901972,
+  "md5": "ca4cd77c2a397ae8737972c67a6c5434",
+  "sha256": "9b9baaaf451237572b82ebdae55b1236617ae7119e01f2cb201ebd1e1febe7a4",
+  "zip_crc": "PASS",
+  "all_tagged_files_match": 1740,
+  "archive_metadata_version": "0.13.0"
+}

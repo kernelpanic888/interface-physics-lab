@@ -1,11 +1,11 @@
 # Interface Physics Lab
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24764728.svg)](https://doi.org/10.5281/zenodo.24764728)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24787525.svg)](https://doi.org/10.5281/zenodo.24787525)
 
-Archived v0.12.0: **[10.5281/zenodo.24764728](https://doi.org/10.5281/zenodo.24764728)**. All versions: [10.5281/zenodo.24764727](https://doi.org/10.5281/zenodo.24764727).
+Archived v0.13.0 (IPD-10): **[10.5281/zenodo.24787525](https://doi.org/10.5281/zenodo.24787525)**. Previous v0.12.0: **[10.5281/zenodo.24764728](https://doi.org/10.5281/zenodo.24764728)**. All versions: [10.5281/zenodo.24764727](https://doi.org/10.5281/zenodo.24764727).
 TMI · Experimental Interface Physics Laboratory
 
-**Public research repository. IPD-08 audited; IPD-09 completed with model-dependent results. See current state below.**
+**Public research repository. IPD-08 audited; IPD-09 completed with model-dependent results; IPD-10 diagnostic controls completed. See current state below.**
 
 ## IPD-01 — Interface Detection Benchmark
 Can deviations from autonomous dynamics detect experimentally controlled coupling?
@@ -48,7 +48,7 @@ The loader expects 30,000 rows, 28 columns and ST_X_Y.dat names. Actual archive 
 See [protocol](experiments/IPD-01/PROTOCOL.md). Raw data, generated arrays and local environments are excluded from Git. No public release or Pages deployment.
 
 ## Current public research state (2026-12-03)
-This repository is public. IPD-08 archive audit and restored RESULT-R11-R12.md are available; canonical 4/4 and conditional-family16/16 pass, method-general20/24 fails. IPD-09 is preregistered at 6a8c006 before R13/R14 access. See experiments/IPD-09/RESULT.md and cumulative reader/index.html (RU/EN v0.12). reader/history preserves original v0.10 and explicitly reconstructed v0.11; original v0.11 was not recovered.
+This repository is public. IPD-08 archive audit and restored RESULT-R11-R12.md are available; canonical 4/4 and conditional-family16/16 pass, method-general20/24 fails. IPD-09 is preregistered at 6a8c006 before R13/R14 access. See experiments/IPD-09/RESULT.md and cumulative reader/index.html (RU/EN v0.13). reader/history preserves original v0.10 and explicitly reconstructed v0.11; original v0.11 was not recovered.
 
 Original 1GB-per-network archives remain unchanged locally and publicly available from Zenodo 3521009, with independently checked MD5/SHA256 manifests in evidence/sources. They are not duplicated as oversized Git blobs. The received IPD-08 result ZIP and Structure.zip are committed unchanged. Source provenance, input hashes, environment and failed criteria are retained. Historical protocols and results remain in Git without rewritten commits. No universal or causal claim is made; channel↔node ordering remains assumed.
 
@@ -60,3 +60,8 @@ The v0.12.0 GitHub release was automatically archived by the enabled Zenodo–Gi
 ## IPD-10 diagnostic stage
 
 [Protocol](experiments/IPD-10/PROTOCOL.md) · [Results and limits](experiments/IPD-10/RESULT.md) · [Verification](results/IPD-10-20261203/verification.json).96/96 independent ranks/D agree; valley survives24/24 network-setting cases at ridge.01; simple five-node model produces0/120 seed-setting valleys. Cause and channel mapping remain open. Raw model trajectories and negative outcomes retained. Existing v0.12.0 DOI predates this stage.
+
+
+## v0.13.0 archive
+
+[Version DOI10.5281/zenodo.24787525](https://doi.org/10.5281/zenodo.24787525) archives IPD-10 and all preceding evidence. Concept DOI10.5281/zenodo.24764727 remains unchanged. The v0.13.0 tag points to cf9bf9399a7beee33328e3461fa1f2d65c5c0c67 and is not moved by this post-publication citation update.
