@@ -455,6 +455,27 @@
           font-size: 1.3rem;
         }
       }
+
+      .plain-summary {
+        margin-top: 20px;
+      }
+      .plain-summary h2 {
+        font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+        line-height: 1.3;
+        margin-top: 8px;
+      }
+      .hero .plain-summary p {
+        max-width: 930px;
+        line-height: 1.65;
+      }
+      .plain-summary .boundary {
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+      .plain-next {
+        display: inline-block;
+        font-size: 0.95rem;
+      }
     </style>
     <link
       rel="canonical"
@@ -498,99 +519,73 @@
     </header>
     <main>
       <div class="hero">
-        <div class="tag">Research reader / v0.12 · 2026-12-03</div>
+        <div class="tag">Research reader / v0.13 · 2026-12-03</div>
         <h1
           data-ru="В поисках физики интерфейса"
           data-en="In Search of the Physics of Interfaces"
         >
           В поисках физики интерфейса
         </h1>
-        <div class="hero-results" id="research-outcome">
+        <div class="plain-summary" id="plain-summary">
           <div
             class="tag"
-            data-ru="Что удалось обнаружить"
-            data-en="What we found"
+            data-ru="Сначала — простыми словами"
+            data-en="First, in plain words"
           >
-            Что удалось обнаружить
+            Сначала — простыми словами
           </div>
           <h2
-            class=""
-            data-ru="Различимость связей меняется немонотонно."
-            data-en="Link distinguishability varies non-monotonically."
+            data-ru="Мы узнали больше о том, как замечать связь."
+            data-en="We learned more about detecting a connection."
           >
-            Различимость связей меняется немонотонно.
+            Мы узнали больше о том, как замечать связь.
           </h2>
           <p
-            class="result-lead"
-            data-ru="На экспериментальных записях выбранная условная модель лучше отличала рёбра заданного графа от альтернатив при слабом и сильном сопряжении, чем при промежуточном. Этот профиль воспроизвёлся на новых конфигурациях R13/R14."
-            data-en="In the experimental recordings, the selected conditional model distinguished edges of the given graph from alternatives better at weak and strong coupling than at intermediate coupling. This profile replicated on new configurations R13/R14."
+            class=""
+            data-ru="Здесь «интерфейс» — связь, через которую устройства влияют друг на друга. Представь две качели, соединённые верёвочкой: качаешь одни — движение передаётся другим. Это только пример; мы изучали записи электрических колебаний."
+            data-en="Here, an “interface” is a connection through which devices affect one another. Imagine two swings joined by a cord: move one, and motion is passed to the other. That is just an example; we studied recordings of electrical oscillations."
           >
-            На экспериментальных записях выбранная условная модель лучше
-            отличала рёбра заданного графа от альтернатив при слабом и сильном
-            сопряжении, чем при промежуточном. Этот профиль воспроизвёлся на
-            новых конфигурациях R13/R14.
+            Здесь «интерфейс» — связь, через которую устройства влияют друг на
+            друга. Представь две качели, соединённые верёвочкой: качаешь одни —
+            движение передаётся другим. Это только пример; мы изучали записи
+            электрических колебаний.
           </p>
-          <div class="hero-findings">
-            <div class="hero-finding">
-              <strong>4/4</strong>
-              <p
-                class=""
-                data-ru="Основные сравнения на новых R13/R14 прошли заранее заданный критерий IPD-09."
-                data-en="Primary contrasts on new R13/R14 passed the prespecified IPD-09 criterion."
-              >
-                Основные сравнения на новых R13/R14 прошли заранее заданный
-                критерий IPD-09.
-              </p>
-            </div>
-            <div class="hero-finding is-limit">
-              <strong>39/48</strong>
-              <p
-                class=""
-                data-ru="Положительных сравнений по всем методам. Общий критерий устойчивости не выполнен: результат зависит от алгоритма и регуляризации."
-                data-en="Positive contrasts across all methods. Overall robustness failed: the result depends on the algorithm and regularization."
-              >
-                Положительных сравнений по всем методам. Общий критерий
-                устойчивости не выполнен: результат зависит от алгоритма и
-                регуляризации.
-              </p>
-            </div>
-            <div class="hero-finding">
-              <strong class="" data-ru="Открытый след" data-en="Open evidence"
-                >Открытый след</strong
-              >
-              <p
-                class=""
-                data-ru="Код, протоколы, архивы и отрицательные результаты сохранены. Повторный расчёт основной модели на 20 общих условиях совпал точно."
-                data-en="Code, protocols, archives and negative results are preserved. Recomputing the canonical model at 20 shared conditions reproduced the earlier values exactly."
-              >
-                Код, протоколы, архивы и отрицательные результаты сохранены.
-                Повторный расчёт основной модели на 20 общих условиях совпал
-                точно.
-              </p>
-            </div>
-          </div>
+          <p
+            class=""
+            data-ru="Соединения в опыте были заданы заранее. Программа смотрела на записи и пыталась отличить соединённые устройства от остальных."
+            data-en="The connections in the experiment were set in advance. A program examined the recordings and tried to distinguish connected devices from the others."
+          >
+            Соединения в опыте были заданы заранее. Программа смотрела на записи
+            и пыталась отличить соединённые устройства от остальных.
+          </p>
+          <p
+            class=""
+            data-ru="Что мы заметили: выбранная программа распознавала связи лучше при слабом и сильном влиянии устройств друг на друга, а при среднем — хуже. На новых схемах соединений это повторилось. Но другие способы анализа не всегда давали такой же результат."
+            data-en="What we noticed: the selected program identified connections better when the devices affected each other weakly or strongly, and worse in between. This happened again with new connection layouts. But other analysis methods did not always give the same result."
+          >
+            Что мы заметили: выбранная программа распознавала связи лучше при
+            слабом и сильном влиянии устройств друг на друга, а при среднем —
+            хуже. На новых схемах соединений это повторилось. Но другие способы
+            анализа не всегда давали такой же результат.
+          </p>
           <div
             class="boundary"
-            data-ru="Граница вывода: конфигурации одной установки, а не независимые физические платформы. Соответствие каналов узлам ещё не подтверждено. Причинный механизм, универсальный закон и прогноз возникновения связи не установлены."
-            data-en="Claim boundary: configurations of one apparatus, not independent physical platforms. Channel-to-node mapping is still unverified. A causal mechanism, universal law and prediction of interaction onset have not been established."
+            data-ru="Итак: мы нашли особенность распознавания уже известных связей. Новую общую «физику интерфейсов» пока не открыли и причину этой особенности ещё не установили."
+            data-en="So: we found a pattern in detecting connections that were already known. We have not yet discovered a general new “physics of interfaces” or established what causes this pattern."
           >
-            Граница вывода: конфигурации одной установки, а не независимые
-            физические платформы. Соответствие каналов узлам ещё не
-            подтверждено. Причинный механизм, универсальный закон и прогноз
-            возникновения связи не установлены.
+            Итак: мы нашли особенность распознавания уже известных связей. Новую
+            общую «физику интерфейсов» пока не открыли и причину этой
+            особенности ещё не установили.
           </div>
-          <div class="hero-evidence">
-            <a
-              href="#ipd09"
-              data-ru="Результаты IPD-09"
-              data-en="IPD-09 results"
-              >Результаты IPD-09</a
-            ><a href="#ipd08" data-ru="Спектр IPD-08" data-en="IPD-08 spectrum"
-              >Спектр IPD-08</a
-            >
-          </div>
+          <a
+            class="plain-next"
+            href="#research-outcome"
+            data-ru="Дальше — числа, методы и проверки"
+            data-en="Next: numbers, methods and checks"
+            >Дальше — числа, методы и проверки</a
+          >
         </div>
-        <details class="hero-context">
+        <details class="hero-context" open>
           <summary
             class=""
             data-ru="Исходный вопрос и философский контекст"
@@ -628,6 +623,105 @@
           </div>
         </details>
       </div>
+      <p
+        class=""
+        data-ru="Новая проверка IPD-10: независимый пересчёт подтвердил результат. Изменения временных настроек не убрали провал при основной регуляризации; простая виртуальная сеть его не воспроизвела. Причина пока неизвестна."
+        data-en="New IPD-10 check: independent recomputation confirmed the result. Temporal changes did not remove the valley at the main regularization; the simple virtual network did not reproduce it. The cause remains unknown."
+      >
+        Новая проверка IPD-10: независимый пересчёт подтвердил результат.
+        Изменения временных настроек не убрали провал при основной
+        регуляризации; простая виртуальная сеть его не воспроизвела. Причина
+        пока неизвестна.
+      </p>
+      <p><a href="#ipd10">IPD-10: details / подробности</a></p>
+      <section class="hero-results" id="research-outcome">
+        <div
+          class="tag"
+          data-ru="Что удалось обнаружить"
+          data-en="What we found"
+        >
+          Что удалось обнаружить
+        </div>
+        <h2
+          class=""
+          data-ru="Различимость связей меняется немонотонно."
+          data-en="Link distinguishability varies non-monotonically."
+        >
+          Различимость связей меняется немонотонно.
+        </h2>
+        <p
+          class="result-lead"
+          data-ru="На экспериментальных записях выбранная условная модель лучше отличала рёбра заданного графа от альтернатив при слабом и сильном сопряжении, чем при промежуточном. Этот профиль воспроизвёлся на новых конфигурациях R13/R14."
+          data-en="In the experimental recordings, the selected conditional model distinguished edges of the given graph from alternatives better at weak and strong coupling than at intermediate coupling. This profile replicated on new configurations R13/R14."
+        >
+          На экспериментальных записях выбранная условная модель лучше отличала
+          рёбра заданного графа от альтернатив при слабом и сильном сопряжении,
+          чем при промежуточном. Этот профиль воспроизвёлся на новых
+          конфигурациях R13/R14.
+        </p>
+        <div class="hero-findings">
+          <div class="hero-finding">
+            <strong>4/4</strong>
+            <p
+              class=""
+              data-ru="Основные сравнения на новых R13/R14 прошли заранее заданный критерий IPD-09."
+              data-en="Primary contrasts on new R13/R14 passed the prespecified IPD-09 criterion."
+            >
+              Основные сравнения на новых R13/R14 прошли заранее заданный
+              критерий IPD-09.
+            </p>
+          </div>
+          <div class="hero-finding is-limit">
+            <strong>39/48</strong>
+            <p
+              class=""
+              data-ru="Положительных сравнений по всем методам. Общий критерий устойчивости не выполнен: результат зависит от алгоритма и регуляризации."
+              data-en="Positive contrasts across all methods. Overall robustness failed: the result depends on the algorithm and regularization."
+            >
+              Положительных сравнений по всем методам. Общий критерий
+              устойчивости не выполнен: результат зависит от алгоритма и
+              регуляризации.
+            </p>
+          </div>
+          <div class="hero-finding">
+            <strong class="" data-ru="Открытый след" data-en="Open evidence"
+              >Открытый след</strong
+            >
+            <p
+              class=""
+              data-ru="Код, протоколы, архивы и отрицательные результаты сохранены. Повторный расчёт основной модели на 20 общих условиях совпал точно."
+              data-en="Code, protocols, archives and negative results are preserved. Recomputing the canonical model at 20 shared conditions reproduced the earlier values exactly."
+            >
+              Код, протоколы, архивы и отрицательные результаты сохранены.
+              Повторный расчёт основной модели на 20 общих условиях совпал
+              точно.
+            </p>
+          </div>
+        </div>
+        <div
+          class="boundary"
+          data-ru="Граница вывода: конфигурации одной установки, а не независимые физические платформы. Соответствие каналов узлам ещё не подтверждено. Причинный механизм, универсальный закон и прогноз возникновения связи не установлены."
+          data-en="Claim boundary: configurations of one apparatus, not independent physical platforms. Channel-to-node mapping is still unverified. A causal mechanism, universal law and prediction of interaction onset have not been established."
+        >
+          Граница вывода: конфигурации одной установки, а не независимые
+          физические платформы. Соответствие каналов узлам ещё не подтверждено.
+          Причинный механизм, универсальный закон и прогноз возникновения связи
+          не установлены.
+        </div>
+        <div class="hero-evidence">
+          <a
+            href="https://doi.org/10.5281/zenodo.24764728"
+            data-ru="Архив и DOI · 10.5281/zenodo.24764728"
+            data-en="Archive and DOI · 10.5281/zenodo.24764728"
+            >Архив и DOI · 10.5281/zenodo.24764728</a
+          >
+          <a href="#ipd09" data-ru="Результаты IPD-09" data-en="IPD-09 results"
+            >Результаты IPD-09</a
+          ><a href="#ipd08" data-ru="Спектр IPD-08" data-en="IPD-08 spectrum"
+            >Спектр IPD-08</a
+          >
+        </div>
+      </section>
       <nav aria-label="Contents">
         <a href="#s1" data-ru="01 Детерминизм" data-en="01 Determinism"
           >01 Детерминизм</a
@@ -699,6 +793,12 @@
           >19 Спектр наблюдаемости</a
         ><a href="#ipd09" data-ru="20 Обусловленность" data-en="20 Conditioning"
           >20 Обусловленность</a
+        >
+        <a
+          href="#ipd10"
+          data-ru="21 Почему возникает провал"
+          data-en="21 Why the valley"
+          >21 Почему возникает провал</a
         >
       </nav>
       <div class="grid">
@@ -5867,6 +5967,141 @@
           >
         </p>
       </section>
+      <section id="ipd10">
+        <div class="tag">21 / IPD-10 · diagnostic controls · v0.13</div>
+        <h2
+          class=""
+          data-ru="Почему появляется провал? Первые объяснения проверены"
+          data-en="Why the valley? First explanations tested"
+        >
+          Почему появляется провал? Первые объяснения проверены
+        </h2>
+        <p
+          class=""
+          data-ru="Мы пересчитали результат другим способом и изменили временные настройки. Провал сохранился. А простая виртуальная сеть с точно известными связями его не показала. Значит, проверенные настройки не объясняют всё; причину продолжаем искать."
+          data-en="We recomputed the result independently and changed temporal settings. The valley survived. A simple virtual network with known links did not show it. The tested settings do not explain everything; the cause remains open."
+        >
+          Мы пересчитали результат другим способом и изменили временные
+          настройки. Провал сохранился. А простая виртуальная сеть с точно
+          известными связями его не показала. Значит, проверенные настройки не
+          объясняют всё; причину продолжаем искать.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Check / Проверка</th>
+                <th>Result / Результат</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td
+                  class=""
+                  data-ru="Независимый пересчёт рангов и D"
+                  data-en="Independent ranks and D"
+                >
+                  Независимый пересчёт рангов и D
+                </td>
+                <td>96/96 agree</td>
+              </tr>
+              <tr>
+                <td
+                  class=""
+                  data-ru="Временные настройки, ridge .01: сети × варианты"
+                  data-en="Temporal settings, ridge .01: networks × settings"
+                >
+                  Временные настройки, ridge .01: сети × варианты
+                </td>
+                <td>24/24 valley</td>
+              </tr>
+              <tr>
+                <td
+                  class=""
+                  data-ru="Временные настройки, ridge 1e-6"
+                  data-en="Temporal settings, ridge 1e-6"
+                >
+                  Временные настройки, ridge 1e-6
+                </td>
+                <td>18/24 valley</td>
+              </tr>
+              <tr>
+                <td
+                  class=""
+                  data-ru="Виртуальная сеть: повторения × варианты"
+                  data-en="Virtual network: seeds × settings"
+                >
+                  Виртуальная сеть: повторения × варианты
+                </td>
+                <td>0/120 valley</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <figure>
+          <img
+            src="ipd10-controls.svg"
+            alt="IPD-10: real temporal controls and a five-node virtual network"
+            style="width: 100%; height: auto"
+          />
+          <figcaption
+            class=""
+            data-ru="Слева — среднее четырёх настоящих конфигураций при ridge .01; справа — среднее 20 независимых модельных повторений. Шкалы сопряжения физически не сопоставлены. Все варианты сохранены, включая отрицательные."
+            data-en="Left: mean across four real configurations at ridge .01. Right: mean of 20 independent simulated repetitions. Coupling scales are not physically calibrated to each other. All variants, including negative outcomes, are retained."
+          >
+            Слева — среднее четырёх настоящих конфигураций при ridge .01; справа
+            — среднее 20 независимых модельных повторений. Шкалы сопряжения
+            физически не сопоставлены. Все варианты сохранены, включая
+            отрицательные.
+          </figcaption>
+        </figure>
+        <p
+          class=""
+          data-ru="Один численный флаг сохранён: R11/95/ridge 1e-6, разница ошибок прогноза 1.34×10⁻⁸; ранги и D не изменились. Временные проверки использовали одинаковые 5000 обучающих целей и общие проверочные моменты, без прореживания самой динамики. При увеличении шага обучающих строк меняется охват времени; нестационарность этим не исключена."
+          data-en="One numerical flag is retained: R11/95/ridge 1e-6, prediction-error difference 1.34×10⁻⁸; ranks and D were unchanged. Temporal controls used the same 5000 training targets and common test anchors, without resampling the dynamics. Wider training-row spacing changes time coverage; nonstationarity is not eliminated."
+        >
+          Один численный флаг сохранён: R11/95/ridge 1e-6, разница ошибок
+          прогноза 1.34×10⁻⁸; ранги и D не изменились. Временные проверки
+          использовали одинаковые 5000 обучающих целей и общие проверочные
+          моменты, без прореживания самой динамики. При увеличении шага
+          обучающих строк меняется охват времени; нестационарность этим не
+          исключена.
+        </p>
+        <div
+          class="boundary"
+          data-ru="Граница: это диагностика уже просмотренных R11–R14 одной установки. Соответствие каналов узлам не подтверждено. Простая линейная цепочка часто достигает D=1; отсутствие провала относится только к этой модели и сетке. Физическая причина и универсальный закон не установлены."
+          data-en="Boundary: diagnosis of already inspected R11–R14 from one apparatus. Channel-to-node mapping is unverified. The simple linear path often reaches D=1; absence of a valley applies only to this model and grid. A physical cause and universal law have not been established."
+        >
+          Граница: это диагностика уже просмотренных R11–R14 одной установки.
+          Соответствие каналов узлам не подтверждено. Простая линейная цепочка
+          часто достигает D=1; отсутствие провала относится только к этой модели
+          и сетке. Физическая причина и универсальный закон не установлены.
+        </div>
+        <p>
+          <a
+            href="https://github.com/kernelpanic888/interface-physics-lab/blob/main/experiments/IPD-10/PROTOCOL.md"
+            >IPD-10 protocol</a
+          >
+          ·
+          <a
+            href="https://github.com/kernelpanic888/interface-physics-lab/blob/main/experiments/IPD-10/RESULT.md"
+            >Full report / Полный отчёт</a
+          >
+          ·
+          <a
+            href="https://github.com/kernelpanic888/interface-physics-lab/tree/main/results/IPD-10-20261203"
+            >All results / Все результаты</a
+          >
+        </p>
+        <p
+          class=""
+          data-ru="DOI v0.12.0 относится к предыдущему архиву; IPD-10 опубликован отдельно в Git."
+          data-en="The v0.12.0 DOI covers the earlier archive; IPD-10 is published separately in Git."
+        >
+          DOI v0.12.0 относится к предыдущему архиву; IPD-10 опубликован
+          отдельно в Git.
+        </p>
+      </section>
       <section id="ipd09">
         <div class="tag">20 / IPD-09 · conditioning audit</div>
         <h2
@@ -6862,7 +7097,7 @@
         </p>
       </section>
       <footer>
-        Φ · TMI / IPD-01–09 · v0.12 ·
+        Φ · TMI / IPD-01–10 · v0.13 ·
         <span
           data-ru="исследовательский черновик · автономный HTML"
           data-en="research draft · standalone HTML"

@@ -55,3 +55,8 @@ Original 1GB-per-network archives remain unchanged locally and publicly availabl
 ## Archival citation
 
 The v0.12.0 GitHub release was automatically archived by the enabled Zenodo–GitHub integration. `.zenodo.json` supplies author/ORCID, secondary-dataset attribution, scientific limitations and archive metadata; `CITATION.cff` supports citation. Zenodo preservation is confirmed; release/zenodo-v0.12.0-verification.json records the download checksum and exact tagged-file comparison. `reader/published/` fixes the current public RU/EN reading, including the findings-first editorial view. Source dataset DOI3521009 identifies the original data, not this software release.
+
+
+## IPD-10 diagnostic stage
+
+[Protocol](experiments/IPD-10/PROTOCOL.md) · [Results and limits](experiments/IPD-10/RESULT.md) · [Verification](results/IPD-10-20261203/verification.json).96/96 independent ranks/D agree; valley survives24/24 network-setting cases at ridge.01; simple five-node model produces0/120 seed-setting valleys. Cause and channel mapping remain open. Raw model trajectories and negative outcomes retained. Existing v0.12.0 DOI predates this stage.
