@@ -1,0 +1,7 @@
+# IPD-21 — Low-band degradation persists after phase randomization
+
+At index 20 the mean edge distinguishability D was .7318 with the 1150–1180 Hz core alone and .4751 with the native 500–749 Hz component added. With equal amplitudes and randomized phases in that added band, mean D was .5032 for shared rotations and .4909 for independent rotations. Both manipulations left D below the core-only value in every network and seed. Independent rotations improved mean D versus native in R13 and R14, lowered it in R12, and left R11 nearly unchanged. Across the four networks the shared control performed slightly better on average than independent rotations, with mixed directions by network.
+
+The original phase arrangement of the added band is therefore unnecessary for most of the deterioration at the tested native powers. The surrogates retain within-channel spectra and per-channel power. Shared rotations also preserve within-band cross spectra while changing timing relative to the core. These tests do not distinguish frequency content from the per-channel power distribution or estimator normalization. They address a refitted estimator on existing recordings from one apparatus. Mapping is assumed.
+
+Both baselines replayed IPD-20 in all networks. Fourier checks passed and all 48 aggregates were reproduced from 42 saved ranks each. Inputs, matrices, errors and negative outcomes are retained.
