@@ -1,0 +1,5 @@
+# IPD-36 — Known-middle intervention succeeds in retrospective replay
+
+Selection on the nine other networks chose gain 1 at index 20 in all ten folds. With gain zero fixed at indices 5 and 95, all ten passed the original criterion (mean middle +.08898). The R15–R20 subset passed 6/6 (mean +.09612). Fixed gain .25 in the middle passed 8/10 (mean +.01912) and 5/6 in R15–R20 (mean +.02327); R12 and R18 declined. Endpoint changes are identically zero by construction.
+
+This comparison is conditional on knowing the experimental anchor and on the assumed channel ordering. Optimizer folds exclude each evaluated network, but the policy was designed after these ten networks were inspected. It is not a prospective test, does not identify a middle regime from signals, and does not change the original blind configuration result of 4/6. The result isolates how much performance was available from known-regime routing on the existing grid. A prospective test needs unseen recordings and a fixed definition of the middle regime beyond the single tested anchor.
