@@ -12,8 +12,11 @@ from .spectroscopy import append_rows
 
 def fit_scores(a,b,c,d,ridges,gram=False):
     n=b.shape[1]; cols=np.arange(a.shape[1]); ms=[]
+    width, remainder = divmod(a.shape[1], n)
+    if not width or remainder:
+        raise ValueError("Predictors must have equal feature counts per source")
     for removed in range(-1,n):
-        keep=cols if removed<0 else cols[cols//2!=removed]
+        keep=cols if removed<0 else cols[cols//width!=removed]
         x=a[:,keep]; z=c[:,keep]
         if gram:
             g=x.T@x/len(x); h=x.T@b/len(x)
