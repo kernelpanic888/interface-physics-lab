@@ -1,0 +1,3 @@
+# IPD-34 — Top-decile stability is a poorer selection criterion
+The top-decile rule passed 2/10 previously examined configurations and 0/6 of the former prospective set R15–R20 in this retrospective replay. Whole-rank Spearman replay reproduced all 30 frozen choices and passes 8/10 (4/6 on R15–R20).
+R17: the alternative rule retained zero middle improvement and added a strong loss of .045. R20: it brought the strong loss inside tolerance (−.0081 versus −.0230), but removed middle improvement. Neither failure passed the joint criterion. Top-list overlap and topology accuracy can diverge. The cutoff was fixed for this diagnostic. All 240 candidate rows and 60 decisions are retained. The results do not alter the prospective verdict or verify physical channel mapping.
