@@ -1,0 +1,16 @@
+{
+  "data/raw/ipd09/R11/ST_5_1.dat": "4c24fb19cc96bd31ff2cf76a6da20ed8e67ba624d534eee353cc4478607b4846",
+  "data/raw/ipd09/R11/ST_20_1.dat": "7118dcbc656c15e979767765c8ff2afca7f802cf51badafee9df0aa7a48483de",
+  "data/raw/ipd09/R11/ST_95_1.dat": "3d28d1ad6ab172d2eb30281c9515e73fceefba155f53fb0c059e787bc8bc9d31",
+  "data/raw/ipd09/R12/ST_5_1.dat": "469a7c51c6593272f4b03fe6a5480e6a81053724fe9c1680dc0cc396c251f4cb",
+  "data/raw/ipd09/R12/ST_20_1.dat": "997734cf96f571000fa77b4191bf673c7487d54aad4ff95cc99c1e74b33a7bd0",
+  "data/raw/ipd09/R12/ST_95_1.dat": "6b255a5fd91b2e7b47f475d5f1081268e0dfa9f04583443f29e3b65be117062f",
+  "data/raw/ipd09/R13/ST_5_1.dat": "3289ac207f55e5eebc1bee288c067b9037b5cf01727e316144d23633de2a4e5a",
+  "data/raw/ipd09/R13/ST_20_1.dat": "daf20db38eccf0c28ec46d842ab998b835ed2a11f694cf8c6909da436201f812",
+  "data/raw/ipd09/R13/ST_95_1.dat": "c5de737f33c5900a95b7759c156af41ddeff065a3c67bd3277aa773d287143f6",
+  "data/raw/ipd09/R14/ST_5_1.dat": "087ffdf2cf8407f17698fe439089f2fbc98bec5ded0ab0621c9c3e547a55cbac",
+  "data/raw/ipd09/R14/ST_20_1.dat": "c7a34b5d45477065b4c9fb3e0ec554e32adf41aef574456d016106239447d656",
+  "data/raw/ipd09/R14/ST_95_1.dat": "def1948d3eb89750ce0af26b7ec5b9f6fb375ba92108aea6002c03f63f8cf716",
+  "results/IPD-27-same-history/metrics.csv": "eea79f67a007389d140ddf3fa2bd9ac68dc5a5b3eb969b39066ef69af14cd0ef",
+  "results/IPD-28-gain-grid/metrics.csv": "2fd215af1d130636f6e3c31d1fd20428871ff367ac46ccc4d48be886031e56e8"
+}
