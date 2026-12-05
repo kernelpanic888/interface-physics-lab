@@ -1,0 +1,169 @@
+{
+  "source_sha256": "2641e19f7d43809bb5e33cb025caf6cdc9c2ac83c198282aa21e486c3e192e90",
+  "records": 4200,
+  "bins": 67200,
+  "results": [
+    {
+      "index": "5",
+      "mode": "measured",
+      "repeat": "1",
+      "records": 98,
+      "networks": 20,
+      "positive": 14,
+      "median": 0.14137891717338172
+    },
+    {
+      "index": "5",
+      "mode": "measured",
+      "repeat": "3",
+      "records": 100,
+      "networks": 20,
+      "positive": 11,
+      "median": 0.016285934827924793
+    },
+    {
+      "index": "5",
+      "mode": "raw",
+      "repeat": "1",
+      "records": 217,
+      "networks": 20,
+      "positive": 6,
+      "median": -0.041229482509236526
+    },
+    {
+      "index": "5",
+      "mode": "raw",
+      "repeat": "3",
+      "records": 225,
+      "networks": 20,
+      "positive": 7,
+      "median": -0.0875431231371563
+    },
+    {
+      "index": "5",
+      "mode": "zero_phase",
+      "repeat": "1",
+      "records": 218,
+      "networks": 20,
+      "positive": 7,
+      "median": -0.036444634305569816
+    },
+    {
+      "index": "5",
+      "mode": "zero_phase",
+      "repeat": "3",
+      "records": 225,
+      "networks": 20,
+      "positive": 7,
+      "median": -0.08727312405053136
+    },
+    {
+      "index": "20",
+      "mode": "measured",
+      "repeat": "1",
+      "records": 125,
+      "networks": 20,
+      "positive": 14,
+      "median": 0.06628608036716989
+    },
+    {
+      "index": "20",
+      "mode": "measured",
+      "repeat": "3",
+      "records": 127,
+      "networks": 20,
+      "positive": 13,
+      "median": 0.04699319636951239
+    },
+    {
+      "index": "20",
+      "mode": "raw",
+      "repeat": "1",
+      "records": 268,
+      "networks": 20,
+      "positive": 3,
+      "median": -0.10536015576563797
+    },
+    {
+      "index": "20",
+      "mode": "raw",
+      "repeat": "3",
+      "records": 263,
+      "networks": 20,
+      "positive": 6,
+      "median": -0.07592535503201543
+    },
+    {
+      "index": "20",
+      "mode": "zero_phase",
+      "repeat": "1",
+      "records": 268,
+      "networks": 20,
+      "positive": 3,
+      "median": -0.10811156147338208
+    },
+    {
+      "index": "20",
+      "mode": "zero_phase",
+      "repeat": "3",
+      "records": 263,
+      "networks": 20,
+      "positive": 6,
+      "median": -0.07577078442491353
+    },
+    {
+      "index": "95",
+      "mode": "measured",
+      "repeat": "1",
+      "records": 17,
+      "networks": 8,
+      "positive": 2,
+      "median": -0.04166430785251479
+    },
+    {
+      "index": "95",
+      "mode": "measured",
+      "repeat": "3",
+      "records": 18,
+      "networks": 9,
+      "positive": 7,
+      "median": 0.02045125461054664
+    },
+    {
+      "index": "95",
+      "mode": "raw",
+      "repeat": "1",
+      "records": 8,
+      "networks": 4,
+      "positive": 1,
+      "median": -0.1142600383373005
+    },
+    {
+      "index": "95",
+      "mode": "raw",
+      "repeat": "3",
+      "records": 6,
+      "networks": 2,
+      "positive": 0,
+      "median": -0.185573922190439
+    },
+    {
+      "index": "95",
+      "mode": "zero_phase",
+      "repeat": "1",
+      "records": 8,
+      "networks": 4,
+      "positive": 1,
+      "median": -0.11427130955839017
+    },
+    {
+      "index": "95",
+      "mode": "zero_phase",
+      "repeat": "3",
+      "records": 6,
+      "networks": 2,
+      "positive": 0,
+      "median": -0.1855700722284964
+    }
+  ]
+}
