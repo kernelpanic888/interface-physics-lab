@@ -1,0 +1,2 @@
+# IPD-156 — Homogeneous relaxation model strong-anchor continuation
+Frozen IPD-155 homogeneous candidate typical diode RC58kΩ zrate .9 selected only by pooled zero data. Continue all 18 exact original states R12–R20 through 21..95, original params/clock files, .30 gain, 32 substeps, 0.5s burn +1s, no refitting. Retain all voltage/state files and hashes. Evaluate full D dip plus signed half phase reversal, and quantitative mean D, graph margin and leaf/core values against measured and prior IPD-154. No theory or hardware claim from a successful match alone.
