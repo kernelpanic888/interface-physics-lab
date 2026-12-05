@@ -1,0 +1,2 @@
+# IPD-105 — Resolve the direct-return numerical floor
+Repeat IPD-104 at the same four K values, exactly the original three 1e-4 V perturbations and unperturbed reference, RK4 at 128,256,512 subdivisions. Report all final median return distances and comparisons to the zero-perturbation numerical floor; retain strict <1e-5 V criterion for small perturbations. No changes to time horizon, section or orbit reference. A stable local motif does not establish whole-network physical causation.
