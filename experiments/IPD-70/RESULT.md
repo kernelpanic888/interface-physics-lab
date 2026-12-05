@@ -1,0 +1,7 @@
+# IPD-70 — Literal nominal circuit equations fail to produce bounded oscillations
+
+The first RK4 run aborted with a nonfinite state before recording any retained samples. The failure was retained. A bounded diagnostic then recorded the first sample where any state exceeds 1e6 V. All nine initial-condition/step-size combinations escape within 1.74–6.57 ms; the escape sample is identical across all three time steps for each initial state. No simulated retained spectrum is available.
+
+The literal uncoupled linearization in the G=0 branch has eigenvalues approximately −6631, +7655, −10000 per second. In particular the v1–v2 off-diagonal terms are both negative in the printed equations. This gives positive feedback in the linear branch. The result flags a potential sign/transcription discrepancy or omitted circuit behavior; it does not support silently changing the printed equation or claiming the experimental oscillator is unstable. Measured index-zero summaries from 840 channels are retained separately.
+
+Source: PMC6961064, equations (1)–(3), Table 1, DOI 10.1016/j.dib.2019.105012. The cited related sources DOI 10.1016/j.dib.2016.03.097 and 10.1038/srep10829 need a sign and parameter audit; direct HTML access returned reCAPTCHA or an inaccessible page. The next test will derive the circuit coefficients from the schematic and cross-check the referenced Rössler-like equations, preserving the literal failure.
