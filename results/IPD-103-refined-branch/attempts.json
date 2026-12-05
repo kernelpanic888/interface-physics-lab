@@ -1,0 +1,1005 @@
+[
+  {
+    "K": 0.421,
+    "guess": "secant",
+    "success": true,
+    "closure": 1.5628681402492105e-11,
+    "accepted": true,
+    "period": 8.938599174418211,
+    "parameters": [
+      2.1099308829302856,
+      0.00014011283407144645,
+      1.8060034355719847,
+      -0.5808637918673012,
+      1.0677318923416401,
+      8.938599174418211
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.422,
+    "guess": "secant",
+    "success": true,
+    "closure": 2.1432253434098525e-09,
+    "accepted": true,
+    "period": 8.938660687801221,
+    "parameters": [
+      2.1107872054302788,
+      0.0001401114516019658,
+      1.8058492561908746,
+      -0.580924062844503,
+      1.06778703838594,
+      8.938660687801221
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.423,
+    "guess": "secant",
+    "success": true,
+    "closure": 2.832003408848962e-09,
+    "accepted": true,
+    "period": 8.938722177591,
+    "parameters": [
+      2.111643649397379,
+      0.00014011009430851023,
+      1.8056952066816518,
+      -0.5809847353074161,
+      1.0678423538587498,
+      8.938722177591
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.424,
+    "guess": "secant",
+    "success": true,
+    "closure": 1.3168173643821122e-09,
+    "accepted": true,
+    "period": 8.938783634841707,
+    "parameters": [
+      2.112500202755003,
+      0.00014010876569566804,
+      1.8055412932210784,
+      -0.5810458053708873,
+      1.0678978559484675,
+      8.938783634841707
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.425,
+    "guess": "secant",
+    "success": true,
+    "closure": 2.433054219338263e-09,
+    "accepted": true,
+    "period": 8.938845085554155,
+    "parameters": [
+      2.1133568969596603,
+      0.00014010745541496894,
+      1.805387498291616,
+      -0.5811072834028975,
+      1.0679534935802002,
+      8.938845085554155
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.426,
+    "guess": "secant",
+    "success": true,
+    "closure": 4.979471274284102e-10,
+    "accepted": true,
+    "period": 8.938906512831752,
+    "parameters": [
+      2.1142137100592935,
+      0.0001401061701212858,
+      1.8052338334619062,
+      -0.5811691622873919,
+      1.068009299460912,
+      8.938906512831752
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.427,
+    "guess": "secant",
+    "success": true,
+    "closure": 2.870941422124531e-09,
+    "accepted": true,
+    "period": 8.93896791793335,
+    "parameters": [
+      2.1150706426880057,
+      0.00014010490927298958,
+      1.8050802979823828,
+      -0.5812314422960694,
+      1.0680652708373382,
+      8.93896791793335
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.428,
+    "guess": "secant",
+    "success": true,
+    "closure": 1.8147051900968522e-10,
+    "accepted": true,
+    "period": 8.939029306954453,
+    "parameters": [
+      2.1159277015474087,
+      0.0001401036704132423,
+      1.8049268878475055,
+      -0.5812941257145142,
+      1.0681213955212339,
+      8.939029306954453
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.429,
+    "guess": "secant",
+    "success": true,
+    "closure": 3.01211610385646e-09,
+    "accepted": true,
+    "period": 8.939090670116281,
+    "parameters": [
+      2.1167848734852917,
+      0.00014010245737298616,
+      1.8047736097699936,
+      -0.5813572082510112,
+      1.068177692302702,
+      8.939090670116281
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.43,
+    "guess": "secant",
+    "success": true,
+    "closure": 2.2368291860683974e-10,
+    "accepted": true,
+    "period": 8.939152015746194,
+    "parameters": [
+      2.117642167987475,
+      0.00014010126681162738,
+      1.8046204582328222,
+      -0.5814206931214637,
+      1.068234144639098,
+      8.939152015746194
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.431,
+    "guess": "secant",
+    "success": true,
+    "closure": 1.5250267493854729e-09,
+    "accepted": true,
+    "period": 8.939213336668846,
+    "parameters": [
+      2.118499575149248,
+      0.00014010010152741212,
+      1.8044674381841477,
+      -0.5814845770795812,
+      1.068290766230046,
+      8.939213336668846
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.432,
+    "guess": "secant",
+    "success": true,
+    "closure": 4.481871262750424e-10,
+    "accepted": true,
+    "period": 8.93927463820992,
+    "parameters": [
+      2.1193571007206633,
+      0.00014009895936680476,
+      1.8043145461302759,
+      -0.5815488620928743,
+      1.0683475463749517,
+      8.93927463820992
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.433,
+    "guess": "secant",
+    "success": true,
+    "closure": 5.8061849155199496e-11,
+    "accepted": true,
+    "period": 8.939335913365563,
+    "parameters": [
+      2.1202147349830764,
+      0.00014009784305921082,
+      1.8041617868919073,
+      -0.5816135449506002,
+      1.0684044984344905,
+      8.939335913365563
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.434,
+    "guess": "secant",
+    "success": false,
+    "closure": 3.1077016779245054e-09,
+    "accepted": true,
+    "period": 8.939390399994961,
+    "parameters": [
+      2.1210755940713852,
+      0.0001625047945963034,
+      1.8040139684433756,
+      -0.5816677052838364,
+      1.068455784849439,
+      8.939390399994961
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.435,
+    "guess": "secant",
+    "success": false,
+    "closure": 0.0005509624994889712,
+    "accepted": false,
+    "period": 8.93932933849649,
+    "parameters": [
+      2.1217938567452372,
+      0.00018599638417262425,
+      1.8038032176506005,
+      -0.5816311225894178,
+      1.0686510706547925,
+      8.93932933849649
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.435,
+    "guess": "last",
+    "success": true,
+    "closure": 3.1241172184113626e-11,
+    "accepted": true,
+    "period": 8.939147497588507,
+    "parameters": [
+      2.122071631384044,
+      0.0011685836644265415,
+      1.8040778631573484,
+      -0.5812422414854262,
+      1.0682518188461105,
+      8.939147497588507
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.436,
+    "guess": "secant",
+    "success": false,
+    "closure": 1.3093979235019937e-09,
+    "accepted": true,
+    "period": 8.938556708897796,
+    "parameters": [
+      2.123221436900748,
+      0.0033259491164009673,
+      1.8043902222434274,
+      -0.5802530519430695,
+      1.067747344004732,
+      8.938556708897796
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.437,
+    "guess": "secant",
+    "success": false,
+    "closure": 1.5629168902419603e-09,
+    "accepted": true,
+    "period": 8.93758526569073,
+    "parameters": [
+      2.1245321304877374,
+      0.006744032857610629,
+      1.8049759556873288,
+      -0.5786416705703392,
+      1.0669098291023216,
+      8.93758526569073
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.438,
+    "guess": "secant",
+    "success": true,
+    "closure": 7.095306745369986e-10,
+    "accepted": true,
+    "period": 8.936148270285669,
+    "parameters": [
+      2.1260288450722267,
+      0.01170566095553345,
+      1.8058983579723464,
+      -0.5762604173385569,
+      1.065657616003294,
+      8.936148270285669
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.439,
+    "guess": "secant",
+    "success": true,
+    "closure": 4.118809916207241e-10,
+    "accepted": true,
+    "period": 8.934109082570334,
+    "parameters": [
+      2.1277490224745814,
+      0.018570873570038962,
+      1.8072600133012768,
+      -0.5728683209834294,
+      1.0638562069574697,
+      8.934109082570334
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.44,
+    "guess": "secant",
+    "success": true,
+    "closure": 4.996906210179765e-10,
+    "accepted": true,
+    "period": 8.931247240311695,
+    "parameters": [
+      2.1297430932347865,
+      0.027795117680594287,
+      1.80922820158321,
+      -0.5680688211168068,
+      1.0612815514177902,
+      8.931247240311695
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.441,
+    "guess": "secant",
+    "success": true,
+    "closure": 4.329672656702721e-10,
+    "accepted": true,
+    "period": 8.92717898012771,
+    "parameters": [
+      2.1320837249706583,
+      0.04058600206596877,
+      1.8120979187837647,
+      -0.561154599472635,
+      1.057528387748453,
+      8.92717898012771
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.442,
+    "guess": "secant",
+    "success": true,
+    "closure": 7.347708343822377e-10,
+    "accepted": true,
+    "period": 8.921130988122703,
+    "parameters": [
+      2.1348846353104274,
+      0.059480543524837566,
+      1.816472855309689,
+      -0.5506571304929796,
+      1.05174134267794,
+      8.921130988122703
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.443,
+    "guess": "secant",
+    "success": false,
+    "closure": 0.0004181028411498886,
+    "accepted": false,
+    "period": 8.914858564435047,
+    "parameters": [
+      2.13716271629262,
+      0.07867193661794991,
+      1.82104482243431,
+      -0.5397735223446923,
+      1.0459908645298552,
+      8.914858564435047
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last five Jacobian evaluations."
+  },
+  {
+    "K": 0.443,
+    "guess": "last",
+    "success": true,
+    "closure": 5.5557039600904926e-11,
+    "accepted": true,
+    "period": 8.911007106918095,
+    "parameters": [
+      2.138335028591873,
+      0.09158635594268519,
+      1.8240212262665858,
+      -0.5324400273057288,
+      1.0414633345183715,
+      8.911007106918095
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.444,
+    "guess": "secant",
+    "success": false,
+    "closure": 8.827805107481304e-05,
+    "accepted": false,
+    "period": 8.877946986918166,
+    "parameters": [
+      2.1415241432937,
+      0.20402243816923057,
+      1.8503756250936836,
+      -0.46594988968238504,
+      1.001685349317823,
+      8.877946986918166
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.444,
+    "guess": "last",
+    "success": false,
+    "closure": 9.699302477795227e-05,
+    "accepted": false,
+    "period": 8.878690915415762,
+    "parameters": [
+      2.1415931053281723,
+      0.20130727090912628,
+      1.8497553859882185,
+      -0.46761428283921647,
+      1.00276387547176,
+      8.878690915415762
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last five Jacobian evaluations."
+  },
+  {
+    "K": 0.445,
+    "guess": "secant",
+    "success": false,
+    "closure": 0.0012262956332400972,
+    "accepted": false,
+    "period": 8.880676924669793,
+    "parameters": [
+      2.141936827538818,
+      0.19272673700546972,
+      1.8478329078819573,
+      -0.4728492801387122,
+      1.0068219091388606,
+      8.880676924669793
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.445,
+    "guess": "last",
+    "success": false,
+    "closure": 0.0010495455213961568,
+    "accepted": false,
+    "period": 8.873209289230216,
+    "parameters": [
+      2.141241100103644,
+      0.2200881156797975,
+      1.8538880682301047,
+      -0.45568300282263613,
+      0.9957321440469327,
+      8.873209289230216
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last five Jacobian evaluations."
+  },
+  {
+    "K": 0.446,
+    "guess": "secant",
+    "success": false,
+    "closure": 0.0023121599636283055,
+    "accepted": false,
+    "period": 8.872931734840314,
+    "parameters": [
+      2.141634867064253,
+      0.2192496927227587,
+      1.8540319485779353,
+      -0.4567094840781152,
+      0.9972242055817595,
+      8.872931734840314
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last five Jacobian evaluations."
+  },
+  {
+    "K": 0.446,
+    "guess": "last",
+    "success": false,
+    "closure": 0.002136695610592266,
+    "accepted": false,
+    "period": 8.864217245007733,
+    "parameters": [
+      2.1400202425904054,
+      0.25130899151162683,
+      1.8614327888959676,
+      -0.43575851378343755,
+      0.9840602627149403,
+      8.864217245007733
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.447,
+    "guess": "secant",
+    "success": false,
+    "closure": 0.0029291589222745734,
+    "accepted": false,
+    "period": 8.85863241425911,
+    "parameters": [
+      2.1385153627609443,
+      0.27189205920207304,
+      1.8659770093817833,
+      -0.42193736936222,
+      0.9751699375898768,
+      8.85863241425911
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last five Jacobian evaluations."
+  },
+  {
+    "K": 0.447,
+    "guess": "last",
+    "success": false,
+    "closure": 0.002680867070289945,
+    "accepted": false,
+    "period": 8.834733817856165,
+    "parameters": [
+      2.1256465429073956,
+      0.3644558435659318,
+      1.8885255664974705,
+      -0.35330587715552336,
+      0.9280347676211697,
+      8.834733817856165
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last five Jacobian evaluations."
+  },
+  {
+    "K": 0.448,
+    "guess": "secant",
+    "success": false,
+    "closure": 0.00412161621359411,
+    "accepted": false,
+    "period": 8.837016497476846,
+    "parameters": [
+      2.1277381319825333,
+      0.35301906540676514,
+      1.8866591757950155,
+      -0.3638261140140226,
+      0.9364592902508008,
+      8.837016497476846
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last five Jacobian evaluations."
+  },
+  {
+    "K": 0.448,
+    "guess": "last",
+    "success": false,
+    "closure": 0.003561278587345559,
+    "accepted": false,
+    "period": 8.846678595088651,
+    "parameters": [
+      2.1336573325506185,
+      0.31799343252005063,
+      1.8763122012300448,
+      -0.3891712611602003,
+      0.952919205888239,
+      8.846678595088651
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last five Jacobian evaluations."
+  },
+  {
+    "K": 0.449,
+    "guess": "secant",
+    "success": false,
+    "closure": 0.005385491720326779,
+    "accepted": false,
+    "period": 8.837530064163355,
+    "parameters": [
+      2.1298085431411033,
+      0.34838299152278307,
+      1.8860516063493742,
+      -0.36808697674023366,
+      0.9411916778891863,
+      8.837530064163355
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last five Jacobian evaluations."
+  },
+  {
+    "K": 0.449,
+    "guess": "last",
+    "success": false,
+    "closure": 0.004205038494792793,
+    "accepted": false,
+    "period": 8.837802441679385,
+    "parameters": [
+      2.128783818090512,
+      0.35207449979248445,
+      1.8848464381943937,
+      -0.36403733163585456,
+      0.9356461872197572,
+      8.837802441679385
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.45,
+    "guess": "secant",
+    "success": false,
+    "closure": 1.139925813223308e-09,
+    "accepted": false,
+    "period": 8.783853680133534,
+    "parameters": [
+      1.9738664500233467,
+      0.6532408677501685,
+      1.9738664679688551,
+      2.5497408925498722e-08,
+      0.6532408327266658,
+      8.783853680133534
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.45,
+    "guess": "last",
+    "success": false,
+    "closure": 0.004874716225904729,
+    "accepted": false,
+    "period": 8.837668492698054,
+    "parameters": [
+      2.1289500799368173,
+      0.3511907943362456,
+      1.8846034440092654,
+      -0.3638586032126364,
+      0.936616754853435,
+      8.837668492698054
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.451,
+    "guess": "secant",
+    "success": false,
+    "closure": 0.005351294289750646,
+    "accepted": false,
+    "period": 8.829632903961407,
+    "parameters": [
+      2.122731489122199,
+      0.3817226896319197,
+      1.892448437748263,
+      -0.3382664673895103,
+      0.9189877135030445,
+      8.829632903961407
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last five Jacobian evaluations."
+  },
+  {
+    "K": 0.451,
+    "guess": "last",
+    "success": false,
+    "closure": 4.570164491918509e-06,
+    "accepted": false,
+    "period": 8.783853136220152,
+    "parameters": [
+      1.9737525633728916,
+      0.653347425663604,
+      1.9739027768502513,
+      0.0002063777016421089,
+      0.6530676113934527,
+      8.783853136220152
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last five Jacobian evaluations."
+  },
+  {
+    "K": 0.452,
+    "guess": "secant",
+    "success": false,
+    "closure": 2.3449663664868917e-09,
+    "accepted": false,
+    "period": 8.783853680293094,
+    "parameters": [
+      1.9738664704878492,
+      0.6532408459455767,
+      1.973866461729194,
+      -1.3951498287416552e-08,
+      0.6532408669457728,
+      8.783853680293094
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.452,
+    "guess": "last",
+    "success": false,
+    "closure": 0.008113552345073848,
+    "accepted": false,
+    "period": 8.853095172356829,
+    "parameters": [
+      2.1398865801960163,
+      0.28454653017161635,
+      1.8694914079267524,
+      -0.413804044778378,
+      0.9742197541392402,
+      8.853095172356829
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.453,
+    "guess": "secant",
+    "success": false,
+    "closure": 0.0019807125459189666,
+    "accepted": false,
+    "period": 8.786061409739721,
+    "parameters": [
+      2.018851402886318,
+      0.6067385097361999,
+      1.958045379685609,
+      -0.08304871031930927,
+      0.7220537256074215,
+      8.786061409739721
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.453,
+    "guess": "last",
+    "success": false,
+    "closure": 0.009954483337580537,
+    "accepted": false,
+    "period": 8.89559004073887,
+    "parameters": [
+      2.1425198796900315,
+      0.13263620381175834,
+      1.830455106969579,
+      -0.50485323284574,
+      1.0297851911402958,
+      8.89559004073887
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last five Jacobian evaluations."
+  },
+  {
+    "K": 0.454,
+    "guess": "secant",
+    "success": true,
+    "closure": 5.378408093097795e-09,
+    "accepted": false,
+    "period": 8.78385367879798,
+    "parameters": [
+      1.973866443071646,
+      0.653240877336125,
+      1.9738664711183727,
+      4.0294588427617727e-08,
+      0.6532408212931022,
+      8.78385367879798
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.454,
+    "guess": "last",
+    "success": false,
+    "closure": 3.93599136481268e-09,
+    "accepted": false,
+    "period": 8.783853680072585,
+    "parameters": [
+      1.97386644667377,
+      0.6532408728523271,
+      1.973866468987812,
+      3.31169309213184e-08,
+      0.6532408254163858,
+      8.783853680072585
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.455,
+    "guess": "secant",
+    "success": false,
+    "closure": 1.3730851927064135e-08,
+    "accepted": false,
+    "period": 8.783853674077001,
+    "parameters": [
+      1.973866649991672,
+      0.653240687768779,
+      1.9738664102680994,
+      -3.363827087518796e-07,
+      0.6532411481814396,
+      8.783853674077001
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.455,
+    "guess": "last",
+    "success": true,
+    "closure": 8.41853902370514e-10,
+    "accepted": false,
+    "period": 8.783853681272053,
+    "parameters": [
+      1.973866471716374,
+      0.6532408445864448,
+      1.9738664608808645,
+      -1.5341751551575593e-08,
+      0.6532408659139033,
+      8.783853681272053
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.456,
+    "guess": "secant",
+    "success": true,
+    "closure": 1.790726275420042e-09,
+    "accepted": false,
+    "period": 8.783853680419183,
+    "parameters": [
+      1.973866464188961,
+      0.6532408532703637,
+      1.9738664634819194,
+      -1.2443688200193244e-09,
+      0.6532408552310986,
+      8.783853680419183
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.456,
+    "guess": "last",
+    "success": true,
+    "closure": 4.57374167088371e-10,
+    "accepted": false,
+    "period": 8.783853680622403,
+    "parameters": [
+      1.9738664615740058,
+      0.6532408560199519,
+      1.9738664643124213,
+      4.054296786331856e-09,
+      0.6532408500426957,
+      8.783853680622403
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.457,
+    "guess": "secant",
+    "success": true,
+    "closure": 2.7934899628461997e-08,
+    "accepted": false,
+    "period": 8.783853680040538,
+    "parameters": [
+      1.9738659488184498,
+      0.6532413229897754,
+      1.973866630894527,
+      9.163058045455693e-07,
+      0.6532400835418632,
+      8.783853680040538
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.457,
+    "guess": "last",
+    "success": true,
+    "closure": 9.064580874647734e-10,
+    "accepted": false,
+    "period": 8.783853681537073,
+    "parameters": [
+      1.9738664629459712,
+      0.6532408528339521,
+      1.973866463483363,
+      7.778411729178626e-10,
+      0.6532408517229856,
+      8.783853681537073
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.458,
+    "guess": "secant",
+    "success": true,
+    "closure": 1.6223153809124453e-09,
+    "accepted": false,
+    "period": 8.783853680410695,
+    "parameters": [
+      1.973866470299553,
+      0.6532408464489912,
+      1.9738664620175024,
+      -1.2947372157532871e-08,
+      0.6532408657428375,
+      8.783853680410695
+    ],
+    "message": "The solution converged."
+  },
+  {
+    "K": 0.458,
+    "guess": "last",
+    "success": false,
+    "closure": 0.01854330897966329,
+    "accepted": false,
+    "period": 8.894517351019598,
+    "parameters": [
+      2.1405134565821675,
+      0.11887505863309553,
+      1.8338614055632931,
+      -0.513269474356992,
+      1.0474235179508886,
+      8.894517351019598
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.459,
+    "guess": "secant",
+    "success": false,
+    "closure": 6.36576787210623e-09,
+    "accepted": false,
+    "period": 8.783853682194419,
+    "parameters": [
+      1.9738664958036196,
+      0.653240821347258,
+      1.973866452755714,
+      -5.8617371823965034e-08,
+      0.6532409012419703,
+      8.783853682194419
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.459,
+    "guess": "last",
+    "success": false,
+    "closure": 5.90554580398871e-10,
+    "accepted": false,
+    "period": 8.783853681587578,
+    "parameters": [
+      1.9738664608667187,
+      0.6532408547297213,
+      1.9738664640956942,
+      4.539840972372001e-09,
+      0.6532408484363541,
+      8.783853681587578
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.46,
+    "guess": "secant",
+    "success": false,
+    "closure": 2.572929939216553e-09,
+    "accepted": false,
+    "period": 8.783853678464869,
+    "parameters": [
+      1.9738664776853236,
+      0.6532408439311522,
+      1.973866460282562,
+      -2.44612532419106e-08,
+      0.6532408778540713,
+      8.783853678464869
+    ],
+    "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+  },
+  {
+    "K": 0.46,
+    "guess": "last",
+    "success": true,
+    "closure": 2.0883796254111837e-09,
+    "accepted": false,
+    "period": 8.783853677607002,
+    "parameters": [
+      1.9738664509876849,
+      0.653240871998137,
+      1.9738664684522282,
+      2.4825576344357937e-08,
+      0.6532408365594248,
+      8.783853677607002
+    ],
+    "message": "The solution converged."
+  }
+]
