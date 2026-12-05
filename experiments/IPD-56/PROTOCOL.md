@@ -1,0 +1,3 @@
+# IPD-56 — Common-neighbor multiplicity
+
+Use IPD-52 fits, both models and all anchors. Group the shared-endpoint distance-two alternatives by the number of common neighbors of the alternative's endpoints: one versus two or more. Reconstruct the unstratified D. Compare strata within the same direct edge only where both strata exist, weighting eligible edges equally within configuration. Report coverage before interpreting the contrast. Record each stratum's D and mean signed margin, and test descriptively whether the multi-neighbor penalty is larger at the middle anchor than both endpoints. The graph is fixed across anchors and the channel mapping assumption is inherited.
