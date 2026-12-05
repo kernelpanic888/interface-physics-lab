@@ -1,0 +1,3 @@
+# IPD-50 — Reverse the replicate split
+
+Refit the raw baseline and the four projected-whitened supplements from IPD-44 on repeat 3 and evaluate on repeat 1. Keep R11–R20, anchors 5, 20, 95, ridge .01 and the same windows and forward filtering. Recompute all training transformations on repeat 3. Compare within-direction paired gains, and deviations from the retained forward split, for each configuration. Primary descriptive checks are the sign and count of projected core middle gains, middle feature ordering and both endpoint tradeoffs. This is a split-sensitivity check using the same two recordings per condition.
