@@ -1,0 +1,22 @@
+network,edges,best_cut,bound,status,message,exact,mip_gap
+R1,42,37,37.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R2,42,36,36.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R3,42,35,35.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R4,42,36,36.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R5,42,37,37.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R6,42,37,37.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R7,42,38,38.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R8,42,39,39.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R9,42,38,38.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R10,42,38,38.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R11,42,36,36.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R12,42,38,38.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R13,42,37,37.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R14,42,36,36.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R15,42,36,35.99999999999999,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R16,42,36,36.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R17,42,37,37.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R18,42,37,37.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R19,42,36,36.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+R20,42,39,39.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
+SW,56,43,43.00000000000001,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1,0.0
