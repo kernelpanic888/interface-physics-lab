@@ -1,0 +1,2 @@
+# IPD-120 — Causal phase occupancy sensitivity
+Measured and raw nominal IPD-119 records. Fixed carriers 575,582,590 Hz and one-sided second-order low-pass envelope bandwidths 5,10,20 Hz. For .2–.9 s, 10 ms mean cosine blocks and threshold ±.7 as before. Report opposed minus aligned fraction and mean cosine per record, aggregate network medians and paired measured-minus-nominal differences by anchor, repeat, setting. Report every setting, not a selected optimum. Tests measurement robustness, not a causal mechanism.
