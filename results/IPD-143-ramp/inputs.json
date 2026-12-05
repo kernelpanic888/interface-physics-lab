@@ -1,0 +1,13 @@
+{
+  "results/IPD-140-coupling-scale/selection.json": "ff6ebd13d53eac20edf391d025f185a58498afbbb9cac87cc7c540edf2fcabb4",
+  "results/IPD-138-smooth-diode/typical.bin": "df02e9f985a93f43e8648ccd2dcfb500dacf65b3545c071d3002200536ae9d31",
+  "results/IPD-142-full-feedback/R1-adjacency.txt": "0a46027480ddc35b14d9459e1142032b3b5e12c0fd159a9fb5db7c70ec5d5257",
+  "results/IPD-142-full-feedback/R1-1113-clock.txt": "a87bbfa7db093ff2168c0999dbfb4ec9c54cf26eb71e81677d2185adbc5af0c7",
+  "results/IPD-142-full-feedback/R1-1130-clock.txt": "6e62df09e02568de105bbafbd26f63494f4ce9c8338b913a0371dd4159fec9d3",
+  "results/IPD-142-full-feedback/R11-adjacency.txt": "55e9ab703ce5b1fc3fe1a173e380c06fa339d6c3e814a6231db672c37e629857",
+  "results/IPD-142-full-feedback/R11-1113-clock.txt": "f5eefb193b8b2edd808e3fd342f7634839549a41f07e215c16525bb83d3cd6be",
+  "results/IPD-142-full-feedback/R11-1130-clock.txt": "ad45e953b0af84ffe3db274a7f4cdc15123e38941f39d8592ff1e3ea3f81c5ac",
+  "scripts/circuit_ipd143.cpp": "2d472929c733061e687bb54ed215501452ec406ed6cb87281d17c26f16117056",
+  "results/IPD-142-full-feedback/metrics.csv": "b34ed0e787b481da9c038759608f7dd4b4e5d6f259f901c3da8b3b2ff2206489",
+  "results/IPD-142-full-feedback/phase.csv": "37220f93827b92d1ef24d3f21fffe451aefcadf0487ff77387726835827aaf10"
+}

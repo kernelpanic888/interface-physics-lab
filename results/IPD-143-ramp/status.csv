@@ -1,0 +1,13 @@
+network,repeat,model,scale,status,completed
+R1,1,nominal,1,0,101
+R1,1,fixed,0.75,0,101
+R1,1,typical,0.5,0,101
+R1,3,nominal,1,0,101
+R1,3,fixed,0.75,0,101
+R1,3,typical,0.5,0,101
+R11,1,nominal,1,0,101
+R11,1,fixed,0.75,0,101
+R11,1,typical,0.5,0,101
+R11,3,nominal,1,0,101
+R11,3,fixed,0.75,0,101
+R11,3,typical,0.5,0,101
