@@ -1,0 +1,172 @@
+{
+  "R1": {
+    "path": "/Users/panic/Downloads/R1.7z",
+    "source": "https://zenodo.org/records/3521009/files/R1.7z",
+    "md5": "62498276b6fa90dd91cb2b7cc7688d3e",
+    "sha256": "83b9f3551343ac3dabad82d44290f5d53a6e585074776a9ae78f627cd2a6dfc8",
+    "members": {
+      "data/raw/ipd90/R1/ST_5_1.dat": "d46bebe42140c34ffd8cecd64c5f58a52c1176efba2aa55644d54eb463335591",
+      "data/raw/ipd90/R1/ST_5_2.dat": "e93659857a4269868b196c97e70cfecb0e946d5dbf6dac8390e9a2fda0e55e83",
+      "data/raw/ipd90/R1/ST_5_3.dat": "4f042442ceeb58cf7fb8ad7d67ccfd6873a92eb6215fcdea0393a32f598f9059",
+      "data/raw/ipd90/R1/ST_20_1.dat": "da1cbe720dcc3f6990b0f9aa114418c8bfbeb5582f3d4aba4e6f5f365221b8c8",
+      "data/raw/ipd90/R1/ST_20_2.dat": "23a5d5512be17fb0317ed90ea31614b230341666220ab030553828019c1bd91c",
+      "data/raw/ipd90/R1/ST_20_3.dat": "6b7272701beb741ed3ade6da1b407c8f780695c383ea5e3cbfc8ee8e8274cd41",
+      "data/raw/ipd90/R1/ST_95_1.dat": "97a030c56874624401df914794cdaade4e34e1e521ca4fc0d1af4630412d1ae8",
+      "data/raw/ipd90/R1/ST_95_2.dat": "f10a554e04a32afd65797a2d2f02984cf3455171cd8eb5dba7903a11dcbacb1c",
+      "data/raw/ipd90/R1/ST_95_3.dat": "4983f0e90918c4c6f5fc1fb16d64b2e811a54de0b0f20ae8e1d94875ff81fd30"
+    }
+  },
+  "R2": {
+    "path": "/Users/panic/Downloads/R2.7z",
+    "source": "https://zenodo.org/records/3521009/files/R2.7z",
+    "md5": "04091d5b4f934ab290f207665670f1ad",
+    "sha256": "8c45d02cb9a4a9d97ef07fe638b6a6d52f6faa7b5e051bce289dd9ac03f802d1",
+    "members": {
+      "data/raw/ipd90/R2/ST_5_1.dat": "c59fe509f6d609fe5da8eb7882cf5e2114980d372d437e3eb6e8ed5c7cc1185a",
+      "data/raw/ipd90/R2/ST_5_2.dat": "84cb1a942615b4a1513245115f9e5154262ca0a9cb0da2a85264f1fa77125deb",
+      "data/raw/ipd90/R2/ST_5_3.dat": "9f691b0390d3fc15ff5e37510619c6f738b76ec970a3b5e2c3924fcaf78969e6",
+      "data/raw/ipd90/R2/ST_20_1.dat": "6bf962129816ea4f30331fb204ac7d0f029504d2855570d901c9abb6b27b8d8c",
+      "data/raw/ipd90/R2/ST_20_2.dat": "d020f673efc97b01264659f07bb23c2f3d87e7623ec8649476761aea0cad3f53",
+      "data/raw/ipd90/R2/ST_20_3.dat": "8007688bc0289637f565732e05ab4b2ac5e4bb94e1c8be05b7c5848db1a706e5",
+      "data/raw/ipd90/R2/ST_95_1.dat": "a8b1ce303cdcfef2679ea880aa4f0879f9dc3517b58ac7585f1225be06dce33e",
+      "data/raw/ipd90/R2/ST_95_2.dat": "e0aa5260f1bf9267931d424f00f3e292da65687cdf8ac1cd9779ddf424a30908",
+      "data/raw/ipd90/R2/ST_95_3.dat": "2279250d75af6d17ac03775f06f89bf1cee36e0da7e241ddc4d4cee04b80c27e"
+    }
+  },
+  "R3": {
+    "path": "/Users/panic/Downloads/R3.7z",
+    "source": "https://zenodo.org/records/3521009/files/R3.7z",
+    "md5": "f179affa7c2ce5b601668a64846a47ec",
+    "sha256": "b9d4c81ed9a970eb09a1b3653688098d6e93299e8d183131c20f9a8689d8e963",
+    "members": {
+      "data/raw/ipd90/R3/ST_5_1.dat": "c0161e876359eebe6643c00bf6ee15205a1e3060b844bfd7538b5e277b7d0eaa",
+      "data/raw/ipd90/R3/ST_5_2.dat": "600424ce1e16acfdc5129c52f4af18a1c6a42938b7e9e26b6b9862512dcd0c06",
+      "data/raw/ipd90/R3/ST_5_3.dat": "33be214dd239d09a01215c9f42e15d6927f05f8f63c9df043895ff6f1ee301dd",
+      "data/raw/ipd90/R3/ST_20_1.dat": "d5371765a686232f21f2062bcb7a541e3aa4e63722cbfd2617e7575d93b3c760",
+      "data/raw/ipd90/R3/ST_20_2.dat": "04c6465b70944edca2f126ec0640732d94d4edc2d7551cff2acdde2a4678c7e9",
+      "data/raw/ipd90/R3/ST_20_3.dat": "c210058b90d22e22ce7913ee93e051fccf4918562166319317c13eca2e68b5d8",
+      "data/raw/ipd90/R3/ST_95_1.dat": "464fb178768be0c40ff4534f1638f8275cb6618105142db96172c5b11e86c721",
+      "data/raw/ipd90/R3/ST_95_2.dat": "b5d17fe3025a0e4101b9f05156b5e9ce4ef8d59c56517bea860b785a0c7cff96",
+      "data/raw/ipd90/R3/ST_95_3.dat": "3cd071a6d4db9d22d247340a529574bdce766b89c1272e4b8177b241bb225513"
+    }
+  },
+  "R4": {
+    "path": "/Users/panic/Downloads/R4.7z",
+    "source": "https://zenodo.org/records/3521009/files/R4.7z",
+    "md5": "412b001d7a3cc5f91466c1c016a0c076",
+    "sha256": "8a7b93318a94e425b110b3bc54c9b29978c6b4b3dcb8286fb4ddc78be618d44a",
+    "members": {
+      "data/raw/ipd90/R4/ST_5_1.dat": "e8c443d5c990153e70a6139e39780d87f47be099aaa57d81a1321f81c51cb39a",
+      "data/raw/ipd90/R4/ST_5_2.dat": "28dcd89aa650e372b8fb7d10b5d7feaaa2e052feb8b1d4a30ae9949c3d8f6357",
+      "data/raw/ipd90/R4/ST_5_3.dat": "c22694a20583d6c89145cd0b98c8308d4c0a30d5ffee84895d2ef13c14d7be6f",
+      "data/raw/ipd90/R4/ST_20_1.dat": "bd07a3f614efb74e87f155af9f5e7e4769b91e376b0e9bd86e62168289ef25e2",
+      "data/raw/ipd90/R4/ST_20_2.dat": "5b9f94ace1d362dd2d19a55e77e8929dc48055811dda9114b5de604beabbff72",
+      "data/raw/ipd90/R4/ST_20_3.dat": "48798e831e8282108d8cf5049de3e6d043e162b24432416e6e32b9035988531f",
+      "data/raw/ipd90/R4/ST_95_1.dat": "87ff8720901cb60ec1798c6f211394446b55849b48a032df0d1e77629db09dff",
+      "data/raw/ipd90/R4/ST_95_2.dat": "aaa654b8d03a81969f299d99e1e83d8a8080af8b680702776f187f644baef1e1",
+      "data/raw/ipd90/R4/ST_95_3.dat": "6c1c3afc914ef1aca59830c413896bf9815c6d5a12c6713899ee3209ee7ec111"
+    }
+  },
+  "R5": {
+    "path": "/Users/panic/Downloads/R5.7z",
+    "source": "https://zenodo.org/records/3521009/files/R5.7z",
+    "md5": "416055527168fc703f73b1768a28b03e",
+    "sha256": "8c236e7592a99abdc1623e059b7dc1effeb7e954be9472ba89d83e059e1aa3a3",
+    "members": {
+      "data/raw/ipd90/R5/ST_5_1.dat": "28ce1b5611d73a4a754027d9368667b657548d16f7b0a0d66483814db827ed10",
+      "data/raw/ipd90/R5/ST_5_2.dat": "5f9bccd978fac1cd12f327612257dd471c1019c4e468e75bbe2638e68f250be5",
+      "data/raw/ipd90/R5/ST_5_3.dat": "e5402db9926c41561d7018571c96bf941a82f439c5c067aa26d5fc2676e645b1",
+      "data/raw/ipd90/R5/ST_20_1.dat": "982f0bf00b560b93e609942bc3db9d4df0e2bc3bd69b48368fa73bf54184adbe",
+      "data/raw/ipd90/R5/ST_20_2.dat": "cd736d232fad02d60039b82842614b146baea7352f58f857c04846c01d2d4791",
+      "data/raw/ipd90/R5/ST_20_3.dat": "ef3cfda76bc7adb6ab9b2d8dee82fd6119c5478219d400e8394eacc8bb607dd9",
+      "data/raw/ipd90/R5/ST_95_1.dat": "9e301d8e574bd5c5ccd81f315270b0b9cfda1867b59502f97b8775064fb7c532",
+      "data/raw/ipd90/R5/ST_95_2.dat": "a93959d0adea5e96aebbf6a37490e2868c9c94bbf3fa435cbb4cc6dca4eea1de",
+      "data/raw/ipd90/R5/ST_95_3.dat": "5a54a835fb335c811ae28e9aeff8ce5ee9f5dc5c51b29ddd61528768e8dadfee"
+    }
+  },
+  "R6": {
+    "path": "/Users/panic/Downloads/R6.7z",
+    "source": "https://zenodo.org/records/3521009/files/R6.7z",
+    "md5": "da04f1f164fb29301285ac0cbef92c36",
+    "sha256": "4164f02cf4565d24c937ca18d56a0c5ba664e75f4e059ab76098e646466516b3",
+    "members": {
+      "data/raw/ipd90/R6/ST_5_1.dat": "8b9ea98819d923d068d9ac112cf7d9c7bb10644612770a5935dc1aa2e400a2fe",
+      "data/raw/ipd90/R6/ST_5_2.dat": "ac127ac0f27df39393ab03af5b2a109f8080e5938f1763467dd8808e3291a494",
+      "data/raw/ipd90/R6/ST_5_3.dat": "7a01759d635debda087fe18296bb49afe73d45966dafa2d661ac6cd9007460f5",
+      "data/raw/ipd90/R6/ST_20_1.dat": "c54912e3f0f398dfd6d98a8bdb2dca23044a61db80e2db09420bea53ac24b553",
+      "data/raw/ipd90/R6/ST_20_2.dat": "872f2b65a15bdb4ad7886cb1c33239be43c6574800478ae8ea184f5bc5863dc5",
+      "data/raw/ipd90/R6/ST_20_3.dat": "c426e4b229c3be178845d0ee00573c9e75b55db0dab4436a5ca288efb2fadef3",
+      "data/raw/ipd90/R6/ST_95_1.dat": "209f30e0df29dfc2620908b9a5e91dd47b39ea3445b08c1e7a78514acc62157d",
+      "data/raw/ipd90/R6/ST_95_2.dat": "7afba28b57d0542fb2135dd5a2b197c32120b03475b6cfc571d3636ddf754e9e",
+      "data/raw/ipd90/R6/ST_95_3.dat": "267980e95be039e32694bf6d9f9e66f5511d677fb65847e58684ccf105c1713d"
+    }
+  },
+  "R7": {
+    "path": "/Users/panic/Downloads/R7.7z",
+    "source": "https://zenodo.org/records/3521009/files/R7.7z",
+    "md5": "8a98e05629a8f6bc02ab6ec9f0f1fae6",
+    "sha256": "c082ad9ae198e95ac56e0b0afceca13582fd3fe014bdcec0613cec24f11c1b51",
+    "members": {
+      "data/raw/ipd90/R7/ST_5_1.dat": "7b8a90fabe87a8f5a4f95a2a439b0141c2f2bc76610ce72747b7542889db28ef",
+      "data/raw/ipd90/R7/ST_5_2.dat": "ea59cb0fd38c945cbdde74c724fcca4ef35770ee135e36ee657bbc280b12f2ae",
+      "data/raw/ipd90/R7/ST_5_3.dat": "e9bfe680775c14ffcbe827f7ba3ef927a20297c986c46085ef9a0f9960da164c",
+      "data/raw/ipd90/R7/ST_20_1.dat": "ea9fa325aac5ae65b383194c94b7eadbab60fe9719ccc6b87788d08e66edf61e",
+      "data/raw/ipd90/R7/ST_20_2.dat": "661e66041ef76ad81805775ec33ce0a6f8071f457e0178d58aef1c94886c7bbc",
+      "data/raw/ipd90/R7/ST_20_3.dat": "70c8e50168a2a718b1b417bff7acd152c836b9d231f092ee4a34646d29f6e8dc",
+      "data/raw/ipd90/R7/ST_95_1.dat": "8a76ff83334cbd86b38bab70891da9c23d9b0de64493f8fd988f7f59db529920",
+      "data/raw/ipd90/R7/ST_95_2.dat": "bdcb166c5b601ca3426a726b10849ebed38f36158b51af6fb2b6102cd0c846fe",
+      "data/raw/ipd90/R7/ST_95_3.dat": "b5d49645cc32308540539113ea526fd59344b94239285495859519f17fbf9946"
+    }
+  },
+  "R8": {
+    "path": "/Users/panic/Downloads/R8.7z",
+    "source": "https://zenodo.org/records/3521009/files/R8.7z",
+    "md5": "0b32273ed3a98433fe77f8a8231f05c3",
+    "sha256": "a9a5060dc10a8eaadeb466ebfd13f1d7bfd3497bfeb97adff49f08fd6b20d8fe",
+    "members": {
+      "data/raw/ipd90/R8/ST_5_1.dat": "194801a77e62419c40742556937e698bcb49d9385d19e791b8c00655b9d57577",
+      "data/raw/ipd90/R8/ST_5_2.dat": "c90ec49dbd2acdac7fa5d202de5ab4d807bb082223017a5fd601c544f88affc8",
+      "data/raw/ipd90/R8/ST_5_3.dat": "51197036865596bdc7cc585328c3f6176c542405f1b4f02d1641bd0738f34d6b",
+      "data/raw/ipd90/R8/ST_20_1.dat": "69951156f5f25791f47112840ee9c2b6074226e9edc188c7f9fff970e5e6d9d4",
+      "data/raw/ipd90/R8/ST_20_2.dat": "b1945c8fbdb4e4edf0753b47c12be53225f07842afbadeac8201e63d14777b98",
+      "data/raw/ipd90/R8/ST_20_3.dat": "d094e7fbca364b9a65e21259938598e47dc7cb276078e2c8cd9705540a9a87ca",
+      "data/raw/ipd90/R8/ST_95_1.dat": "18d7eb310dee4605df943ea244d9fc1cb39d3d2c08d2b23238f4322fba89b27c",
+      "data/raw/ipd90/R8/ST_95_2.dat": "f34ace7cc334709ec99b39cfda714cb121e6164274f8d3f8c9d629f36e96a371",
+      "data/raw/ipd90/R8/ST_95_3.dat": "1a5d5b0efef21935e770b64b3bba3948bcd33d135e826890385fa3282269b918"
+    }
+  },
+  "R9": {
+    "path": "/Users/panic/Downloads/R9.7z",
+    "source": "https://zenodo.org/records/3521009/files/R9.7z",
+    "md5": "344894a59f97b4bb941324235a40757e",
+    "sha256": "6a512122c12f689df47044c311c988d34a9dac5285f12cddd98c313479846ba0",
+    "members": {
+      "data/raw/ipd90/R9/ST_5_1.dat": "b1f66637eed2f14a1db9284d7f99875976a1c60c209e07230ebfca47a27908d2",
+      "data/raw/ipd90/R9/ST_5_2.dat": "7d73eb27149db485c68b3884aff501176de01b7f0adb558ba8cfd7db3a4141d8",
+      "data/raw/ipd90/R9/ST_5_3.dat": "a305c0cbdd9b79b1f281276234a14ebf520fadedd19adb193b458e65cfa12696",
+      "data/raw/ipd90/R9/ST_20_1.dat": "3c0b8452ca1d933a959e7b5f5f1768b8f73a0d6219d66bb6ed83b87a1f2bac9a",
+      "data/raw/ipd90/R9/ST_20_2.dat": "30967e4a31e84f8ec5b52d584a2b68b7f560f4c222c4c2518b2bff784a048267",
+      "data/raw/ipd90/R9/ST_20_3.dat": "267fdfb7a6f3489e78e82b709ff2182e1f393bb7b5ec9e50574e2fa61c2d946a",
+      "data/raw/ipd90/R9/ST_95_1.dat": "28d65c8f55dc92f4f01135cf930fcc8ca625d8d5089a1dd91624934773b2f574",
+      "data/raw/ipd90/R9/ST_95_2.dat": "ae67272c1d14170c00854c383dde01920b696cdc13fcd3520ab14cc246c2efb2",
+      "data/raw/ipd90/R9/ST_95_3.dat": "7446af0b77f79546a0c521b8ffb613584a44f718f9055f4c46396d64ac429823"
+    }
+  },
+  "R10": {
+    "path": "/Users/panic/Downloads/R10.7z",
+    "source": "https://zenodo.org/records/3521009/files/R10.7z",
+    "md5": "c81df50143160b71bbb091cee3aa9f6a",
+    "sha256": "cbfd333bd267421e26aab1de6c5c19ac6cb35fc7070ee6f067588ce2898364f2",
+    "members": {
+      "data/raw/ipd90/R10/ST_5_1.dat": "fa554865ac941ae81b3820e9836c38f1014b53d47360ef5ed3e0ae20fb4fb28c",
+      "data/raw/ipd90/R10/ST_5_2.dat": "a0fb641907cea7b85c282651c1d8dab9965d7834b1b3d758c506c6872849b018",
+      "data/raw/ipd90/R10/ST_5_3.dat": "83c90bdc43ba05d6cac3f4308db9f638609e63f884508b774ec3b9df5a81d1cc",
+      "data/raw/ipd90/R10/ST_20_1.dat": "50e9c84f21c3c589f6778cec632fbac1670bbf5004a30b53047e783c461f0f6c",
+      "data/raw/ipd90/R10/ST_20_2.dat": "8ab3dde1b0ef9395612e8062803133e9b614cec9b845880235c81165bf496d95",
+      "data/raw/ipd90/R10/ST_20_3.dat": "501811b53978d9ab38b60504319d770195f004ed2412e416287bec1b2c198388",
+      "data/raw/ipd90/R10/ST_95_1.dat": "709797679102524bb70be411c5e5cd207dee49341bf9f6cf0a37b12a75f738a7",
+      "data/raw/ipd90/R10/ST_95_2.dat": "fb4fdf2e3e50c0786776baddd4f05775e847950da2807a0b8a14fda7a11bfc58",
+      "data/raw/ipd90/R10/ST_95_3.dat": "d2c4c6a784aa179a4e2d290f9a0711b37d8a0308ed591e7c31eff556130f8150"
+    }
+  }
+}
