@@ -1,0 +1,914 @@
+{
+  "input_sha256": "fe7676c0699235e171d33d7f68f59aa5008fbfaaf12ddf04cd7e4d0253959e39",
+  "results": [
+    {
+      "index": "5",
+      "mode": "measured",
+      "aligned": 957,
+      "opposed": 925,
+      "aligned_medians": [
+        4.0,
+        6.5,
+        9.0
+      ],
+      "opposed_medians": [
+        4.0,
+        7.5,
+        10.0
+      ],
+      "positive_mid": 16,
+      "positive_conservative": 0,
+      "networks": 20,
+      "differences": [
+        {
+          "network": "R1",
+          "mid": 1.5,
+          "conservative": -6.0
+        },
+        {
+          "network": "R2",
+          "mid": 1.25,
+          "conservative": -4.5
+        },
+        {
+          "network": "R3",
+          "mid": 0.5,
+          "conservative": -4.0
+        },
+        {
+          "network": "R4",
+          "mid": 0.5,
+          "conservative": -8.0
+        },
+        {
+          "network": "R5",
+          "mid": 0.25,
+          "conservative": -4.0
+        },
+        {
+          "network": "R6",
+          "mid": 4.0,
+          "conservative": -1.0
+        },
+        {
+          "network": "R7",
+          "mid": 0.0,
+          "conservative": -6.0
+        },
+        {
+          "network": "R8",
+          "mid": 0.25,
+          "conservative": -5.5
+        },
+        {
+          "network": "R9",
+          "mid": 1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R10",
+          "mid": 3.25,
+          "conservative": -5.0
+        },
+        {
+          "network": "R11",
+          "mid": 1.0,
+          "conservative": -3.0
+        },
+        {
+          "network": "R12",
+          "mid": 0.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R13",
+          "mid": 1.5,
+          "conservative": -6.0
+        },
+        {
+          "network": "R14",
+          "mid": 0.25,
+          "conservative": -4.0
+        },
+        {
+          "network": "R15",
+          "mid": 2.5,
+          "conservative": -2.5
+        },
+        {
+          "network": "R16",
+          "mid": 1.0,
+          "conservative": -6.0
+        },
+        {
+          "network": "R17",
+          "mid": 0.5,
+          "conservative": -5.5
+        },
+        {
+          "network": "R18",
+          "mid": -0.5,
+          "conservative": -5.5
+        },
+        {
+          "network": "R19",
+          "mid": 1.0,
+          "conservative": -4.5
+        },
+        {
+          "network": "R20",
+          "mid": -0.25,
+          "conservative": -6.0
+        }
+      ]
+    },
+    {
+      "index": "5",
+      "mode": "raw",
+      "aligned": 1922,
+      "opposed": 1969,
+      "aligned_medians": [
+        4.0,
+        7.0,
+        10.0
+      ],
+      "opposed_medians": [
+        4.0,
+        7.0,
+        10.0
+      ],
+      "positive_mid": 7,
+      "positive_conservative": 0,
+      "networks": 20,
+      "differences": [
+        {
+          "network": "R1",
+          "mid": -0.25,
+          "conservative": -6.0
+        },
+        {
+          "network": "R2",
+          "mid": 0.0,
+          "conservative": -6.5
+        },
+        {
+          "network": "R3",
+          "mid": 0.5,
+          "conservative": -5.0
+        },
+        {
+          "network": "R4",
+          "mid": -1.0,
+          "conservative": -8.0
+        },
+        {
+          "network": "R5",
+          "mid": -0.5,
+          "conservative": -6.0
+        },
+        {
+          "network": "R6",
+          "mid": 0.0,
+          "conservative": -6.0
+        },
+        {
+          "network": "R7",
+          "mid": -1.0,
+          "conservative": -6.0
+        },
+        {
+          "network": "R8",
+          "mid": 0.25,
+          "conservative": -4.0
+        },
+        {
+          "network": "R9",
+          "mid": 1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R10",
+          "mid": 0.0,
+          "conservative": -7.0
+        },
+        {
+          "network": "R11",
+          "mid": -1.5,
+          "conservative": -7.0
+        },
+        {
+          "network": "R12",
+          "mid": 1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R13",
+          "mid": -0.25,
+          "conservative": -6.0
+        },
+        {
+          "network": "R14",
+          "mid": -1.0,
+          "conservative": -7.0
+        },
+        {
+          "network": "R15",
+          "mid": 0.5,
+          "conservative": -6.0
+        },
+        {
+          "network": "R16",
+          "mid": 0.5,
+          "conservative": -5.0
+        },
+        {
+          "network": "R17",
+          "mid": 1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R18",
+          "mid": 0.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R19",
+          "mid": -0.5,
+          "conservative": -7.0
+        },
+        {
+          "network": "R20",
+          "mid": -1.0,
+          "conservative": -6.0
+        }
+      ]
+    },
+    {
+      "index": "5",
+      "mode": "zero_phase",
+      "aligned": 1927,
+      "opposed": 1973,
+      "aligned_medians": [
+        4.0,
+        7.0,
+        10.0
+      ],
+      "opposed_medians": [
+        4.0,
+        7.0,
+        10.0
+      ],
+      "positive_mid": 7,
+      "positive_conservative": 0,
+      "networks": 20,
+      "differences": [
+        {
+          "network": "R1",
+          "mid": -0.25,
+          "conservative": -6.0
+        },
+        {
+          "network": "R2",
+          "mid": 0.0,
+          "conservative": -6.5
+        },
+        {
+          "network": "R3",
+          "mid": 0.5,
+          "conservative": -5.0
+        },
+        {
+          "network": "R4",
+          "mid": -1.0,
+          "conservative": -8.0
+        },
+        {
+          "network": "R5",
+          "mid": -0.5,
+          "conservative": -6.0
+        },
+        {
+          "network": "R6",
+          "mid": 0.0,
+          "conservative": -6.0
+        },
+        {
+          "network": "R7",
+          "mid": -1.0,
+          "conservative": -6.0
+        },
+        {
+          "network": "R8",
+          "mid": 0.25,
+          "conservative": -4.0
+        },
+        {
+          "network": "R9",
+          "mid": 1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R10",
+          "mid": -0.25,
+          "conservative": -7.0
+        },
+        {
+          "network": "R11",
+          "mid": -1.5,
+          "conservative": -7.0
+        },
+        {
+          "network": "R12",
+          "mid": 1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R13",
+          "mid": 0.0,
+          "conservative": -7.0
+        },
+        {
+          "network": "R14",
+          "mid": -1.0,
+          "conservative": -7.0
+        },
+        {
+          "network": "R15",
+          "mid": 0.5,
+          "conservative": -6.0
+        },
+        {
+          "network": "R16",
+          "mid": 0.5,
+          "conservative": -5.0
+        },
+        {
+          "network": "R17",
+          "mid": 1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R18",
+          "mid": 0.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R19",
+          "mid": -0.5,
+          "conservative": -7.0
+        },
+        {
+          "network": "R20",
+          "mid": -1.0,
+          "conservative": -6.0
+        }
+      ]
+    },
+    {
+      "index": "20",
+      "mode": "measured",
+      "aligned": 903,
+      "opposed": 805,
+      "aligned_medians": [
+        5.0,
+        6.5,
+        8.0
+      ],
+      "opposed_medians": [
+        7.0,
+        9.0,
+        11.0
+      ],
+      "positive_mid": 20,
+      "positive_conservative": 2,
+      "networks": 20,
+      "differences": [
+        {
+          "network": "R1",
+          "mid": 3.5,
+          "conservative": 0.0
+        },
+        {
+          "network": "R2",
+          "mid": 5.0,
+          "conservative": 1.0
+        },
+        {
+          "network": "R3",
+          "mid": 2.75,
+          "conservative": -0.5
+        },
+        {
+          "network": "R4",
+          "mid": 3.0,
+          "conservative": -2.0
+        },
+        {
+          "network": "R5",
+          "mid": 1.75,
+          "conservative": -2.0
+        },
+        {
+          "network": "R6",
+          "mid": 1.0,
+          "conservative": -2.0
+        },
+        {
+          "network": "R7",
+          "mid": 2.0,
+          "conservative": -2.0
+        },
+        {
+          "network": "R8",
+          "mid": 3.5,
+          "conservative": 0.0
+        },
+        {
+          "network": "R9",
+          "mid": 3.75,
+          "conservative": 0.0
+        },
+        {
+          "network": "R10",
+          "mid": 1.5,
+          "conservative": -2.0
+        },
+        {
+          "network": "R11",
+          "mid": 3.0,
+          "conservative": -1.0
+        },
+        {
+          "network": "R12",
+          "mid": 5.0,
+          "conservative": 1.0
+        },
+        {
+          "network": "R13",
+          "mid": 2.0,
+          "conservative": -2.0
+        },
+        {
+          "network": "R14",
+          "mid": 3.0,
+          "conservative": -1.0
+        },
+        {
+          "network": "R15",
+          "mid": 1.0,
+          "conservative": -3.0
+        },
+        {
+          "network": "R16",
+          "mid": 1.5,
+          "conservative": -2.0
+        },
+        {
+          "network": "R17",
+          "mid": 2.0,
+          "conservative": -2.0
+        },
+        {
+          "network": "R18",
+          "mid": 0.5,
+          "conservative": -3.5
+        },
+        {
+          "network": "R19",
+          "mid": 1.0,
+          "conservative": -3.0
+        },
+        {
+          "network": "R20",
+          "mid": 2.75,
+          "conservative": -0.5
+        }
+      ]
+    },
+    {
+      "index": "20",
+      "mode": "raw",
+      "aligned": 1798,
+      "opposed": 1786,
+      "aligned_medians": [
+        6.0,
+        8.0,
+        10.0
+      ],
+      "opposed_medians": [
+        5.0,
+        7.5,
+        10.0
+      ],
+      "positive_mid": 4,
+      "positive_conservative": 0,
+      "networks": 20,
+      "differences": [
+        {
+          "network": "R1",
+          "mid": -1.0,
+          "conservative": -5.5
+        },
+        {
+          "network": "R2",
+          "mid": -1.5,
+          "conservative": -6.0
+        },
+        {
+          "network": "R3",
+          "mid": 1.75,
+          "conservative": -4.0
+        },
+        {
+          "network": "R4",
+          "mid": -0.75,
+          "conservative": -5.0
+        },
+        {
+          "network": "R5",
+          "mid": 0.0,
+          "conservative": -4.0
+        },
+        {
+          "network": "R6",
+          "mid": -0.5,
+          "conservative": -5.0
+        },
+        {
+          "network": "R7",
+          "mid": 0.0,
+          "conservative": -4.5
+        },
+        {
+          "network": "R8",
+          "mid": 1.0,
+          "conservative": -3.0
+        },
+        {
+          "network": "R9",
+          "mid": -1.0,
+          "conservative": -6.0
+        },
+        {
+          "network": "R10",
+          "mid": -1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R11",
+          "mid": -1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R12",
+          "mid": -0.5,
+          "conservative": -5.0
+        },
+        {
+          "network": "R13",
+          "mid": 0.0,
+          "conservative": -4.0
+        },
+        {
+          "network": "R14",
+          "mid": -1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R15",
+          "mid": -0.5,
+          "conservative": -4.0
+        },
+        {
+          "network": "R16",
+          "mid": 0.25,
+          "conservative": -4.0
+        },
+        {
+          "network": "R17",
+          "mid": 1.0,
+          "conservative": -4.0
+        },
+        {
+          "network": "R18",
+          "mid": -1.0,
+          "conservative": -6.0
+        },
+        {
+          "network": "R19",
+          "mid": -1.5,
+          "conservative": -6.0
+        },
+        {
+          "network": "R20",
+          "mid": 0.0,
+          "conservative": -4.0
+        }
+      ]
+    },
+    {
+      "index": "20",
+      "mode": "zero_phase",
+      "aligned": 1798,
+      "opposed": 1786,
+      "aligned_medians": [
+        6.0,
+        8.0,
+        10.0
+      ],
+      "opposed_medians": [
+        5.0,
+        7.5,
+        10.0
+      ],
+      "positive_mid": 4,
+      "positive_conservative": 0,
+      "networks": 20,
+      "differences": [
+        {
+          "network": "R1",
+          "mid": -1.0,
+          "conservative": -5.5
+        },
+        {
+          "network": "R2",
+          "mid": -1.5,
+          "conservative": -6.0
+        },
+        {
+          "network": "R3",
+          "mid": 1.75,
+          "conservative": -4.0
+        },
+        {
+          "network": "R4",
+          "mid": -0.75,
+          "conservative": -5.0
+        },
+        {
+          "network": "R5",
+          "mid": 0.0,
+          "conservative": -4.0
+        },
+        {
+          "network": "R6",
+          "mid": -0.5,
+          "conservative": -5.0
+        },
+        {
+          "network": "R7",
+          "mid": 0.0,
+          "conservative": -4.5
+        },
+        {
+          "network": "R8",
+          "mid": 1.0,
+          "conservative": -3.0
+        },
+        {
+          "network": "R9",
+          "mid": -1.0,
+          "conservative": -6.0
+        },
+        {
+          "network": "R10",
+          "mid": -1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R11",
+          "mid": -1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R12",
+          "mid": -0.5,
+          "conservative": -5.0
+        },
+        {
+          "network": "R13",
+          "mid": 0.0,
+          "conservative": -4.0
+        },
+        {
+          "network": "R14",
+          "mid": -1.0,
+          "conservative": -5.0
+        },
+        {
+          "network": "R15",
+          "mid": -0.5,
+          "conservative": -4.0
+        },
+        {
+          "network": "R16",
+          "mid": 0.25,
+          "conservative": -4.0
+        },
+        {
+          "network": "R17",
+          "mid": 1.0,
+          "conservative": -4.0
+        },
+        {
+          "network": "R18",
+          "mid": -1.0,
+          "conservative": -6.0
+        },
+        {
+          "network": "R19",
+          "mid": -1.5,
+          "conservative": -6.0
+        },
+        {
+          "network": "R20",
+          "mid": 0.0,
+          "conservative": -4.0
+        }
+      ]
+    },
+    {
+      "index": "95",
+      "mode": "measured",
+      "aligned": 75,
+      "opposed": 99,
+      "aligned_medians": [
+        8.0,
+        10.0,
+        11.0
+      ],
+      "opposed_medians": [
+        2.0,
+        4.5,
+        6.0
+      ],
+      "positive_mid": 0,
+      "positive_conservative": 0,
+      "networks": 10,
+      "differences": [
+        {
+          "network": "R3",
+          "mid": -2.0,
+          "conservative": -7.0
+        },
+        {
+          "network": "R4",
+          "mid": -4.0,
+          "conservative": -7.5
+        },
+        {
+          "network": "R5",
+          "mid": -3.5,
+          "conservative": -7.0
+        },
+        {
+          "network": "R8",
+          "mid": -24.75,
+          "conservative": -28.5
+        },
+        {
+          "network": "R9",
+          "mid": -5.0,
+          "conservative": -8.5
+        },
+        {
+          "network": "R12",
+          "mid": -33.0,
+          "conservative": -38.5
+        },
+        {
+          "network": "R14",
+          "mid": -23.25,
+          "conservative": -28.0
+        },
+        {
+          "network": "R16",
+          "mid": -1.25,
+          "conservative": -4.5
+        },
+        {
+          "network": "R19",
+          "mid": -5.0,
+          "conservative": -9.0
+        },
+        {
+          "network": "R20",
+          "mid": -11.5,
+          "conservative": -15.0
+        }
+      ]
+    },
+    {
+      "index": "95",
+      "mode": "raw",
+      "aligned": 18,
+      "opposed": 48,
+      "aligned_medians": [
+        16.0,
+        17.5,
+        19.0
+      ],
+      "opposed_medians": [
+        1.0,
+        3.5,
+        5.0
+      ],
+      "positive_mid": 0,
+      "positive_conservative": 0,
+      "networks": 7,
+      "differences": [
+        {
+          "network": "R3",
+          "mid": -14.25,
+          "conservative": -17.5
+        },
+        {
+          "network": "R4",
+          "mid": -11.5,
+          "conservative": -15.0
+        },
+        {
+          "network": "R5",
+          "mid": -34.5,
+          "conservative": -38.0
+        },
+        {
+          "network": "R9",
+          "mid": -52.5,
+          "conservative": -57.0
+        },
+        {
+          "network": "R12",
+          "mid": -1.75,
+          "conservative": -6.5
+        },
+        {
+          "network": "R14",
+          "mid": -0.25,
+          "conservative": -5.0
+        },
+        {
+          "network": "R19",
+          "mid": -19.25,
+          "conservative": -23.0
+        }
+      ]
+    },
+    {
+      "index": "95",
+      "mode": "zero_phase",
+      "aligned": 18,
+      "opposed": 48,
+      "aligned_medians": [
+        16.0,
+        17.5,
+        19.0
+      ],
+      "opposed_medians": [
+        1.0,
+        3.5,
+        5.0
+      ],
+      "positive_mid": 0,
+      "positive_conservative": 0,
+      "networks": 7,
+      "differences": [
+        {
+          "network": "R3",
+          "mid": -14.25,
+          "conservative": -17.5
+        },
+        {
+          "network": "R4",
+          "mid": -11.5,
+          "conservative": -15.0
+        },
+        {
+          "network": "R5",
+          "mid": -34.5,
+          "conservative": -38.0
+        },
+        {
+          "network": "R9",
+          "mid": -52.5,
+          "conservative": -57.0
+        },
+        {
+          "network": "R12",
+          "mid": -1.75,
+          "conservative": -6.5
+        },
+        {
+          "network": "R14",
+          "mid": -0.25,
+          "conservative": -5.0
+        },
+        {
+          "network": "R19",
+          "mid": -19.25,
+          "conservative": -23.0
+        }
+      ]
+    }
+  ]
+}
