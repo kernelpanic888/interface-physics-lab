@@ -1,0 +1,3 @@
+# IPD-63 — Decompose the signed association reversal
+
+Use IPD-62 saved residual signed-correlation scores, matching the same direct edge and alternatives across anchors. Report edge-weighted mean correlations and negative-correlation fractions separately for edges and alternatives, and the contributions of both to the middle-to-strong change in margin. For repeat 3 also match to the IPD-59 aligned residual addition and core scores: compute weighted correlations of signed residual margin and change in deletion-score margin across comparisons. Report per-configuration results. This is retrospective association under the inherited channel ordering assumption.
