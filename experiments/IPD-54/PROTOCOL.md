@@ -1,0 +1,3 @@
+# IPD-54 — Average held-out scores and count persistent inversions
+
+Use both IPD-53 models and all anchors. Conditional on each training repeat, average the two held-out score matrices entrywise with equal weights, then recompute D. Compare against the mean of the individual D values and compute the per-configuration, per-training-repeat dip depth min(weak, strong) minus middle before and after averaging. Record the weighted fraction and identities of strict inversions across all six directed splits. Tie handling and shared-endpoint alternatives remain as in IPD-53. This measures the effect of pooling two test recordings from the same configuration.
