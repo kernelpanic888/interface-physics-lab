@@ -1,0 +1,7 @@
+# IPD-105 — Local stability of the narrow exchange window is directly corroborated
+
+All three small perturbations at .434 and .435 pass the strict final-distance <1e-5 V criterion at each of 128, 256 and 512 subdivisions. All six small perturbations at the adjacent .433 and .436 fail at every resolution. At 512 subdivisions, the stable candidates return to median distances of approximately 1.62–2.09e-7 V and 4.00–4.88e-7 V respectively, comparable to the unperturbed controls. The unstable .433 perturbations end near .00175–.00228 V and .436 perturbations near 1.12–1.24 V. The unperturbed unstable reference can drift due to numerical perturbations; this is expected in a repelling orbit.
+
+All 48 traces retained, with the same section reference and time horizon. This independent direct integration corroborates local stability of the sampled nominal two-oscillator exchange orbit. The earlier large-perturbation tests showed a narrow basin, and the actual network has different degrees and uncertain physical parameters.
+
+Next initialize each of the 28-node graphs from the stable pair's two phase states, assigning them according to the observed middle half-frequency phase groups and to balanced random controls, with small independent perturbations. Test whether a high-mode period-two state persists under the nominal network equations across a fixed K grid. Such seeding is a basin probe, not an independent prediction.
