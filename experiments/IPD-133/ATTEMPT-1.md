@@ -1,0 +1,1 @@
+Attempt 1 completed R1–R14 integrations, then failed at R15 because ST_0_1.dat was not extracted under data/raw/ipd09/R15. No metric table emitted. Generated raw trajectories preserved locally at data/raw/ipd133-attempt1. Corrected source path to already retained IPD-69 zero-index extraction for R11–R20; no change to protocol, rerun in new output directory.
