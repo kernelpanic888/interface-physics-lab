@@ -1,0 +1,3 @@
+# IPD-60 — Rotate residuals across voltage channels
+
+Reuse the IPD-59 diagonal mixtures and energy ratios. Apply four fixed seeded random orthogonal channel rotations to each low-band residual before adding it back to its own core. Each rotation is shared across repeats, anchors and networks. Replay the original diagonal. Verify the pooled power at every Fourier bin and covariance eigenvalues before and after each rotation. Report D changes against the aligned addition and count how often the rotation improves the middle score. Report variation across rotations and both endpoints. Rotations alter channel-specific power and cross-band alignment simultaneously. They are numerical interventions on observations.
