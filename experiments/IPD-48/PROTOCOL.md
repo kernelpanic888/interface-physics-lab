@@ -1,0 +1,3 @@
+# IPD-48 — Where the projected core's rank gain occurs
+
+Use all ten IPD-46 configurations at the middle anchor and compare raw versus projected-whitened core. Keep the existing shared-node distance-two alternatives and equal weight per edge. Export the change in each rank comparison and in the deletion-only log-error margin. Reconstruct the IPD-47 aggregates. Measure how often comparisons and edge means improve or worsen. Recompute the pooled rank gain after omitting one configuration, or all comparisons touching one indexed channel within one configuration, renormalizing alternatives within each retained edge. These are sensitivity checks on evaluated comparisons, without refitting. Indexed channels are not asserted to be verified physical node identities.
