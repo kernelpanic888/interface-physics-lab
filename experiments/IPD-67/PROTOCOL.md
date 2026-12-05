@@ -1,0 +1,3 @@
+# IPD-67 — Half-frequency phase-group sign intervention
+
+Reuse IPD-66 matched half-band addition. Learn binary signs from the leading eigenvector of the real phase-coherence matrix of the training half-band residual (unit analytic phasors, trimmed .1 s at each end). Fix the global sign so no more than half the channels are flipped. Apply the mask to both recordings. Compare aligned, group-aligned and four random masks with the same flip count, fixed seeds. Verify spectrum preservation and measure actual changes in the first spatial phase moment on both recordings. Replay IPD-66 aligned D. This is an offline manipulation of the projected component; graph labels are used only in evaluation.
