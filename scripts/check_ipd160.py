@@ -50,17 +50,23 @@ for net in ('ER','SW'):
    m=re.fullmatch(r'ST_(\d+)\.dat',Path(item.filename).name,re.I)
    if m:fs[int(m[1])]=item
    else:print('non-signal member',net,item.filename,flush=True)
-  assert set(fs)==set(range(100)),(net,sorted(fs))
-  assert len(fs)==100
-  for i in range(100):
+  assert set(fs)==set(range(101)),(net,sorted(fs))
+  assert len(fs)==101
+  for i in range(101):
    item=fs[i];raw=z.read(item);sha=hashlib.sha256(raw).hexdigest()
    v=np.loadtxt(io.BytesIO(raw));assert v.shape==(30000,28) and np.isfinite(v).all()
-   matches_old=[]
+   matches_old=[];numeric_matches=[];max_old_corr=[]
    if net=='ER':
     for folder in ('ipd90','ipd111','ipd09','ipd31','ipd69'):
      for file in (Path('data/raw')/folder/'R1').glob(f'ST_{i}_*.dat'):
-      if file.is_file() and digest(file)==sha:matches_old.append(str(file))
-   members.append(dict(network=net,index=i,member=item.filename,size=item.file_size,crc32=f'{item.CRC:08x}',sha256=sha,exact_old_byte_matches=';'.join(matches_old)))
+      if file.is_file():
+       if digest(file)==sha:matches_old.append(str(file))
+       prev=np.loadtxt(file)
+       if prev.shape==v.shape:
+        if np.array_equal(prev,v):numeric_matches.append(str(file))
+        c=np.mean((v-v.mean(0))*(prev-prev.mean(0)),axis=0)/np.maximum(v.std(0)*prev.std(0),1e-12)
+        max_old_corr.append(float(np.mean(abs(c))))
+   members.append(dict(network=net,index=i,member=item.filename,size=item.file_size,crc32=f'{item.CRC:08x}',sha256=sha,exact_old_byte_matches=';'.join(matches_old),exact_old_numeric_matches=';'.join(numeric_matches),max_old_mean_absolute_simultaneous_correlation=max(max_old_corr,default=None)))
    spec=np.fft.rfft(v-v.mean(0),axis=0);power=np.median(abs(spec)**2,axis=1);peak=10+int(np.argmax(power[10:7501]));h=max(1,round((30000/peak)*1164/30000))
    def pm(center,width):
     f=np.arange(len(spec));b=np.fft.irfft(spec*(abs(f-center)<=width)[:,None],n=30000,axis=0)
@@ -78,4 +84,4 @@ for net in ('ER','SW'):
   write('members.csv',members);write('metrics.csv',rows)
 (out/'topology.json').write_text(json.dumps(topologies,indent=2)+'\n')
 (out/'inputs.json').write_text(json.dumps({str(meta):digest(meta),**{str(Path('results/IPD-142-full-feedback')/f'R{n}-adjacency.txt'):digest(Path('results/IPD-142-full-feedback')/f'R{n}-adjacency.txt') for n in range(1,21)}},indent=2)+'\n')
-assert len(rows)==800 and len(members)==200
+assert len(rows)==808 and len(members)==202
