@@ -1,0 +1,2 @@
+# IPD-103 — Refine exchange-branch transition
+Use IPD-102 accepted .40 and .42 orbits as seeds. Step K=.421..460 by .001, extrapolating from last two accepted solutions by secant in K. If the first guess fails acceptance, retry once from latest accepted state. Preserve each failed attempt. Same closure, period, difference and multiplier criteria. Record threshold crossing count, total active time per node, and leading nontrivial modulus. This is numerical branch tracking, not proof of branch existence or absence between samples.
