@@ -1,0 +1,5 @@
+# IPD-104 — Direct perturbations reveal a narrow local basin and numerical floor
+
+At K=.433 and .436 no trial meets the prespecified final distance < initial amplitude/10 criterion at either resolution. For K=.434 and .435, one of six trials at each resolution meets it (the same 1e-2 direction returns). All three 1e-4 perturbations at each stable candidate contract toward the orbit at both resolutions, with final median distances ~4.1e-5 / 2.9e-5 V at .434 and ~3.0e-5 / 1.35e-5 V at .435 for 32/64 steps respectively. They miss the stricter 1e-5 V threshold. Two of three 1e-2 perturbations escape far from the orbit, consistent with a small basin. At the unstable neighbors small perturbations grow or leave the vicinity.
+
+The numerical floor decreases at finer steps. This is partial direct corroboration of local stability, not a pass of the strict all-small-perturbations criterion. All 48 return traces, initial states and independent reference section states retained. Next repeat all small perturbations with 128/256/512 subdivisions and an unperturbed reference control to separate numerical crossing interpolation error from physical instability.
