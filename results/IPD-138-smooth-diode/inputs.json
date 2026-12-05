@@ -1,0 +1,6 @@
+{
+  "evidence/sources/1N4148/vishay.pdf": "aefe85400a427ed886a4e1c88205ceabb9f9b38044b29c6acee4bb00146a44b7",
+  "evidence/sources/PMC6961064-figures/fig4.jpg": "4ffd86d2694ea1050a62551a0c71192601f279fd24045686fcb4c2891f496606",
+  "results/IPD-88-cycle-alternation/metrics.csv": "3e6be1c0a5ce6d3e442e4424776d79348857f6ace05255fa1304d2e20644a503",
+  "scripts/circuit_ipd138.cpp": "6c6869cd76e45bb218c9151815ed37bc84f31b527364edadecd8f24779add583"
+}
