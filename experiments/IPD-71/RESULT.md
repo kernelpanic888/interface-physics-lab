@@ -1,0 +1,7 @@
+# IPD-71 — Related circuit model resolves the feedback sign, but frequencies differ
+
+Forero-Ortiz et al. (2021, DOI 10.1038/s41598-021-01444-7), equation 7b and Table 1, independently specify the opposite sign on the x term and the same nominal 28-node coefficients (within rounding). Leyva et al. (2012, arXiv:1203.6508), equation 1, also uses opposing x–y feedback signs. This supports testing the variant; it is not a formal correction issued by the 2019 authors. The detailed schematic has not been independently checked.
+
+All nine variant integrations complete, with v2 RMS 1.888–1.893 V, dominant 900–1400 Hz peak at 1112–1116 Hz, and low/core band power ratio .01869–.02103. By comparison the 840 measured index-zero channels have median RMS 1.411 V, median core peak 1166 Hz (range 1156–1183), and median ratio .05672. The numerical results are stable at the level of these summaries across the three step sizes. They do not reproduce the measured spectrum or voltage scale without discrepancy. The 2021 source explicitly notes an acquisition/measurement-model gap.
+
+All nine simulated voltage trajectories, status rows, 840 observed summaries and input hashes retained. Next run the source-supported nominal network model over a fixed coupling grid, with no frequency tuning, using multiple independent initial states and checking relative half-frequency and graph signatures. The network simulation is a candidate physical mechanism test; nominal parameter mismatch remains.
