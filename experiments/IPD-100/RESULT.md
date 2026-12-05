@@ -1,0 +1,7 @@
+# IPD-100 — Nominal fundamental orbit has a period-doubling multiplier suppressed by coupling
+
+All twelve shooting seeds converged to accepted fundamental periodic orbits. The selected orbit has period .878385 ms (1138.45 Hz), two nonlinear threshold crossings per period and closure below 3e-9 V at both tolerances. Its uncoupled Floquet multipliers are approximately −2.27706, −.0001654 and +1.000000001; the unstable negative multiplier is a nominal antiperiodic instability.
+
+As effective coupling s rises, the negative multiplier moves toward stability: −1.42832 at s=.5, −.89483 at s=1, −.33402 at s=2. Negative unstable multipliers occur for s=0,.1,...,.8 and no tested s>=.9. The synchronized fundamental periodic orbit is longitudinally unstable; transverse coupling suppresses period-two perturbations, especially at higher Laplacian eigenvalues. This does not reproduce preferential excitation of high graph modes at measured intermediate coupling, but it establishes that the nominal underlying oscillator admits a period-doubling route.
+
+All twelve shooting attempts, threshold intervals, 242 multiplier sets and graph projections retained. Autonomous unit multiplier verified. Both tolerance runs agree qualitatively. No measured periodic orbit or calibrated K established. Next find a nominal period-two orbit by shooting two consecutive cycles and test its stability, distinguishing its synchronous stability and finite-amplitude branch dynamics from linear perturbations of the period-one orbit.
