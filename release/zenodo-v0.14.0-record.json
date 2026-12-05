@@ -1,0 +1,133 @@
+{
+  "created": "2026-12-05T02:33:36.123831+00:00",
+  "modified": "2026-12-05T02:33:36.341663+00:00",
+  "id": 24851738,
+  "conceptrecid": "24764727",
+  "doi": "10.5281/zenodo.24851738",
+  "conceptdoi": "10.5281/zenodo.24764727",
+  "doi_url": "https://doi.org/10.5281/zenodo.24851738",
+  "metadata": {
+    "title": "Interface Physics Lab: IPD-01–56 observability and replicate diagnostics",
+    "doi": "10.5281/zenodo.24851738",
+    "publication_date": "2026-12-05",
+    "description": "<p>Cumulative research software and evidence for secondary analysis of 28 electronic oscillator recordings. IPD-11–56 explore a middle-regime dip in known edge distinguishability. Projected core-band predictors improve middle scores in all six directed repeat splits on average, with endpoint losses. Score pooling and common-neighbor controls retain negative outcomes.</p><p>Single apparatus, dependent comparisons and unverified channel ordering. The physical mechanism remains open. Includes Russian and English readers, protocols, fit outputs and provenance. Original recordings are preserved at the source dataset DOI.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Salkutsan, Aleksey",
+        "affiliation": null,
+        "orcid": "0009-0006-8717-0492"
+      }
+    ],
+    "keywords": [
+      "network reconstruction",
+      "observability",
+      "conditional autoregression",
+      "regularization",
+      "reproducibility",
+      "negative results",
+      "electronic oscillators"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.3521009",
+        "relation": "isDerivedFrom",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-physics-lab/",
+        "relation": "isDocumentedBy",
+        "scheme": "url"
+      }
+    ],
+    "version": "0.14.0",
+    "custom": {
+      "code:codeRepository": "https://github.com/kernelpanic888/interface-physics-lab"
+    },
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 2,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "24764727"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Interface Physics Lab: IPD-01–56 observability and replicate diagnostics",
+  "links": {
+    "self": "https://zenodo.org/api/records/24851738",
+    "self_html": "https://zenodo.org/records/24851738",
+    "preview_html": "https://zenodo.org/records/24851738?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.24851738",
+    "self_doi": "https://doi.org/10.5281/zenodo.24851738",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24851738",
+    "reserve_doi": "https://zenodo.org/api/records/24851738/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/24764727",
+    "parent_html": "https://zenodo.org/records/24764727",
+    "parent_doi": "https://doi.org/10.5281/zenodo.24764727",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24764727",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:24851738/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:24851738/sequence/default",
+    "files": "https://zenodo.org/api/records/24851738/files",
+    "media_files": "https://zenodo.org/api/records/24851738/media-files",
+    "latest": "https://zenodo.org/api/records/24851738/versions/latest",
+    "latest_html": "https://zenodo.org/records/24851738/latest",
+    "versions": "https://zenodo.org/api/records/24851738/versions",
+    "draft": "https://zenodo.org/api/records/24851738/draft",
+    "access_links": "https://zenodo.org/api/records/24851738/access/links",
+    "access_grants": "https://zenodo.org/api/records/24851738/access/grants",
+    "access_users": "https://zenodo.org/api/records/24851738/access/users",
+    "access_request": "https://zenodo.org/api/records/24851738/access/request",
+    "access": "https://zenodo.org/api/records/24851738/access",
+    "communities": "https://zenodo.org/api/records/24851738/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/24851738/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/24851738/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/24851738/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/24851738/quota-increase",
+    "requests": "https://zenodo.org/api/records/24851738/requests"
+  },
+  "updated": "2026-12-05T02:33:36.341663+00:00",
+  "recid": "24851738",
+  "revision": 3,
+  "files": [
+    {
+      "id": "988ffea8-a78e-4e54-951b-78a2708448e3",
+      "key": "kernelpanic888/interface-physics-lab-v0.14.0.zip",
+      "size": 798618157,
+      "checksum": "md5:b1b6c2e8b3f3cae17b8e97011d3a25fd",
+      "links": {
+        "self": "https://zenodo.org/api/records/24851738/files/kernelpanic888/interface-physics-lab-v0.14.0.zip/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1630248"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 2,
+    "unique_downloads": 2,
+    "views": 9,
+    "unique_views": 9,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}
