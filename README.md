@@ -65,3 +65,7 @@ The v0.12.0 GitHub release was automatically archived by the enabled Zenodo–Gi
 ## v0.13.0 archive
 
 [Version DOI10.5281/zenodo.24787525](https://doi.org/10.5281/zenodo.24787525) archives IPD-10 and all preceding evidence. Concept DOI10.5281/zenodo.24764727 remains unchanged. The v0.13.0 tag points to cf9bf9399a7beee33328e3461fa1f2d65c5c0c67 and is not moved by this post-publication citation update.
+
+## v0.14.0
+
+[Cumulative release](https://github.com/kernelpanic888/interface-physics-lab/releases/tag/v0.14.0) · [Release notes](release/v0.14.0.md) · [RU reader](reader/index.html#ipd56-release) · [EN reader](reader/en.html#ipd56-release)

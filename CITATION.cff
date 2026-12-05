@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite this version-specific Zenodo DOI for reproducibility. Cite Vera-Avila et al. separately for the original data."
+message: "See the linked Zenodo record for version-specific citations. Cite Vera-Avila et al. separately for the original data."
 title: "Interface Physics Lab: IPD-01–10 observability and diagnostic controls"
 authors:
   - family-names: Salkutsan
     given-names: Aleksey
     orcid: "https://orcid.org/0009-0006-8717-0492"
-version: 0.13.0
-date-released: 2026-12-03
+version: 0.14.0
+date-released: 2026-12-05
 url: "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-physics-lab/"
 repository-code: "https://github.com/kernelpanic888/interface-physics-lab"
 license: CC-BY-4.0
-doi: "10.5281/zenodo.24787525"
+doi: "10.5281/zenodo.24764727"
