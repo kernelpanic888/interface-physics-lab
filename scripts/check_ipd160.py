@@ -23,6 +23,16 @@ for f in d['files']:
 def write(name,rows):
  with (out/name).open('w') as f:
   w=csv.DictWriter(f,fieldnames=rows[0]);w.writeheader();w.writerows(rows)
+def scaled_design(train,test,lag):
+ if 2*lag<=20:return temporal_design(train,test,h=lag,g=lag)
+ # Extend the original contract for long physical-period lags; same centered 5k anchors.
+ mu=train.mean(0);scale=np.maximum(train.std(0),1e-12)
+ train=(train-mu)/scale;test=(test-mu)/scale
+ warm=2*lag;start=(warm+len(train)-1-4999)//2
+ if start<warm or start+4999>=len(train):raise ValueError("scaled lag exceeds available training rows")
+ def xy(x,i):return np.stack((x[i-lag],x[i-2*lag]),axis=-1).reshape(len(i),-1),x[i]
+ a,b=xy(train,start+np.arange(5000));c,d=xy(test,np.arange(warm,len(test)));am=a.mean(0);bm=b.mean(0)
+ return a-am,b-bm,c-am,d-bm
 rows=[];members=[];topologies={}
 for net in ('ER','SW'):
  truth,encoding=decode_topology(np.loadtxt(p/f'Adj_{net}.dat'))
@@ -60,11 +70,7 @@ for net in ('ER','SW'):
    for setting,lag in [('one_step',1),('period_scaled',h)]:
     rankslist=[]
     for direction,tra,tes in [('forward',v[:14000],v[-14000:]),('reverse',v[-14000:],v[:14000])]:
-     # Original temporal_design requires at least 20 warm-up rows; skip and report if time lag exceeds that fixed contract.
-     if 2*lag>20:
-      rows.append(dict(network=net,index=i,setting=setting,direction=direction,peak_cycles=peak,lag=lag,D=None,**{f'half_{k}':val for k,val in half.items()},**{f'core_{k}':val for k,val in core.items()},status='lag exceeds fixed warmup'))
-      continue
-     q,mse=fit_scores(*temporal_design(tra,tes,h=lag,g=lag),[.01],gram=True);rank=ranks(q[0],truth)
+     q,mse=fit_scores(*scaled_design(tra,tes,lag),[.01],gram=True);rank=ranks(q[0],truth)
      rankslist.append(rank)
      np.savez_compressed(out/f'{net}-{i}-{setting}-{direction}.npz',scores=q,mse=mse,ranks=rank)
      rows.append(dict(network=net,index=i,setting=setting,direction=direction,peak_cycles=peak,lag=lag,D=float(rank.mean()),**{f'half_{k}':val for k,val in half.items()},**{f'core_{k}':val for k,val in core.items()},status='ok'))
