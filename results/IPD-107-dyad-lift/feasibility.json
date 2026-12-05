@@ -1,0 +1,142 @@
+[
+  {
+    "network": "R1",
+    "eigen_gap": 0.09817656525111529,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R2",
+    "eigen_gap": 0.14033124682433806,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R3",
+    "eigen_gap": 0.1419630156435947,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R4",
+    "eigen_gap": 0.10262433607744903,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R5",
+    "eigen_gap": 0.10496455038499497,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R6",
+    "eigen_gap": 0.09959241842760269,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R7",
+    "eigen_gap": 0.20969846426398986,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R8",
+    "eigen_gap": 0.07924231514455937,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R9",
+    "eigen_gap": 0.10640794448772661,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R10",
+    "eigen_gap": 0.07519587447113119,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R11",
+    "eigen_gap": 0.18233212335078797,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R12",
+    "eigen_gap": 0.009983737963591865,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R13",
+    "eigen_gap": 0.12498726650916714,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R14",
+    "eigen_gap": 0.31839455244706905,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R15",
+    "eigen_gap": 0.03014958355344355,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R16",
+    "eigen_gap": 0.2270246931407114,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R17",
+    "eigen_gap": 0.18053614340607194,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R18",
+    "eigen_gap": 0.22409362969938007,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R19",
+    "eigen_gap": 0.015737899805626565,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  },
+  {
+    "network": "R20",
+    "eigen_gap": 0.04376859709043934,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "witness": null
+  }
+]
