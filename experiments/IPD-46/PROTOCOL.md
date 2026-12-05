@@ -1,0 +1,3 @@
+# IPD-46 — Separate projection from whitening
+
+Use the IPD-44 records, anchors, filters and ridge .01. Cross two operations on each two-lag supplementary predictor block per source: project off the two centered raw lags or leave the block as is, then either scale each column to unit training variance or whiten by the symmetric inverse covariance square root. Fit transforms solely on training rows. Compare each cell with its common raw baseline. Replay IPD-43 (unit scaling) and IPD-44 (projection plus whitening). Report which changes reverse the contrast-versus-low and contrast-versus-core gaps at the middle anchor. The four settings compare parameterizations retrospectively.
