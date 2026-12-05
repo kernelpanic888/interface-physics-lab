@@ -1,0 +1,9 @@
+network,repeat,history,scale,status,completed
+R1,1,ramp,0.06,0,10
+R1,1,reset,0.06,0,10
+R1,3,ramp,0.06,0,10
+R1,3,reset,0.06,0,10
+R11,1,ramp,0.06,0,10
+R11,1,reset,0.06,0,10
+R11,3,ramp,0.06,0,10
+R11,3,reset,0.06,0,10
