@@ -1,0 +1,3 @@
+# IPD-64 — Half-frequency phase locking
+
+Use the 90 recordings at anchors 5, 20, 95 (R11–R20, repeats 1–3). For each recording locate the pooled Fourier power maximum in 1150–1180 Hz and in 500–749 Hz. Measure low-band power fraction within ±10 Hz of half the core maximum. Measure per-channel phase locking of twice the half-frequency analytic phase minus the core phase, with Fourier bandpass ±10 Hz at half, ±20 Hz at the corresponding core, and trim the first and last .1 s. Compare to two off-half-frequency controls centered ±30 Hz from half, using the same bandwidth and core. Export per-channel values. A peak and phase locking are signatures compatible with subharmonic dynamics, without establishing a bifurcation or causal mechanism.
