@@ -1,0 +1,3 @@
+# IPD-57 — Is the middle low band dominated by a collective mode?
+
+Analyze all three repeats of R11–R20 at indices 5, 20, 95 without graph labels. The hypothesis is that the 500–749 Hz band occupies fewer spatial dimensions at the middle anchor than at both endpoints. Compare the leading covariance fraction and participation ratio of band-limited voltage across channels, using both physical voltage and unit-variance channels. Use 250–499, 750–999 and 1150–1180 Hz as frequency controls. Use the one-second Fourier bins as in IPD-20. Report each recording separately and summarize by configuration. This is a spatial covariance diagnostic; it cannot identify a mode as a circuit resonance.
