@@ -1,4 +1,4 @@
-"""Evaluate the frozen projected core on repeat 2."""
+"""Evaluate the frozen projected core across distinct repeats."""
 import argparse
 import csv
 import json
@@ -13,10 +13,15 @@ from src.topology import decode_topology, unique
 
 raw = Path("data/raw/ipd09")
 parser = argparse.ArgumentParser()
-parser.add_argument("train_repeat", type=int, choices=(1,3))
-train_repeat = parser.parse_args().train_repeat
+parser.add_argument("train_repeat", type=int, choices=(1,2,3))
+parser.add_argument("test_repeat", type=int, nargs="?", default=2, choices=(1,2,3))
+args = parser.parse_args()
+train_repeat, test_repeat = args.train_repeat, args.test_repeat
+if train_repeat == test_repeat:
+    parser.error("Training and evaluation require distinct repeats")
 repeat_two = Path("data/raw/ipd51")
-out = Path(f"results/IPD-51-{train_repeat}-to-2")
+stage = 51 if test_repeat == 2 else 52
+out = Path(f"results/IPD-{stage}-{train_repeat}-to-{test_repeat}")
 out.mkdir(exist_ok=False)
 hashes, rows, local_ranks = {}, [], {}
 
@@ -29,7 +34,7 @@ anchors = (5,20,95)
 for net in tuple(f"R{i}" for i in range(11,21)):
     truth,_ = decode_topology(np.loadtxt(track(unique(raw/"structure",f"Net_{net[1:]}.dat"))))
     records = np.array([[load(track(unique((repeat_two if rep==2 else raw)/net,f"ST_{k}_{rep}.dat")))
-                         for rep in (train_repeat,2)] for k in anchors])
+                         for rep in (train_repeat,test_repeat)] for k in anchors])
     bands = {}
     train = np.arange(12510,17510)
     for name,filter_fn in (("causal",sosfilt),):
