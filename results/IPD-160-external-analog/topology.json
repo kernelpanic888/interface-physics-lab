@@ -1,0 +1,84 @@
+{
+  "ER": {
+    "encoding": {
+      "format": "adjacency_matrix",
+      "node_id_base": null
+    },
+    "edges": 42,
+    "degrees": [
+      7,
+      6,
+      6,
+      5,
+      5,
+      5,
+      4,
+      4,
+      4,
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "leaf_count": 7,
+    "eligible_edges": 42,
+    "matched_old": [
+      "R1-adjacency"
+    ]
+  },
+  "SW": {
+    "encoding": {
+      "format": "adjacency_matrix",
+      "node_id_base": null
+    },
+    "edges": 56,
+    "degrees": [
+      6,
+      4,
+      3,
+      4,
+      4,
+      6,
+      3,
+      5,
+      3,
+      5,
+      4,
+      2,
+      4,
+      5,
+      4,
+      4,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "leaf_count": 0,
+    "eligible_edges": 56,
+    "matched_old": []
+  }
+}

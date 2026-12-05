@@ -1,0 +1,22 @@
+{
+  "data/raw/ipd160/TS_SW.zip": {
+    "size": 344675595,
+    "md5": "149adda3342ec7f065fd39ace17bd821",
+    "sha256": "af2b2c2b9d3ed532f8a826ac7c51afaec5865b179619f7f811235782c9af6446"
+  },
+  "data/raw/ipd160/Adj_SW.dat": {
+    "size": 12572,
+    "md5": "d25463a276c2fed67f1de746e7d14726",
+    "sha256": "c3529a37a20c3272409691b5df8c00404281fdbec937a7a2cb798393c89b59b6"
+  },
+  "data/raw/ipd160/Adj_ER.dat": {
+    "size": 12572,
+    "md5": "4c1cf83726f1c777444a2d205409807b",
+    "sha256": "d9f5cb18fe0e04ab1b3f7207660cec0e04741ea1a57f4ad36aed7fbc6ff23e47"
+  },
+  "data/raw/ipd160/TS_ER.zip": {
+    "size": 379271910,
+    "md5": "4963d5d7b6bd3f9d1e65ccbb5a32eb58",
+    "sha256": "89a4c42f652e39c6cd7f2246ef84f81541e2e28edeb610e04ad4bf17d7394827"
+  }
+}
