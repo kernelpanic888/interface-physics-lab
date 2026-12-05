@@ -1,0 +1,3 @@
+# IPD-47 — Decompose the change in deletion ranks
+
+Retrospective audit of all 510 IPD-46 saved fits. Reconstruct pair scores from full and channel-deletion test MSE. For each supplement and normalization, swap the full-error and deletion-error terms independently with their raw-baseline counterparts. Average the two possible swap orders to attribute change in D and verify exact additivity. The mixed scores are algebraic diagnostics; they are not fitted prediction models. Report full-model geometric MSE ratio, directed-pair deletion-score margin aggregated with the same edge and alternative weights as D, and both contributions for every anchor and fit. Retain all rows and hash the inputs.
