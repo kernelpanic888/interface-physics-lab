@@ -1,0 +1,3 @@
+# IPD-62 — Does residual spatial association distinguish the graph?
+
+For all three anchors and held-out repeats 2 and 3 of R11–R20, estimate the leading low-band direction from repeat 1 only and subtract its projection. Compute signed correlation, absolute correlation and squared correlation of the residual, and the same metrics for the original low band and core. Score each against the same shared-endpoint distance-two alternatives, retaining signed margins. Compare middle and strong anchors with equal edge weighting. These measurements use graph labels only for evaluation and retain the unverified identity mapping assumption. Association cannot establish physical causation.
