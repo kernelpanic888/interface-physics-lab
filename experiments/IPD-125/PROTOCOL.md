@@ -1,0 +1,2 @@
+# IPD-125 — Prefix-only core phase centering
+Join IPD-121 blocks with IPD-124 prefix phase by record key. Rotate relative core phasor by negative prefix phase, without changing half-phase or target. Compare original versus centered 12-feature linear ridge alpha=1 in same-domain and cross-domain opposite-repeat tests at 10/30ms. Same train-only standardization. Report MSE and measured test fraction in nominal core marginal ranges. Centering is a feature transformation, not an intervention; cannot itself change observed half-phase occupancy.
