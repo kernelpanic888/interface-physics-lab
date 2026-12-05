@@ -1,0 +1,109 @@
+stage,K,degree,success,accepted,period,closure,difference_rms,fundamental_phase,second_phase,max_nontrivial,autonomous_error,crossings,message
+degree,0.2,1.0,True,True,0.0017849517364087887,8.151533832755786e-09,0.6734007721535472,3.1415926531275544,2.5876669286175227e-10,,,4,The solution converged.
+degree,0.2,1.05,True,True,0.001785012799911394,6.643369616050385e-09,0.6739312158678025,-3.137813650289412,-4.837626498421978e-05,,,4,The solution converged.
+degree,0.2,1.1,True,True,0.0017850710935027713,5.312161068978979e-09,0.6744483192903041,-3.134035871388896,-0.0001512006848670692,,,4,The solution converged.
+degree,0.2,1.15,True,True,0.0017851267912324885,1.267413603726838e-09,0.6749517495558203,-3.1302569366037716,-0.00030475528095823566,,,4,The solution converged.
+degree,0.2,1.2,True,True,0.0017851800526023098,1.623558536263003e-09,0.6754412022915601,-3.126474638351941,-0.0005056726615605499,,,4,The solution converged.
+degree,0.2,1.25,True,True,0.0017852310214630325,2.8890857716147535e-08,0.6759163970520464,-3.1226869169509044,-0.000750842861971668,,,4,The solution converged.
+degree,0.2,1.3,True,True,0.0017852798343748518,2.5154702463790207e-08,0.676377115855437,-3.1188918368818355,-0.0010373755227804436,,,4,The solution converged.
+degree,0.2,1.35,True,True,0.001785326605134955,1.0303171291432409e-08,0.6768231053313268,-3.1150876029977375,-0.0013626105270703882,,,4,The solution converged.
+degree,0.2,1.4,True,True,0.0017853714528852968,1.488158775206e-08,0.6772541882986521,-3.1112725034564486,-0.0017241126347447605,,,4,The solution converged.
+degree,0.2,1.45,True,True,0.001785414479478667,1.99076458536085e-08,0.6776701861327877,-3.107444934950031,-0.002119569476309036,,,4,The solution converged.
+degree,0.2,1.5,True,True,0.0017854557815471224,4.443889597830949e-09,0.6780709354195253,-3.1036033796224682,-0.0025468575578856743,,,4,The solution converged.
+degree,0.2,1.55,True,True,0.0017854954462291556,2.295116407520999e-08,0.6784562943374788,-3.0997463967652044,-0.0030039354352629417,,,4,The solution converged.
+degree,0.2,1.6,True,True,0.0017855335589334438,2.1103385284674715e-08,0.6788261254003705,-3.09587261974377,-0.003488967154094752,,,4,The solution converged.
+degree,0.2,1.65,True,True,0.0017855701989458147,1.0979931193406895e-08,0.6791803331356091,-3.091980744271204,-0.004000150274504272,,,4,The solution converged.
+degree,0.2,1.7,True,True,0.0017856054344508447,1.254418696473861e-08,0.679518783260049,-3.0880695296470306,-0.0045358230076365325,,,4,The solution converged.
+degree,0.2,1.75,True,True,0.001785639338214688,2.6171313176232127e-08,0.6798413954371311,-3.0841377872782627,-0.005094422830709925,,,4,The solution converged.
+degree,0.2,1.8,True,True,0.001785671974286096,1.931869570697177e-08,0.6801480932450211,-3.0801843802469344,-0.005674434367788484,,,4,The solution converged.
+degree,0.2,1.85,True,True,0.0017857034036303236,5.220297075904759e-09,0.6804387966386084,-3.0762082182755064,-0.006274449865959644,,,4,The solution converged.
+degree,0.2,1.9,True,True,0.0017857336837542568,7.362170724697618e-09,0.6807134338931053,-3.072208254251954,-0.0068931235037943414,,,4,The solution converged.
+degree,0.2,1.95,True,True,0.0017857628702100076,1.649555477103322e-08,0.6809719479590226,-3.068183480505519,-0.007529175102122768,,,4,The solution converged.
+degree,0.2,2.0,True,True,0.0017857910159131936,3.02122939590459e-08,0.6812143051370697,-3.0641329277975893,-0.008181360233052201,1.6933670610000233,7.335074325709456e-09,4,The solution converged.
+down,0.18,2.0,True,True,0.0017854584213182086,9.738269324492183e-09,0.6786138884595581,-3.07275926106932,-0.005730371097663912,1.766740051437886,1.7857004763754958e-10,4,The solution converged.
+down,0.16,2.0,True,True,0.0017851258178858008,3.2242242886622435e-09,0.6759347899171492,-3.080920571257381,-0.003311115098650393,1.842818607787725,6.3080651813152144e-12,4,The solution converged.
+down,0.14,2.0,True,True,0.0017847936433973163,7.425990228032492e-09,0.6731827710634937,-3.08865798790717,-0.0009336576092510935,1.9216966608827126,4.1283287899318566e-10,4,The solution converged.
+down,0.12,2.0,True,True,0.0017844624795140163,1.1712721772080159e-08,0.6703639033606623,-3.0960144928976994,0.0013923491070299279,2.003474484562876,1.202127286603627e-10,4,The solution converged.
+down,0.1,2.0,False,True,0.0017841330318612073,1.2104958250154095e-07,0.6674844839630075,-3.103034495756369,0.0036578753095576053,2.0882598376617807,4.961242439094349e-08,4,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+down,0.08,2.0,True,True,0.0017838061522749147,1.0612848661572946e-08,0.6645510542353532,-3.1097635143532845,0.005854096114641387,2.1761681278722205,2.1828436835846787e-09,4,The solution converged.
+down,0.06,2.0,True,True,0.0017834827554431335,6.862936364116023e-09,0.6615702160643405,-3.1162474857618174,0.007973659836252495,2.2673252964814266,2.950994337780344e-09,4,The solution converged.
+down,0.04,2.0,True,True,0.0017831638645445789,9.630102619303488e-09,0.658548630991324,-3.122532556720502,0.010009636339884737,2.3618671980303523,2.573819379847464e-09,4,The solution converged.
+down,0.02,2.0,True,True,0.0017828505568171292,2.0532876055706733e-08,0.6554929452798629,-3.1286646309751314,0.011955941542464855,2.4599416214727365,1.0631007185679664e-09,4,The solution converged.
+up,0.22,2.0,False,False,0.0017861244206194326,0.0020647938530817533,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.24,2.0,False,False,0.0017840318565105991,0.18156355299451962,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.26,2.0,False,False,0.0017877185599836896,0.3523061781582874,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.28,2.0,False,False,0.001786458683328732,0.4705333958940764,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.3,2.0,False,False,0.0017932941876067285,0.5578479937357289,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.32,2.0,False,False,0.0017898472621388649,0.6263730031585939,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.34,2.0,False,False,0.0017921145586755948,0.6771824351101481,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.36,2.0,False,False,0.0017946960228748573,0.7220483034276437,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.38,2.0,False,False,0.0017825780224861728,0.0010901730244651968,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.4,2.0,False,False,0.0017954165704752781,0.8035989751556216,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.42,2.0,False,False,0.0017625830345386624,0.27436703369853427,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.44,2.0,False,False,0.001756425581785434,0.1309140149608296,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.46,2.0,False,False,0.0018321134522026534,0.7955933815385707,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.48,2.0,False,False,0.001838862565975181,0.6789609427072044,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.5,2.0,False,False,0.0017577753687464885,0.1781851768792575,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.52,2.0,False,False,0.001832337339018276,0.6656002320480724,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.54,2.0,False,False,0.0018464540147793156,0.7995832798800379,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.56,2.0,True,False,0.0017825439241873503,2.2370677084849209e-07,,,,,,,The solution converged.
+up,0.58,2.0,False,False,0.0017625334268022964,0.44858606527637934,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.6,2.0,False,False,0.001886495136288572,0.7507480111399317,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.62,2.0,False,False,0.0017626508026838217,0.48055618462003274,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.64,2.0,False,False,0.0018673146784297231,0.7405923930095083,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.66,2.0,False,False,0.0018515032385924793,0.6905718253635775,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.68,2.0,False,False,0.0018660604122379308,0.7193973548247561,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.7,2.0,False,False,0.0018783559336029054,0.7620655123816462,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.72,2.0,False,False,0.0018285979185397544,0.8009446400819482,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.74,2.0,False,False,0.0017600197335369949,0.3174880866220658,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.76,2.0,False,False,0.001856932914547238,0.6951970718406694,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.78,2.0,False,False,0.0017670864685170372,0.5075174332915603,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.8,2.0,False,False,0.0018683680310516222,0.7495428537898348,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.82,2.0,False,False,0.0017567957007563959,0.0031190823892057644,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.84,2.0,True,False,0.0017825439455120564,1.423202736147846e-09,,,,,,,The solution converged.
+up,0.86,2.0,False,False,0.0019013241280611919,0.8311633908471755,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.88,2.0,False,False,0.0018634713422782888,0.7741474312928689,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.9,2.0,False,False,0.0018161247436876342,0.8358754742694712,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.92,2.0,False,False,0.001767402222420108,0.5254631135384082,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last five Jacobian evaluations."
+up,0.94,2.0,False,False,0.0018937837047533059,0.7721235552917218,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,0.96,2.0,True,False,0.0017825439454660843,1.504032329841777e-09,,,,,,,The solution converged.
+up,0.98,2.0,False,False,0.001767725735257255,0.5244553743141451,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
+up,1.0,2.0,False,False,0.0017825277788049397,0.0005609866458794376,,,,,,,"The iteration is not making good progress, as measured by the 
+ improvement from the last ten iterations."
