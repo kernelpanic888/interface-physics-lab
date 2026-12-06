@@ -22,20 +22,20 @@ def predict(word):
         state = ops[g] @ state
     return float(state[0])
 
-def short_word(label):
+def short_word(label, max_length=6):
     if label == "{}":
         return ""
     expanded = re.sub(r"\(((?:G[ixy])+)\)\^(\d+)",lambda m:m[1]*int(m[2]),label)
     assert re.fullmatch(r"(?:G[ixy])+", expanded),label
-    return expanded[1::2] if len(expanded)<=12 else None
+    return expanded[1::2] if len(expanded)<=2*max_length else None
 
-def read(path):
+def read(path, max_length=6):
     counts = {}
     for line in path.read_text().splitlines():
         if not line.strip() or line.startswith("#"):
             continue
         label, k, n, *_ = line.split()
-        w = short_word(label)
+        w = short_word(label, max_length)
         if w is None:
             continue
         k,n = float(k),float(n)

@@ -1,0 +1,109 @@
+{
+  "menu": {
+    "xxxx": [
+      {
+        "suffix": "yy",
+        "a": "xxxxxyyy",
+        "b": "xxxxyxyy",
+        "forecast": 0.03081320822806205
+      }
+    ],
+    "xxx": [
+      {
+        "suffix": "y",
+        "a": "xxxxyy",
+        "b": "xxxyxy",
+        "forecast": 0.5214283817825229
+      },
+      {
+        "suffix": "yyy",
+        "a": "xxxxyyyy",
+        "b": "xxxyxyyy",
+        "forecast": 0.4841743928271326
+      }
+    ],
+    "xxxy": [
+      {
+        "suffix": "x",
+        "a": "xxxyxyx",
+        "b": "xxxyyxx",
+        "forecast": 0.049657585335231125
+      }
+    ],
+    "xx": [
+      {
+        "suffix": "y",
+        "a": "xxxyy",
+        "b": "xxyxy",
+        "forecast": 0.3217815364216666
+      },
+      {
+        "suffix": "yyyy",
+        "a": "xxxyyyyy",
+        "b": "xxyxyyyy",
+        "forecast": 0.26773965248901554
+      }
+    ],
+    "x": [
+      {
+        "suffix": "x",
+        "a": "xxyx",
+        "b": "xyxx",
+        "forecast": 0.05999803352984734
+      },
+      {
+        "suffix": "yxxx",
+        "a": "xxyyxxx",
+        "b": "xyxyxxx",
+        "forecast": 0.21644171206689167
+      }
+    ],
+    "yx": [
+      {
+        "suffix": "yy",
+        "a": "yxxyyy",
+        "b": "yxyxyy",
+        "forecast": 0.1548530037739101
+      }
+    ],
+    "yyyx": [
+      {
+        "suffix": "yy",
+        "a": "yyyxxyyy",
+        "b": "yyyxyxyy",
+        "forecast": 0.242157377589918
+      }
+    ]
+  },
+  "choice": null,
+  "invalid": [
+    [
+      "xxxyxyxx",
+      "xxxyyxxx"
+    ],
+    [
+      "xxxyyx",
+      "xxyxyx"
+    ],
+    [
+      "xxxyyxx",
+      "xxyxyxx"
+    ],
+    [
+      "xxxyyxxx",
+      "xxyxyxxx"
+    ],
+    [
+      "xxyxyx",
+      "xxyyxx"
+    ],
+    [
+      "xxyxyxx",
+      "xxyyxxx"
+    ],
+    [
+      "xxyyxx",
+      "xyxyxx"
+    ]
+  ]
+}
