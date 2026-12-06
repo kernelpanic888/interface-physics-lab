@@ -1,0 +1,6 @@
+{
+  "grid_points_per_axis": 52,
+  "pure_cases": 2704,
+  "noisy_cases": 2704,
+  "max_error": 5.551115123125783e-16
+}
