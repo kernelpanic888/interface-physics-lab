@@ -121,5 +121,11 @@
     "url": "https://zenodo.org/api/records/5146074/files/2103.03008.zip/content",
     "bytes": 253473,
     "sha256": "e3735bfc0d279f4bb9c477297610e686f098f64dc20c6c80b6c0b86d3414e794"
+  },
+  {
+    "path": "sources/independent-x/source.zip",
+    "url": "https://codeload.github.com/Raubkatz/QuantumSymmetryViolations/zip/5c4bd5dce7066ceeb464ce086b03fbfdad73d153",
+    "bytes": 2847286,
+    "sha256": "d56eca78a5d665458415f374008be19fa1a1bcf5abe23925839aea57c9d7a126"
   }
 ]
