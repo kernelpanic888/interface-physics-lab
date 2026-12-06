@@ -1,0 +1,2917 @@
+{
+  "words": 408,
+  "groups": [
+    {
+      "preps": [
+        "",
+        "x",
+        "xxx",
+        "y"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": 0.22609652831684102,
+        "low": -0.00568982132655534,
+        "high": 0.39188328445722953
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": 0.2390496229378563,
+          "low": 0.01432227460152433,
+          "high": 0.40104092960337145,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": 0.2141303539559786,
+          "low": -0.009715164106396309,
+          "high": 0.38569474629055206,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": 0.2197913303818865,
+          "low": 0.005547474590519571,
+          "high": 0.3957268194707754,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": 0.236327303180453,
+          "low": 0.0043247421066549005,
+          "high": 0.4099675847024759,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": 0.24449698295874986,
+          "low": 0.014015424424577913,
+          "high": 0.4233090489716776,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": 0.22354460859172096,
+          "low": -0.013779138721678129,
+          "high": 0.3826510818604626,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": 0.22940684579083298,
+          "low": -0.012523162691086989,
+          "high": 0.40194315606421827,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": 0.21166336503025204,
+          "low": -0.009995083460884579,
+          "high": 0.36712015462626174,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": 0.22329752429411934,
+          "low": -0.0009378857554460355,
+          "high": 0.4001103027499882,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.21847993309368696,
+          "low": -0.022049981257769392,
+          "high": 0.39788820993378193,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.21219751939720843,
+          "low": -0.0053588307796342445,
+          "high": 0.38319647347207886,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.22278757109589237,
+          "low": -0.004123745621169852,
+          "high": 0.3902139077089858,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.1807894183195253,
+          "low": -0.048406110223035294,
+          "high": 0.3445673749545681,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.2142911472011434,
+          "low": -0.029263619639208878,
+          "high": 0.3892262781351233,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.22476934642561774,
+          "low": -0.0021740619261304307,
+          "high": 0.39406406099027946,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.22212096208884083,
+          "low": -0.004062019280795026,
+          "high": 0.38582908688075396,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.21152028341325574,
+          "low": -0.00883904603141935,
+          "high": 0.4071000583616413,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.21440263127348705,
+          "low": -0.0006533862435986956,
+          "high": 0.3937150898282452,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.2208844637338402,
+          "low": 4.418554086201567e-06,
+          "high": 0.3887267546202343,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.2348538090712555,
+          "low": 0.017868879964122064,
+          "high": 0.41703685495910664,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.23158466759042967,
+          "low": 0.008245833598073108,
+          "high": 0.4355689545794902,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.23443677815905162,
+          "low": 0.003248208542576119,
+          "high": 0.4136905848488023,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "",
+        "x",
+        "xxx",
+        "yyy"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": -0.24528360595827106,
+        "low": -0.39472495406321456,
+        "high": -0.014416007868862234
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": -0.22558017059386834,
+          "low": -0.4049105903048166,
+          "high": 0.013012993130650746,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": -0.258580306165755,
+          "low": -0.4438041179521218,
+          "high": -0.006285138963574158,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": -0.226850080164246,
+          "low": -0.3929683214729118,
+          "high": 0.0032554209417528374,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": -0.19686704251969644,
+          "low": -0.3545108254152052,
+          "high": 0.02132702904653746,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": -0.2128183898956776,
+          "low": -0.3850144238762286,
+          "high": 0.012860308703515472,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": -0.2249109827737554,
+          "low": -0.40246180604163156,
+          "high": 0.0068647563076182265,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": -0.20499461113085993,
+          "low": -0.37468874230668425,
+          "high": 0.03404022559070228,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": -0.22496510950943832,
+          "low": -0.39880389849768366,
+          "high": 0.009408562975458199,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": -0.22871566721318606,
+          "low": -0.3917129844840822,
+          "high": 0.013197941213743975,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.2013955516098141,
+          "low": -0.37364549995730734,
+          "high": 0.01511219370951422,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.22447947083436107,
+          "low": -0.37597820957084127,
+          "high": 0.014113197672825147,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.21741287125839728,
+          "low": -0.38337061702537756,
+          "high": 0.0021783195607221785,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.2271289320381306,
+          "low": -0.40178903290694223,
+          "high": 0.006697065232465623,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.21938444469029753,
+          "low": -0.41044429906471197,
+          "high": 0.017827782933046963,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.23513232088187927,
+          "low": -0.39230238781264476,
+          "high": -0.003363876620038492,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.20891389688919199,
+          "low": -0.39020444216876926,
+          "high": 0.024402304059243235,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.2208029619056601,
+          "low": -0.3939204221952557,
+          "high": 0.0001531120614831987,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.2243537891208775,
+          "low": -0.39695861986271336,
+          "high": 0.02764873203293924,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.2208415590857648,
+          "low": -0.39810868568550617,
+          "high": 0.04108291284512907,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.23893992419763202,
+          "low": -0.41916569896776124,
+          "high": -0.007585263152631609,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.2349510671638543,
+          "low": -0.4195743977464437,
+          "high": -0.009130820910161245,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.20090314000812526,
+          "low": -0.37616050648748733,
+          "high": 0.03538480335697644,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "",
+        "x",
+        "xxx",
+        "xx"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": -0.02234025755031125,
+        "low": -0.28577462355029354,
+        "high": 0.2362569108448567
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": 0.004398491570058476,
+          "low": -0.2569658177769367,
+          "high": 0.2665761494656497,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxx",
+          "point": -0.00828246742647379,
+          "low": -0.27426847560380835,
+          "high": 0.2562420600969009,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": -0.04886743064523149,
+          "low": -0.315757840610639,
+          "high": 0.20344597257962738,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxx",
+          "point": 0.010032659675570592,
+          "low": -0.2520491284740315,
+          "high": 0.2739958487523427,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": -0.0040336603683928,
+          "low": -0.2644162431468921,
+          "high": 0.2576152912482582,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": 0.01994369005818256,
+          "low": -0.23512743927175261,
+          "high": 0.28075385597930647,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": 0.04792256487500186,
+          "low": -0.20276256691588707,
+          "high": 0.3124461146661827,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": 0.005425624310805129,
+          "low": -0.25275732322434713,
+          "high": 0.2628527026408451,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": 0.02981266595087132,
+          "low": -0.23631000362252,
+          "high": 0.30657505954831904,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": -0.014409670582986315,
+          "low": -0.27533557018605265,
+          "high": 0.2416141232214402,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": 0.025466884186242243,
+          "low": -0.22952763542826862,
+          "high": 0.28859896389000467,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.012276510424979329,
+          "low": -0.2475721524127811,
+          "high": 0.2777549995802925,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.006257929141698472,
+          "low": -0.2545584609698538,
+          "high": 0.2690965351835105,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.004043352171326592,
+          "low": -0.2625349007315778,
+          "high": 0.2529450502363589,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.0691079109143077,
+          "low": -0.3381473076223636,
+          "high": 0.18099343597516984,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.022876905714513732,
+          "low": -0.2913422813322305,
+          "high": 0.23816663491926485,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.024548826736408378,
+          "low": -0.2883869514472634,
+          "high": 0.23284641553807323,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.006475342919792235,
+          "low": -0.24940123923980767,
+          "high": 0.2662157516597533,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.011847067203755033,
+          "low": -0.27848018422121085,
+          "high": 0.24807464504263235,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.009421112578169195,
+          "low": -0.24814052046927487,
+          "high": 0.2724428386292281,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.01900806267320555,
+          "low": -0.24578515087601244,
+          "high": 0.2911987033538907,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.004663287495828564,
+          "low": -0.2674277560549877,
+          "high": 0.25815740977798496,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.005126793720346469,
+          "low": -0.27399699032066416,
+          "high": 0.25794419073853403,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.02420805501044671,
+          "low": -0.23163052464593473,
+          "high": 0.2855261033181426,
+          "agree": false,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "",
+        "x",
+        "y",
+        "yyy"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": -0.21883685782453824,
+        "low": -0.3760405238400675,
+        "high": 0.014791399200966789
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": -0.2299788038569521,
+          "low": -0.40519547888119006,
+          "high": 0.03133467904935015,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": -0.22700650926423005,
+          "low": -0.40340780018729283,
+          "high": -0.005005051656416124,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": -0.2072804596929818,
+          "low": -0.3861646883948472,
+          "high": 0.014853856420238324,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": -0.20803829066975227,
+          "low": -0.36859270346553125,
+          "high": 0.013515874105240707,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": -0.21363930260733302,
+          "low": -0.3893788664326453,
+          "high": 0.02258623688494367,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": -0.22553862619883636,
+          "low": -0.39269828686647545,
+          "high": 0.0156505484579126,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": -0.22174935796056353,
+          "low": -0.3843980295231153,
+          "high": 0.010602447560228427,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": -0.22584363460520013,
+          "low": -0.3846407155213117,
+          "high": 0.005635979428051916,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": -0.21868448114507918,
+          "low": -0.3972672153479912,
+          "high": 0.014610117788978859,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.21719698776497726,
+          "low": -0.3810712079368282,
+          "high": -0.005782826000322142,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.22521888171783636,
+          "low": -0.3859713051904331,
+          "high": 0.003766656788946789,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.2064537659058922,
+          "low": -0.37370001823044385,
+          "high": 0.024012460383407555,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.2276653251548875,
+          "low": -0.40944191090184107,
+          "high": -0.0005591479974364505,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.23285282016729297,
+          "low": -0.4077105526503842,
+          "high": 0.0004986430239932176,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.20317850328637138,
+          "low": -0.3692359355789938,
+          "high": 0.027060244559330388,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.2084922184457567,
+          "low": -0.38824863914132013,
+          "high": 0.036819464887147615,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.20519431328078522,
+          "low": -0.3945551709105973,
+          "high": 0.02675609881162387,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.22743770947896863,
+          "low": -0.40478069025859026,
+          "high": -0.005502877858195124,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.23125435280973863,
+          "low": -0.4074355629390157,
+          "high": 0.0011860963133401195,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.19274522075093226,
+          "low": -0.36848448500664754,
+          "high": 0.04605884457204613,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.2153974580044544,
+          "low": -0.41643110054432053,
+          "high": 0.015184514717679077,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.22722857057355522,
+          "low": -0.4021622485170301,
+          "high": -0.007391510089545489,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "",
+        "x",
+        "y",
+        "xx"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": -0.22730993070870995,
+        "low": -0.40266098151766844,
+        "high": -0.002894358866402881
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": -0.24974486753855865,
+          "low": -0.4071267585176343,
+          "high": -0.024280540124412532,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": -0.21972847535584217,
+          "low": -0.3941350288478587,
+          "high": 0.017072459561239622,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": -0.20676537720723728,
+          "low": -0.4002197384976067,
+          "high": 0.014619092658385539,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": -0.2277428029011477,
+          "low": -0.39775675213086714,
+          "high": 0.00921415652404523,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": -0.21456138413908674,
+          "low": -0.39940153592288125,
+          "high": 0.012470029281771856,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": -0.23607287918413833,
+          "low": -0.3889592122260659,
+          "high": -0.010777759116257566,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": -0.2392207314352664,
+          "low": -0.43122739959020956,
+          "high": -0.0020899274671145646,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": -0.23020338730212847,
+          "low": -0.38805281754727416,
+          "high": -0.004252546831556608,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": -0.20875375543194383,
+          "low": -0.38791879823324127,
+          "high": 0.012829404075144948,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.21216331470088942,
+          "low": -0.3704756695991661,
+          "high": 0.018960793591897725,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.2249338236894415,
+          "low": -0.4047653034017088,
+          "high": 0.005207741129178113,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.2371193105149374,
+          "low": -0.39927867911401904,
+          "high": -0.0014056626991255277,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.24586854310551215,
+          "low": -0.4331560455305834,
+          "high": -0.016921550580259615,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.24540393167539645,
+          "low": -0.41296791305572345,
+          "high": -0.009766166275528558,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.23031674172240685,
+          "low": -0.4027314261136702,
+          "high": -0.006799658070922731,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.23826603216907757,
+          "low": -0.4144411934264244,
+          "high": -0.015002377736542723,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.22378945413952198,
+          "low": -0.42559927946454534,
+          "high": -0.006587020783614156,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.2111275953628067,
+          "low": -0.4094852411226976,
+          "high": 0.02845581394575697,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.21733715050565142,
+          "low": -0.40186141878394555,
+          "high": 0.01788825967467387,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.22423669400473004,
+          "low": -0.3983242417806525,
+          "high": 0.002646358643803302,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.20922332611794664,
+          "low": -0.4183541424019359,
+          "high": 0.01588924053288031,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.21681274461883895,
+          "low": -0.4064960214488806,
+          "high": 0.023113216594654488,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "",
+        "x",
+        "yyy",
+        "xx"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": 0.2249770400621726,
+        "low": -0.013742441029900502,
+        "high": 0.3838656187962415
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": 0.2399043719439648,
+          "low": -0.004929673730706137,
+          "high": 0.42022130891437315,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": 0.2135345631229959,
+          "low": -0.007770199642927358,
+          "high": 0.3849497273867217,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": 0.2096017315114406,
+          "low": -0.012660370846154826,
+          "high": 0.39259761415059935,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": 0.20727229817472173,
+          "low": -0.0013074682769971817,
+          "high": 0.36022223821844557,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": 0.22863575234688988,
+          "low": 0.008434234318282913,
+          "high": 0.3987495989573218,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": 0.24298985092533482,
+          "low": 0.008912079049655195,
+          "high": 0.4246936783749334,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": 0.24258168999651775,
+          "low": 0.015093420155376907,
+          "high": 0.4160178275455148,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": 0.22929522002546393,
+          "low": -0.001608315733186808,
+          "high": 0.3962649148027888,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": 0.23875977568520482,
+          "low": 0.020220637984557234,
+          "high": 0.4076512140292371,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.20777729211706153,
+          "low": -0.014995041363439206,
+          "high": 0.3795066341325768,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.24459489283926525,
+          "low": 0.006632408950011541,
+          "high": 0.4011229886856011,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.22765194933329463,
+          "low": 0.009300989523704133,
+          "high": 0.3857088585587367,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.2218624573333962,
+          "low": -0.005778791967625382,
+          "high": 0.40791810460352046,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.22637824238983761,
+          "low": 0.0022934175863472393,
+          "high": 0.3985007960477665,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.21874475735806215,
+          "low": 0.00037717358762933177,
+          "high": 0.3857526212441639,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.23017703239941376,
+          "low": 0.00454372377150749,
+          "high": 0.40983062091953,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.22211781650367804,
+          "low": -0.012942009645625665,
+          "high": 0.40643095128288637,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.23092063739643934,
+          "low": 0.016136747870361078,
+          "high": 0.4052899507266126,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.2371953713309441,
+          "low": 0.008683295742145897,
+          "high": 0.41226248965555395,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.22431091281140722,
+          "low": -0.007151642807793557,
+          "high": 0.3915798809704122,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.20749622983198157,
+          "low": -0.029470806315200222,
+          "high": 0.39609708542462885,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.20926376530738094,
+          "low": -0.0033970681255950427,
+          "high": 0.3735688778477317,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "",
+        "xxx",
+        "y",
+        "yyy"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": 0.2277556119506391,
+        "low": -0.00885546327065806,
+        "high": 0.3903842593410152
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": 0.21657127136504117,
+          "low": -0.0045650042937688115,
+          "high": 0.3946408193146599,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": 0.2348079572082529,
+          "low": -0.024516292989374,
+          "high": 0.4109281557719652,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": 0.21562110627566342,
+          "low": -0.014127902463663284,
+          "high": 0.37557006728982206,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": 0.22886997091778996,
+          "low": -0.001570024810787998,
+          "high": 0.3976400317583386,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": 0.22512459917876984,
+          "low": -0.0007604511051227396,
+          "high": 0.39346831252862985,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": 0.2396034726353361,
+          "low": 0.018418419783239805,
+          "high": 0.4127131738207875,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": 0.25119464223531285,
+          "low": 0.022146259710261774,
+          "high": 0.41283648940352063,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": 0.22820707426800246,
+          "low": -0.004248749960539408,
+          "high": 0.39610336996399503,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": 0.25121901343567277,
+          "low": 0.015074889771251914,
+          "high": 0.4251996290041819,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.22926923352461512,
+          "low": -0.012646645456990884,
+          "high": 0.42764311338289385,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.21974655538587656,
+          "low": 0.0017414640432663066,
+          "high": 0.3797366554465405,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.2193655711793212,
+          "low": -0.011059845432520171,
+          "high": 0.4010087160541056,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.23216617576645723,
+          "low": 0.014647414180550834,
+          "high": 0.3975067054983765,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.2482969065125288,
+          "low": 0.02357527069205424,
+          "high": 0.42134704014294055,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.2439473273748205,
+          "low": 0.005103536689297897,
+          "high": 0.40706857411125685,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.23651144743619504,
+          "low": 0.02261517079085811,
+          "high": 0.415804517465043,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.20963114698350283,
+          "low": -0.007545102315368399,
+          "high": 0.38163852329553477,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.22715012931472267,
+          "low": -0.008584962245901787,
+          "high": 0.4040790331974264,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.2432453801272471,
+          "low": 0.010089199379762777,
+          "high": 0.41338834158331655,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.21192138802941043,
+          "low": -0.02881801026530418,
+          "high": 0.4006972537505635,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.2279266921094442,
+          "low": -0.027958537421816577,
+          "high": 0.4189384607469148,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.24516067308947923,
+          "low": 0.0016979255310133696,
+          "high": 0.424373920991484,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "",
+        "xxx",
+        "y",
+        "xx"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": 0.23612955639427746,
+        "low": 0.0005436976663088521,
+        "high": 0.40646231390875265
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": 0.20241296420902188,
+          "low": -0.04336455961127665,
+          "high": 0.3836062096333883,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": 0.23861660905239332,
+          "low": 0.025473166111921734,
+          "high": 0.4014319864817801,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": 0.22126434273479778,
+          "low": -0.0026253163307878853,
+          "high": 0.4031397630880939,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": 0.2448237554138072,
+          "low": 0.004102174742147269,
+          "high": 0.4221917054169549,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": 0.20829801398521494,
+          "low": -0.032157525310552874,
+          "high": 0.39002247677575386,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": 0.2062197457052277,
+          "low": -0.03280542182185931,
+          "high": 0.37858082348659394,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": 0.21539998014030554,
+          "low": -0.034742775398496455,
+          "high": 0.3920067455834741,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": 0.2205180455702906,
+          "low": -0.004613659953220082,
+          "high": 0.38905039240185113,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": 0.20036615178066186,
+          "low": -0.025687916743992168,
+          "high": 0.37620611766489026,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.23822516790056728,
+          "low": -0.0012264941756906945,
+          "high": 0.4186415312494401,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.20608862297957078,
+          "low": -0.02058486517056634,
+          "high": 0.38603840973820586,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.2284278036628894,
+          "low": 0.0030925430862943906,
+          "high": 0.394039675474459,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.22244558080991286,
+          "low": 0.007313989819634823,
+          "high": 0.39382454467525496,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.23218187535366583,
+          "low": 0.0011353555653264523,
+          "high": 0.40392465354274537,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.2381334925131672,
+          "low": 0.003687949007697154,
+          "high": 0.4070288866409842,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.20953740287793263,
+          "low": -0.03479632893435438,
+          "high": 0.39652385019289643,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.2066496423441331,
+          "low": -0.02350706976175253,
+          "high": 0.3981167432641675,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.1977719508567781,
+          "low": -0.006741720812038714,
+          "high": 0.37928113084947046,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.21186745966396314,
+          "low": -0.019303675402140223,
+          "high": 0.3863047621999291,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.22669331100100112,
+          "low": -0.011284152210496619,
+          "high": 0.4335221856383557,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.2284487458920358,
+          "low": -0.014459799257973954,
+          "high": 0.4290287667085521,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.2333207472142018,
+          "low": -0.0039047922639400914,
+          "high": 0.4163493804500131,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "",
+        "xxx",
+        "yyy",
+        "xx"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": -0.23366387104438416,
+        "low": -0.38691304496150575,
+        "high": 0.004250335597440292
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": -0.19499272718039493,
+          "low": -0.3681070552596286,
+          "high": 0.008807923177172704,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": -0.234563168337662,
+          "low": -0.41974652353376035,
+          "high": 0.03032822955480592,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": -0.2244132718529185,
+          "low": -0.38849688335489035,
+          "high": 0.005611719532597719,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": -0.22325918216146018,
+          "low": -0.3866893812927659,
+          "high": 0.0030641082048944532,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": -0.2254350769359121,
+          "low": -0.3947516029878122,
+          "high": -0.006825005971057395,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": -0.21329561200504923,
+          "low": -0.40323154422775626,
+          "high": 0.016679716554582533,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": -0.22512238876757454,
+          "low": -0.4028670470133504,
+          "high": 0.013381369712485956,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": -0.2188403151343567,
+          "low": -0.3941605623502011,
+          "high": 0.01408780659481036,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": -0.2338791877657028,
+          "low": -0.41423169485639183,
+          "high": 0.006656877226442231,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.23247954406131657,
+          "low": -0.4241644567115225,
+          "high": -0.0019426132756547422,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.22449755086439546,
+          "low": -0.3790058834326139,
+          "high": 0.008711609451352005,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.21893578789483614,
+          "low": -0.3953504139559317,
+          "high": 0.02020376382148803,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.19071529813119364,
+          "low": -0.3613182378842442,
+          "high": 0.05979607694688276,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.2111931708949376,
+          "low": -0.3836208954543095,
+          "high": 0.03206581871057228,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.22246921520654084,
+          "low": -0.3880295862949334,
+          "high": 0.024677367530548493,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.20397340115857285,
+          "low": -0.3904025221218963,
+          "high": 0.024374944763177368,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.20397731188607246,
+          "low": -0.3741329856533808,
+          "high": 0.017832409643463568,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.2169324752252578,
+          "low": -0.3942276322790057,
+          "high": 0.027551836708156873,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.2327586226440417,
+          "low": -0.3983753102381562,
+          "high": 0.01028748966645256,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.22642950692640848,
+          "low": -0.40812698064809844,
+          "high": 0.011931951822768133,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.2267237466628459,
+          "low": -0.4141166709121768,
+          "high": 0.008685002544277523,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.22526215476777756,
+          "low": -0.3968017317935899,
+          "high": 0.008261702235621818,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "",
+        "y",
+        "yyy",
+        "xx"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": 0.0004301800249561086,
+        "low": -0.2613332957182406,
+        "high": 0.26314247362709275
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": 0.03152848347201872,
+          "low": -0.2231490152542764,
+          "high": 0.2971414334383276,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": -0.012018515764425948,
+          "low": -0.2719634481100023,
+          "high": 0.24439745632219875,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": -0.0058273240376663215,
+          "low": -0.2676896274082601,
+          "high": 0.2532543855654853,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": 0.005038660658580119,
+          "low": -0.2537348464961647,
+          "high": 0.2651537509804734,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": 0.015551943076130665,
+          "low": -0.24256400472290784,
+          "high": 0.27930476804072235,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": 0.04497251608725938,
+          "low": -0.20813495584898842,
+          "high": 0.3130883301842391,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": 0.053730561984010654,
+          "low": -0.20273265179160574,
+          "high": 0.323849304410824,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": 0.012904663944951471,
+          "low": -0.24950435065509471,
+          "high": 0.27926865573737586,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": 0.03862982617779779,
+          "low": -0.21219035686732926,
+          "high": 0.3039552427352281,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.014185597232701169,
+          "low": -0.27839108901969073,
+          "high": 0.24639352420164914,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.014200843402228653,
+          "low": -0.24187391769959396,
+          "high": 0.2734071023853738,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.02179669476647177,
+          "low": -0.23424895386709033,
+          "high": 0.2835034281066473,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.03561720575006167,
+          "low": -0.2159130671402582,
+          "high": 0.29867169485431794,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.03205373951698325,
+          "low": -0.22308645961478277,
+          "high": 0.2963561628243886,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.03470912348921231,
+          "low": -0.21845095530236303,
+          "high": 0.2984173572893697,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.05702175089958064,
+          "low": -0.19270693338896203,
+          "high": 0.3263061791892534,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.021321399682244908,
+          "low": -0.24199798251466123,
+          "high": 0.2935512598878879,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.013884442876626879,
+          "low": -0.24075933409308467,
+          "high": 0.27350790831206656,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.017524933438284422,
+          "low": -0.24031104641930218,
+          "high": 0.27873408085337503,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.0162931109531202,
+          "low": -0.24570473986473,
+          "high": 0.28065867593264504,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.006562172405725379,
+          "low": -0.2932898923747961,
+          "high": 0.27581427361621763,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.0005836052328027754,
+          "low": -0.2678220729553872,
+          "high": 0.269089442771618,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "x",
+        "xxx",
+        "y",
+        "yyy"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": -0.024787664499934733,
+        "low": -0.28822746714873604,
+        "high": 0.23027334951407294
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": -0.018079718309731416,
+          "low": -0.28375700716470803,
+          "high": 0.23789756056761002,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": -0.010896193649250598,
+          "low": -0.2688660103940224,
+          "high": 0.24484512977010173,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": -0.023739844577487283,
+          "low": -0.2885202797667394,
+          "high": 0.23310086803242616,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": 0.003713915887392813,
+          "low": -0.25574842718432084,
+          "high": 0.2645827857932865,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": -0.01855147106832462,
+          "low": -0.28010122316910413,
+          "high": 0.23720460295720003,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": 0.016686507468696054,
+          "low": -0.24002409802030242,
+          "high": 0.2777408087834816,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": 0.038542543274183425,
+          "low": -0.2184530979809127,
+          "high": 0.3042998993678683,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": 0.017422234333512265,
+          "low": -0.2385391258405791,
+          "high": 0.27735573287977344,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": 0.017890303073446422,
+          "low": -0.24238194431837762,
+          "high": 0.2847314310644302,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.026590736586091315,
+          "low": -0.23093040816823088,
+          "high": 0.2935453611771026,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.00828844687214348,
+          "low": -0.24765711655241401,
+          "high": 0.26784996135410943,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.014381105269076192,
+          "low": -0.27945469326344835,
+          "high": 0.24700867423252573,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.05191315056368886,
+          "low": -0.19893984037002704,
+          "high": 0.3237079765384455,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.0474741347883809,
+          "low": -0.2079053273114187,
+          "high": 0.3173369613487106,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.012775836646305204,
+          "low": -0.27607553930448664,
+          "high": 0.24746642793809978,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.013968806903918989,
+          "low": -0.24732160709244314,
+          "high": 0.28009016461481817,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.017497785054627783,
+          "low": -0.2772085500036023,
+          "high": 0.24020893285729786,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.015831418399326752,
+          "low": -0.23792112162793255,
+          "high": 0.2773647862129101,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.032773710117380776,
+          "low": -0.22673773757309404,
+          "high": 0.3010575430387722,
+          "agree": false,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.06912712448854487,
+          "low": -0.35209118145724433,
+          "high": 0.1881044656768844,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.02321158464038537,
+          "low": -0.2902489809265478,
+          "high": 0.24219026053896078,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.0370493254958576,
+          "low": -0.21718133795203454,
+          "high": 0.3017104085048527,
+          "agree": false,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "x",
+        "xxx",
+        "y",
+        "xx"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": 0.2150027012358352,
+        "low": -0.020000894547857046,
+        "high": 0.39521845517570126
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": 0.2175067003797826,
+          "low": -0.02353242231837957,
+          "high": 0.39119379699973333,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": 0.1953472998070254,
+          "low": -0.05119833595982797,
+          "high": 0.3601661530095663,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": 0.2042047291917558,
+          "low": -0.02709872328218636,
+          "high": 0.3992915138860149,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": 0.2561829451926844,
+          "low": 0.015581511186350549,
+          "high": 0.4290703589789345,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": 0.22628498004055367,
+          "low": 0.00609980537907899,
+          "high": 0.4068393960664082,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": 0.22417364060845016,
+          "low": 0.0024484152240925993,
+          "high": 0.38219868432859383,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": 0.2550265317356103,
+          "low": 0.018967424124313383,
+          "high": 0.4407455518079506,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": 0.22464839725918082,
+          "low": -0.007973961282730957,
+          "high": 0.39849887275621976,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": 0.21128926710472856,
+          "low": -0.00018124908421459672,
+          "high": 0.3920747154839656,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.24418505993274903,
+          "low": 0.019588977853098877,
+          "high": 0.41286187101560456,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.2250828564135024,
+          "low": -0.006906297005992417,
+          "high": 0.40965990089240484,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.23871619091060775,
+          "low": -0.0008466979713999401,
+          "high": 0.3965688000458141,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.21841679468159197,
+          "low": -0.019929701747990605,
+          "high": 0.42499917122145964,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.24041775411340516,
+          "low": 0.0036765017801757833,
+          "high": 0.41294590520882474,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.21913206107354796,
+          "low": -0.021850230830842858,
+          "high": 0.39397217519687056,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.23215781587796172,
+          "low": -0.0021515232923322893,
+          "high": 0.41067694497855506,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.20707174586664442,
+          "low": -0.019076557735727136,
+          "high": 0.40876566435356354,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.20391802752426694,
+          "low": -0.022476161153472958,
+          "high": 0.40012363913137516,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.22732820910897983,
+          "low": -0.009987053065100218,
+          "high": 0.41429098354287225,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.21141290843864718,
+          "low": -0.04409316501251161,
+          "high": 0.4053405334551631,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.20096061069920634,
+          "low": -0.02002593483256201,
+          "high": 0.41435836969678475,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.23990476868443572,
+          "low": 0.010264664566074519,
+          "high": 0.42943739836849076,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "x",
+        "xxx",
+        "yyy",
+        "xx"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": -0.23569756269859693,
+        "low": -0.4017717996105401,
+        "high": 0.0024115240442383916
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": -0.20491843696043294,
+          "low": -0.3830668330285439,
+          "high": 0.009445893831521503,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyy",
+          "point": -0.19980762621334572,
+          "low": -0.3728089715546917,
+          "high": 0.03984781703464297,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": -0.23838485594013434,
+          "low": -0.4057086794767152,
+          "high": -0.015802765750823677,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": -0.21119858356850602,
+          "low": -0.3941892465203776,
+          "high": 0.006931994055872686,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": -0.21372074775830296,
+          "low": -0.3704766192401989,
+          "high": 0.01334065612972172,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": -0.19332987451212252,
+          "low": -0.36613724965228095,
+          "high": 0.04156234615741824,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": -0.22594885584582344,
+          "low": -0.4151119673995783,
+          "high": 0.00593219173651622,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": -0.23289680168236093,
+          "low": -0.41391750867761656,
+          "high": 0.006627426779439261,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": -0.23758009623336868,
+          "low": -0.4165243702097757,
+          "high": -0.014146134656236774,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": -0.21845641205147917,
+          "low": -0.3915872734318393,
+          "high": 0.006656384531742954,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.22658477414358463,
+          "low": -0.40479432842738333,
+          "high": 0.011598789803007463,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.23835504372760113,
+          "low": -0.3964497022811945,
+          "high": -0.006655216834965807,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.23321821814106003,
+          "low": -0.3915855928195106,
+          "high": 0.003849223753953094,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.25455673434076687,
+          "low": -0.44080091968879653,
+          "high": -0.03722645608627669,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.2410638743089914,
+          "low": -0.41163786466746866,
+          "high": -0.014603670541031429,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.230630478419132,
+          "low": -0.3936161884020658,
+          "high": -0.004959247027943884,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.21876119374900246,
+          "low": -0.3999543598785717,
+          "high": 0.0023031964157298706,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.21713923368784546,
+          "low": -0.4000308567234864,
+          "high": 0.009204655185924716,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.21407821092265059,
+          "low": -0.38617514630388056,
+          "high": -0.0028959111970838906,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.23010437221601546,
+          "low": -0.3996446114749459,
+          "high": -0.010258956326677268,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.21646378303601224,
+          "low": -0.39174331674692764,
+          "high": 0.018276144584391963,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.20439570305131963,
+          "low": -0.3976924112721465,
+          "high": 0.011140271699049376,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.20941472505658654,
+          "low": -0.3914855549763046,
+          "high": 0.0005375048873897714,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "x",
+        "y",
+        "yyy",
+        "xx"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": -0.2330199329213882,
+        "low": -0.402215561413974,
+        "high": -0.00439430910218877
+      },
+      "rows": [
+        {
+          "suffix": "xyxy",
+          "point": -0.2281419521535526,
+          "low": -0.41632413863311474,
+          "high": 0.0021770807372154585,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": -0.21827504497903388,
+          "low": -0.3839478832722256,
+          "high": 0.0192649001330947,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": -0.2149139730633624,
+          "low": -0.4093977922455849,
+          "high": -0.00027782152391774456,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": -0.2219381497475371,
+          "low": -0.3866520458126546,
+          "high": 0.00941153997112348,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": -0.21400589080251298,
+          "low": -0.3904174817558903,
+          "high": 0.004271936193199412,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": -0.20855158782337743,
+          "low": -0.3704571444444798,
+          "high": 0.02196741830116379,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": -0.20632250148720999,
+          "low": -0.39385639523934807,
+          "high": 0.039729478433814996,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": -0.22075030877744084,
+          "low": -0.398485766099545,
+          "high": 0.021336525381018566,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": -0.19019922379427168,
+          "low": -0.3738342311153354,
+          "high": 0.03859403384864712,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.2169292162856749,
+          "low": -0.3811691099972692,
+          "high": 0.024878043781214547,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.23010899140864177,
+          "low": -0.4062582157300432,
+          "high": 0.0037068843316163556,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.23652079917586796,
+          "low": -0.40089289814621903,
+          "high": 0.007366790100646589,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.20444846953395918,
+          "low": -0.3945652838505337,
+          "high": 0.038333834725148494,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.2068756143809579,
+          "low": -0.3696299500694541,
+          "high": 0.02975894666572227,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.21117387230488527,
+          "low": -0.38824414133679463,
+          "high": 0.019409277407275476,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.20292909522315405,
+          "low": -0.37794422159984753,
+          "high": 0.02165712910223547,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.21939155768017007,
+          "low": -0.4218084907086231,
+          "high": 0.0054384142138572044,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.20072608040365056,
+          "low": -0.3899021895758929,
+          "high": 0.034933087558450815,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": -0.20575323558857242,
+          "low": -0.3931753641644184,
+          "high": 0.029974360912263426,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": -0.23950927511208486,
+          "low": -0.4214675720048143,
+          "high": -0.009070514337957546,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": -0.20788427035119914,
+          "low": -0.4125888232189804,
+          "high": 0.022117669302429838,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": -0.1982643341198618,
+          "low": -0.3834960035158019,
+          "high": 0.036429563828954,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    },
+    {
+      "preps": [
+        "xxx",
+        "y",
+        "yyy",
+        "xx"
+      ],
+      "baseline": {
+        "suffix": "",
+        "point": 0.24246799551297868,
+        "low": 0.0072677549034138944,
+        "high": 0.4117864047550224
+      },
+      "rows": [
+        {
+          "suffix": "xxxx",
+          "point": 0.24171603062745753,
+          "low": 0.01122665171939208,
+          "high": 0.4254366622022411,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xyxy",
+          "point": 0.21236290349639442,
+          "low": -0.012612259697014787,
+          "high": 0.3981489156303544,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyy",
+          "point": 0.22635330441737642,
+          "low": 0.00468607636556348,
+          "high": 0.3844676135017826,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xxxxxxxx",
+          "point": 0.22422918427438665,
+          "low": 0.0018677122137212303,
+          "high": 0.4004952358062238,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xyxyxyxy",
+          "point": 0.24425162731605754,
+          "low": 0.0030543751211650934,
+          "high": 0.41332116415823067,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "yyyyyyyy",
+          "point": 0.2241604348184878,
+          "low": 0.00015125119477955675,
+          "high": 0.4022463003391098,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xxyxyyxxyxyy",
+          "point": 0.22488440116220015,
+          "low": -0.0010198534399773749,
+          "high": 0.4057806405903816,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxx",
+          "point": 0.24305828865657783,
+          "low": 0.007396187471694067,
+          "high": 0.4315375986927574,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxy",
+          "point": 0.2240559503815963,
+          "low": -0.007980023454080202,
+          "high": 0.41128170665383723,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyy",
+          "point": 0.22165615228848973,
+          "low": -0.00319294737317295,
+          "high": 0.40494714006454235,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.22724988120456752,
+          "low": -0.007849986312593819,
+          "high": 0.422167323710567,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.22504046186031829,
+          "low": -0.0009225394454385977,
+          "high": 0.3986992177021434,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.249794715144876,
+          "low": 0.011125993919084486,
+          "high": 0.41841253801012435,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.21661190892471088,
+          "low": -0.013079422904739674,
+          "high": 0.4133530166004632,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.22713187925305778,
+          "low": -0.009169019309207495,
+          "high": 0.39930116112779557,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.2513645038340999,
+          "low": 0.015861345743650515,
+          "high": 0.42352506086938263,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.23402110749989108,
+          "low": -0.0031295993725933974,
+          "high": 0.4266755592880369,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.22231720692894763,
+          "low": -0.0011352784463139812,
+          "high": 0.4058645930553963,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.20143873964394016,
+          "low": -0.006688763861136357,
+          "high": 0.3874985953626838,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "point": 0.21890563561904208,
+          "low": -0.013137749105904708,
+          "high": 0.40698871329824937,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+          "point": 0.2574945408511194,
+          "low": 0.020677436918265457,
+          "high": 0.44954067015697563,
+          "agree": true,
+          "certified": true
+        },
+        {
+          "suffix": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+          "point": 0.22068362803971214,
+          "low": -0.008209231630850787,
+          "high": 0.41604763105890086,
+          "agree": true,
+          "certified": false
+        },
+        {
+          "suffix": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+          "point": 0.21400583412530283,
+          "low": -0.015569304724910544,
+          "high": 0.3990061753457498,
+          "agree": true,
+          "certified": false
+        }
+      ]
+    }
+  ]
+}
