@@ -1,0 +1,27 @@
+{
+  "initial_circuits": 14,
+  "circuits": 409,
+  "initial_share_of_squared_radius": 0.9642004403226687,
+  "initial_shots": 4592,
+  "projected_change": -0.010897824579822416,
+  "radii": {
+    "1": {
+      "initial_only": 0.07679309129955579,
+      "all": 0.07679309129955579
+    },
+    "2": {
+      "initial_only": 0.05526434328875361,
+      "all": 0.054300915606193566
+    },
+    "4": {
+      "initial_only": 0.04040584144693505,
+      "all": 0.038396545649777895
+    },
+    "8": {
+      "initial_only": 0.030362381576280833,
+      "all": 0.027150457803096783
+    }
+  },
+  "minimum_initial_multiplier": 5,
+  "extra_initial_shots": 18368
+}
