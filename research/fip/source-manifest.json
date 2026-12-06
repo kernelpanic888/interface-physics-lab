@@ -145,5 +145,11 @@
     "url": "https://raw.githubusercontent.com/umartechboy/PhysTrack/64b079af92f664de5cb6d4e5d11837090f0d7d89/SampleVideos/CaromPuck/HeadOn.MP4",
     "bytes": 2668734,
     "sha256": "9c3c2a58374a2808f1077bf780d13b20c40e966ebe013a6635ef9daf3b08554e"
+  },
+  {
+    "path": "sources/phys-track/bigCollision.MP4",
+    "url": "https://raw.githubusercontent.com/umartechboy/PhysTrack/64b079af92f664de5cb6d4e5d11837090f0d7d89/SampleVideos/CaromPuck/(Used%20in%20Solution)%20bigCollision.MP4",
+    "bytes": 2155196,
+    "sha256": "cd70dc598d2a51732121e968338f0bc0183ae4dbce7a75be319c76f336260b47"
   }
 ]
