@@ -1,0 +1,3 @@
+# Qubit-channel lower determinant bound in archival readout coordinates
+
+Use all six FIP-67 reconstructed equal-mixture determinants and bare determinants. Conditional on the bare reference representing the pre-channel states and a stable common full-rank affine measurement, their ratio equals the determinant of the qubit channel's Bloch matrix. Compare every ratio with the known sharp lower bound −1/27 for CPTP qubit maps. Propagate the original simultaneous intervals by four-corner division whenever the denominator interval excludes zero; otherwise report unresolved. No physical clipping, independent repeats, equivalence margin or assumption of ideal gates. This is a retrospective compatibility check of a known model prediction.
