@@ -88,7 +88,7 @@ else:
         c=classify(word)
         rows.append(dict(word=word,prediction=row.get("prediction"),measured=c,
                          overlap_design_words=[word+s for s in readouts if word+s in design["used"]],
-                         hit="prediction" in row and c.get("label")==row["prediction"] and c["margin"]>0))
+                         hit=bool("prediction" in row and c.get("label")==row["prediction"] and c["margin"]>0)))
     result["test"]=rows
     out=root/"fingerprint_result.json"
 result["used"]=used
