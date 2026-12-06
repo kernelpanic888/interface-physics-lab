@@ -1,0 +1,1068 @@
+{
+  "archive_sha256": "e865d4209dc36fb9f2053b4d19e418b0005f620bc1d0f918cd6a7275797461e9",
+  "source": "hardware_demonstration_data/ibm_perth_2023_11_24_q3q5/tomographic_data_ibm_perth_q3q5.json",
+  "results": [
+    {
+      "gate": "RZX",
+      "n": 1,
+      "entries": [
+        {
+          "row": "IY",
+          "prep": "XpXp",
+          "control": false,
+          "baseline": -0.0672,
+          "post": -0.061,
+          "change": 0.006199999999999997
+        },
+        {
+          "row": "IY",
+          "prep": "XpYp",
+          "control": true,
+          "baseline": 0.8886666666666666,
+          "post": 0.7487333333333334,
+          "change": -0.13993333333333324
+        },
+        {
+          "row": "IY",
+          "prep": "YpXp",
+          "control": false,
+          "baseline": -0.0608,
+          "post": -0.0642,
+          "change": -0.0033999999999999933
+        },
+        {
+          "row": "IY",
+          "prep": "YpYp",
+          "control": true,
+          "baseline": 0.8992,
+          "post": 0.7493333333333334,
+          "change": -0.1498666666666666
+        },
+        {
+          "row": "IY",
+          "prep": "ZmXp",
+          "control": false,
+          "baseline": -0.07426666666666666,
+          "post": -0.039266666666666665,
+          "change": 0.034999999999999996
+        },
+        {
+          "row": "IY",
+          "prep": "ZmYp",
+          "control": true,
+          "baseline": 0.9014000000000001,
+          "post": 0.7382666666666666,
+          "change": -0.16313333333333346
+        },
+        {
+          "row": "IY",
+          "prep": "ZpXp",
+          "control": false,
+          "baseline": -0.08066666666666666,
+          "post": -0.08366666666666667,
+          "change": -0.0030000000000000027
+        },
+        {
+          "row": "IY",
+          "prep": "ZpYp",
+          "control": true,
+          "baseline": 0.8607333333333332,
+          "post": 0.7679333333333332,
+          "change": -0.0928
+        },
+        {
+          "row": "IZ",
+          "prep": "XpXp",
+          "control": false,
+          "baseline": -0.0007333333333333338,
+          "post": -0.01693333333333333,
+          "change": -0.0162
+        },
+        {
+          "row": "IZ",
+          "prep": "XpYp",
+          "control": true,
+          "baseline": -0.02273333333333333,
+          "post": -0.01813333333333333,
+          "change": 0.0046
+        },
+        {
+          "row": "IZ",
+          "prep": "YpXp",
+          "control": false,
+          "baseline": -0.0198,
+          "post": -0.02366666666666667,
+          "change": -0.0038666666666666676
+        },
+        {
+          "row": "IZ",
+          "prep": "YpYp",
+          "control": true,
+          "baseline": -0.021866666666666663,
+          "post": -0.017400000000000002,
+          "change": 0.0044666666666666605
+        },
+        {
+          "row": "IZ",
+          "prep": "ZmXp",
+          "control": false,
+          "baseline": -0.02426666666666667,
+          "post": -0.010666666666666666,
+          "change": 0.013600000000000003
+        },
+        {
+          "row": "IZ",
+          "prep": "ZmYp",
+          "control": true,
+          "baseline": -0.019533333333333333,
+          "post": -0.4622,
+          "change": -0.44266666666666665
+        },
+        {
+          "row": "IZ",
+          "prep": "ZpXp",
+          "control": false,
+          "baseline": -0.0322,
+          "post": -0.0504,
+          "change": -0.0182
+        },
+        {
+          "row": "IZ",
+          "prep": "ZpYp",
+          "control": true,
+          "baseline": 0.004733333333333333,
+          "post": 0.4083333333333334,
+          "change": 0.40360000000000007
+        }
+      ],
+      "counts": {
+        "out_out": 3,
+        "out_in": 1,
+        "in_in": 3,
+        "in_out": 1
+      },
+      "change_pass": 8,
+      "rms_baseline": 0.05274160807391278,
+      "rms_post": 0.04985655534742759,
+      "rms_change": 0.016115175732485477,
+      "control_rms_change": 0.23349344982485293
+    },
+    {
+      "gate": "RZX",
+      "n": 3,
+      "entries": [
+        {
+          "row": "IY",
+          "prep": "XpXp",
+          "control": false,
+          "baseline": -0.0672,
+          "post": -0.0228,
+          "change": 0.044399999999999995
+        },
+        {
+          "row": "IY",
+          "prep": "XpYp",
+          "control": true,
+          "baseline": 0.8886666666666666,
+          "post": -0.04246666666666667,
+          "change": -0.9311333333333333
+        },
+        {
+          "row": "IY",
+          "prep": "YpXp",
+          "control": false,
+          "baseline": -0.0608,
+          "post": -0.039733333333333336,
+          "change": 0.021066666666666664
+        },
+        {
+          "row": "IY",
+          "prep": "YpYp",
+          "control": true,
+          "baseline": 0.8992,
+          "post": -0.03593333333333333,
+          "change": -0.9351333333333334
+        },
+        {
+          "row": "IY",
+          "prep": "ZmXp",
+          "control": false,
+          "baseline": -0.07426666666666666,
+          "post": 0.010066666666666666,
+          "change": 0.08433333333333333
+        },
+        {
+          "row": "IY",
+          "prep": "ZmYp",
+          "control": true,
+          "baseline": 0.9014000000000001,
+          "post": -0.027466666666666667,
+          "change": -0.9288666666666667
+        },
+        {
+          "row": "IY",
+          "prep": "ZpXp",
+          "control": false,
+          "baseline": -0.08066666666666666,
+          "post": -0.06380000000000001,
+          "change": 0.016866666666666655
+        },
+        {
+          "row": "IY",
+          "prep": "ZpYp",
+          "control": true,
+          "baseline": 0.8607333333333332,
+          "post": -0.03853333333333333,
+          "change": -0.8992666666666665
+        },
+        {
+          "row": "IZ",
+          "prep": "XpXp",
+          "control": false,
+          "baseline": -0.0007333333333333338,
+          "post": -0.0408,
+          "change": -0.04006666666666667
+        },
+        {
+          "row": "IZ",
+          "prep": "XpYp",
+          "control": true,
+          "baseline": -0.02273333333333333,
+          "post": -0.043199999999999995,
+          "change": -0.020466666666666664
+        },
+        {
+          "row": "IZ",
+          "prep": "YpXp",
+          "control": false,
+          "baseline": -0.0198,
+          "post": -0.04713333333333333,
+          "change": -0.02733333333333333
+        },
+        {
+          "row": "IZ",
+          "prep": "YpYp",
+          "control": true,
+          "baseline": -0.021866666666666663,
+          "post": -0.01,
+          "change": 0.011866666666666663
+        },
+        {
+          "row": "IZ",
+          "prep": "ZmXp",
+          "control": false,
+          "baseline": -0.02426666666666667,
+          "post": -0.0044,
+          "change": 0.019866666666666668
+        },
+        {
+          "row": "IZ",
+          "prep": "ZmYp",
+          "control": true,
+          "baseline": -0.019533333333333333,
+          "post": -0.8798,
+          "change": -0.8602666666666667
+        },
+        {
+          "row": "IZ",
+          "prep": "ZpXp",
+          "control": false,
+          "baseline": -0.0322,
+          "post": -0.10426666666666667,
+          "change": -0.07206666666666667
+        },
+        {
+          "row": "IZ",
+          "prep": "ZpYp",
+          "control": true,
+          "baseline": 0.004733333333333333,
+          "post": 0.8215333333333333,
+          "change": 0.8168
+        }
+      ],
+      "counts": {
+        "out_in": 3,
+        "out_out": 1,
+        "in_in": 3,
+        "in_out": 1
+      },
+      "change_pass": 6,
+      "rms_baseline": 0.05274160807391278,
+      "rms_post": 0.05129259747327636,
+      "rms_change": 0.047106923293951414,
+      "control_rms_change": 0.7762681670803088
+    },
+    {
+      "gate": "RZX",
+      "n": 5,
+      "entries": [
+        {
+          "row": "IY",
+          "prep": "XpXp",
+          "control": false,
+          "baseline": -0.0672,
+          "post": 0.009066666666666666,
+          "change": 0.07626666666666666
+        },
+        {
+          "row": "IY",
+          "prep": "XpYp",
+          "control": true,
+          "baseline": 0.8886666666666666,
+          "post": -0.7734666666666667,
+          "change": -1.6621333333333332
+        },
+        {
+          "row": "IY",
+          "prep": "YpXp",
+          "control": false,
+          "baseline": -0.0608,
+          "post": 0.0012,
+          "change": 0.062
+        },
+        {
+          "row": "IY",
+          "prep": "YpYp",
+          "control": true,
+          "baseline": 0.8992,
+          "post": -0.7922666666666668,
+          "change": -1.691466666666667
+        },
+        {
+          "row": "IY",
+          "prep": "ZmXp",
+          "control": false,
+          "baseline": -0.07426666666666666,
+          "post": 0.06413333333333333,
+          "change": 0.1384
+        },
+        {
+          "row": "IY",
+          "prep": "ZmYp",
+          "control": true,
+          "baseline": 0.9014000000000001,
+          "post": -0.7842666666666668,
+          "change": -1.6856666666666669
+        },
+        {
+          "row": "IY",
+          "prep": "ZpXp",
+          "control": false,
+          "baseline": -0.08066666666666666,
+          "post": -0.0138,
+          "change": 0.06686666666666666
+        },
+        {
+          "row": "IY",
+          "prep": "ZpYp",
+          "control": true,
+          "baseline": 0.8607333333333332,
+          "post": -0.7858666666666667,
+          "change": -1.6465999999999998
+        },
+        {
+          "row": "IZ",
+          "prep": "XpXp",
+          "control": false,
+          "baseline": -0.0007333333333333338,
+          "post": -0.08573333333333333,
+          "change": -0.08499999999999999
+        },
+        {
+          "row": "IZ",
+          "prep": "XpYp",
+          "control": true,
+          "baseline": -0.02273333333333333,
+          "post": -0.08073333333333334,
+          "change": -0.05800000000000001
+        },
+        {
+          "row": "IZ",
+          "prep": "YpXp",
+          "control": false,
+          "baseline": -0.0198,
+          "post": -0.057600000000000005,
+          "change": -0.0378
+        },
+        {
+          "row": "IZ",
+          "prep": "YpYp",
+          "control": true,
+          "baseline": -0.021866666666666663,
+          "post": -0.0342,
+          "change": -0.012333333333333339
+        },
+        {
+          "row": "IZ",
+          "prep": "ZmXp",
+          "control": false,
+          "baseline": -0.02426666666666667,
+          "post": -0.044199999999999996,
+          "change": -0.019933333333333327
+        },
+        {
+          "row": "IZ",
+          "prep": "ZmYp",
+          "control": true,
+          "baseline": -0.019533333333333333,
+          "post": -0.40280000000000005,
+          "change": -0.3832666666666667
+        },
+        {
+          "row": "IZ",
+          "prep": "ZpXp",
+          "control": false,
+          "baseline": -0.0322,
+          "post": -0.09646666666666666,
+          "change": -0.06426666666666667
+        },
+        {
+          "row": "IZ",
+          "prep": "ZpYp",
+          "control": true,
+          "baseline": 0.004733333333333333,
+          "post": 0.34126666666666666,
+          "change": 0.33653333333333335
+        }
+      ],
+      "counts": {
+        "out_in": 3,
+        "out_out": 1,
+        "in_out": 3,
+        "in_in": 1
+      },
+      "change_pass": 2,
+      "rms_baseline": 0.05274160807391278,
+      "rms_post": 0.05735262756743486,
+      "rms_change": 0.07621326801956613,
+      "control_rms_change": 1.1958351948882142
+    },
+    {
+      "gate": "RZZ_cnot_decomp",
+      "n": 1,
+      "entries": [
+        {
+          "row": "IX",
+          "prep": "XpYp",
+          "control": true,
+          "baseline": 0.018866666666666667,
+          "post": -0.0084,
+          "change": -0.027266666666666668
+        },
+        {
+          "row": "IX",
+          "prep": "XpZm",
+          "control": false,
+          "baseline": -0.044733333333333326,
+          "post": -0.024866666666666665,
+          "change": 0.01986666666666666
+        },
+        {
+          "row": "IX",
+          "prep": "XpZp",
+          "control": false,
+          "baseline": -0.006733333333333333,
+          "post": -0.04626666666666667,
+          "change": -0.03953333333333334
+        },
+        {
+          "row": "IX",
+          "prep": "YpYp",
+          "control": true,
+          "baseline": 0.019200000000000002,
+          "post": -0.016,
+          "change": -0.0352
+        },
+        {
+          "row": "IX",
+          "prep": "YpZm",
+          "control": false,
+          "baseline": -0.0398,
+          "post": -0.0222,
+          "change": 0.0176
+        },
+        {
+          "row": "IX",
+          "prep": "YpZp",
+          "control": false,
+          "baseline": -0.0172,
+          "post": -0.028466666666666668,
+          "change": -0.011266666666666668
+        },
+        {
+          "row": "IX",
+          "prep": "ZmYp",
+          "control": true,
+          "baseline": 0.005733333333333333,
+          "post": 0.41759999999999997,
+          "change": 0.41186666666666666
+        },
+        {
+          "row": "IX",
+          "prep": "ZmZm",
+          "control": false,
+          "baseline": -0.0526,
+          "post": -0.052866666666666666,
+          "change": -0.00026666666666666505
+        },
+        {
+          "row": "IX",
+          "prep": "ZmZp",
+          "control": false,
+          "baseline": -0.021533333333333335,
+          "post": -0.026333333333333334,
+          "change": -0.004799999999999999
+        },
+        {
+          "row": "IX",
+          "prep": "ZpYp",
+          "control": true,
+          "baseline": 0.03266666666666667,
+          "post": -0.4348,
+          "change": -0.4674666666666667
+        },
+        {
+          "row": "IX",
+          "prep": "ZpZm",
+          "control": false,
+          "baseline": -0.0346,
+          "post": 0.0226,
+          "change": 0.0572
+        },
+        {
+          "row": "IX",
+          "prep": "ZpZp",
+          "control": false,
+          "baseline": -0.018666666666666668,
+          "post": -0.08853333333333334,
+          "change": -0.06986666666666667
+        },
+        {
+          "row": "IY",
+          "prep": "XpYp",
+          "control": true,
+          "baseline": 0.8886666666666666,
+          "post": 0.7072666666666666,
+          "change": -0.1814
+        },
+        {
+          "row": "IY",
+          "prep": "XpZm",
+          "control": false,
+          "baseline": -0.058600000000000006,
+          "post": -0.046933333333333334,
+          "change": 0.011666666666666672
+        },
+        {
+          "row": "IY",
+          "prep": "XpZp",
+          "control": false,
+          "baseline": -0.008533333333333332,
+          "post": 0.005733333333333333,
+          "change": 0.014266666666666665
+        },
+        {
+          "row": "IY",
+          "prep": "YpYp",
+          "control": true,
+          "baseline": 0.8992,
+          "post": 0.6943333333333334,
+          "change": -0.20486666666666664
+        },
+        {
+          "row": "IY",
+          "prep": "YpZm",
+          "control": false,
+          "baseline": -0.05513333333333333,
+          "post": -0.050533333333333326,
+          "change": 0.004600000000000007
+        },
+        {
+          "row": "IY",
+          "prep": "YpZp",
+          "control": false,
+          "baseline": -0.011066666666666667,
+          "post": -0.011466666666666667,
+          "change": -0.0003999999999999993
+        },
+        {
+          "row": "IY",
+          "prep": "ZmYp",
+          "control": true,
+          "baseline": 0.9014000000000001,
+          "post": 0.6930666666666667,
+          "change": -0.20833333333333337
+        },
+        {
+          "row": "IY",
+          "prep": "ZmZm",
+          "control": false,
+          "baseline": -0.058666666666666666,
+          "post": -0.09053333333333334,
+          "change": -0.031866666666666675
+        },
+        {
+          "row": "IY",
+          "prep": "ZmZp",
+          "control": false,
+          "baseline": -0.033800000000000004,
+          "post": 0.029266666666666663,
+          "change": 0.06306666666666666
+        },
+        {
+          "row": "IY",
+          "prep": "ZpYp",
+          "control": true,
+          "baseline": 0.8607333333333332,
+          "post": 0.7134,
+          "change": -0.1473333333333332
+        },
+        {
+          "row": "IY",
+          "prep": "ZpZm",
+          "control": false,
+          "baseline": -0.038,
+          "post": -0.025733333333333334,
+          "change": 0.012266666666666665
+        },
+        {
+          "row": "IY",
+          "prep": "ZpZp",
+          "control": false,
+          "baseline": -0.0021333333333333334,
+          "post": -0.030866666666666667,
+          "change": -0.028733333333333333
+        }
+      ],
+      "counts": {
+        "in_in": 11,
+        "out_out": 3,
+        "in_out": 1,
+        "out_in": 1
+      },
+      "change_pass": 13,
+      "rms_baseline": 0.0365752990418397,
+      "rms_post": 0.044362058363225466,
+      "rms_change": 0.032500482902395295,
+      "control_rms_change": 0.2574218198469845
+    },
+    {
+      "gate": "RZZ_cnot_decomp",
+      "n": 3,
+      "entries": [
+        {
+          "row": "IX",
+          "prep": "XpYp",
+          "control": true,
+          "baseline": 0.018866666666666667,
+          "post": -0.012666666666666668,
+          "change": -0.03153333333333334
+        },
+        {
+          "row": "IX",
+          "prep": "XpZm",
+          "control": false,
+          "baseline": -0.044733333333333326,
+          "post": -0.023666666666666666,
+          "change": 0.02106666666666666
+        },
+        {
+          "row": "IX",
+          "prep": "XpZp",
+          "control": false,
+          "baseline": -0.006733333333333333,
+          "post": -0.0286,
+          "change": -0.021866666666666666
+        },
+        {
+          "row": "IX",
+          "prep": "YpYp",
+          "control": true,
+          "baseline": 0.019200000000000002,
+          "post": 0.014466666666666668,
+          "change": -0.004733333333333334
+        },
+        {
+          "row": "IX",
+          "prep": "YpZm",
+          "control": false,
+          "baseline": -0.0398,
+          "post": -0.01,
+          "change": 0.0298
+        },
+        {
+          "row": "IX",
+          "prep": "YpZp",
+          "control": false,
+          "baseline": -0.0172,
+          "post": -0.020533333333333334,
+          "change": -0.003333333333333334
+        },
+        {
+          "row": "IX",
+          "prep": "ZmYp",
+          "control": true,
+          "baseline": 0.005733333333333333,
+          "post": 0.8084666666666666,
+          "change": 0.8027333333333332
+        },
+        {
+          "row": "IX",
+          "prep": "ZmZm",
+          "control": false,
+          "baseline": -0.0526,
+          "post": -0.09673333333333334,
+          "change": -0.04413333333333334
+        },
+        {
+          "row": "IX",
+          "prep": "ZmZp",
+          "control": false,
+          "baseline": -0.021533333333333335,
+          "post": 0.03666666666666667,
+          "change": 0.0582
+        },
+        {
+          "row": "IX",
+          "prep": "ZpYp",
+          "control": true,
+          "baseline": 0.03266666666666667,
+          "post": -0.8558,
+          "change": -0.8884666666666666
+        },
+        {
+          "row": "IX",
+          "prep": "ZpZm",
+          "control": false,
+          "baseline": -0.0346,
+          "post": 0.0842,
+          "change": 0.11879999999999999
+        },
+        {
+          "row": "IX",
+          "prep": "ZpZp",
+          "control": false,
+          "baseline": -0.018666666666666668,
+          "post": -0.11080000000000001,
+          "change": -0.09213333333333334
+        },
+        {
+          "row": "IY",
+          "prep": "XpYp",
+          "control": true,
+          "baseline": 0.8886666666666666,
+          "post": -0.09933333333333333,
+          "change": -0.988
+        },
+        {
+          "row": "IY",
+          "prep": "XpZm",
+          "control": false,
+          "baseline": -0.058600000000000006,
+          "post": 0.02266666666666667,
+          "change": 0.08126666666666668
+        },
+        {
+          "row": "IY",
+          "prep": "XpZp",
+          "control": false,
+          "baseline": -0.008533333333333332,
+          "post": -0.05266666666666667,
+          "change": -0.04413333333333334
+        },
+        {
+          "row": "IY",
+          "prep": "YpYp",
+          "control": true,
+          "baseline": 0.8992,
+          "post": -0.08953333333333334,
+          "change": -0.9887333333333334
+        },
+        {
+          "row": "IY",
+          "prep": "YpZm",
+          "control": false,
+          "baseline": -0.05513333333333333,
+          "post": -0.024466666666666664,
+          "change": 0.03066666666666667
+        },
+        {
+          "row": "IY",
+          "prep": "YpZp",
+          "control": false,
+          "baseline": -0.011066666666666667,
+          "post": -0.085,
+          "change": -0.07393333333333334
+        },
+        {
+          "row": "IY",
+          "prep": "ZmYp",
+          "control": true,
+          "baseline": 0.9014000000000001,
+          "post": -0.015866666666666668,
+          "change": -0.9172666666666668
+        },
+        {
+          "row": "IY",
+          "prep": "ZmZm",
+          "control": false,
+          "baseline": -0.058666666666666666,
+          "post": -0.06886666666666667,
+          "change": -0.010200000000000008
+        },
+        {
+          "row": "IY",
+          "prep": "ZmZp",
+          "control": false,
+          "baseline": -0.033800000000000004,
+          "post": 0.03613333333333333,
+          "change": 0.06993333333333333
+        },
+        {
+          "row": "IY",
+          "prep": "ZpYp",
+          "control": true,
+          "baseline": 0.8607333333333332,
+          "post": -0.09806666666666668,
+          "change": -0.9587999999999999
+        },
+        {
+          "row": "IY",
+          "prep": "ZpZm",
+          "control": false,
+          "baseline": -0.038,
+          "post": 0.09213333333333333,
+          "change": 0.13013333333333332
+        },
+        {
+          "row": "IY",
+          "prep": "ZpZp",
+          "control": false,
+          "baseline": -0.0021333333333333334,
+          "post": -0.18206666666666668,
+          "change": -0.17993333333333336
+        }
+      ],
+      "counts": {
+        "in_in": 6,
+        "out_out": 2,
+        "in_out": 6,
+        "out_in": 2
+      },
+      "change_pass": 8,
+      "rms_baseline": 0.0365752990418397,
+      "rms_post": 0.07531765323540617,
+      "rms_change": 0.07866944027596315,
+      "control_rms_change": 0.8022767415300035
+    },
+    {
+      "gate": "RZZ_cnot_decomp",
+      "n": 5,
+      "entries": [
+        {
+          "row": "IX",
+          "prep": "XpYp",
+          "control": true,
+          "baseline": 0.018866666666666667,
+          "post": 0.07973333333333334,
+          "change": 0.060866666666666666
+        },
+        {
+          "row": "IX",
+          "prep": "XpZm",
+          "control": false,
+          "baseline": -0.044733333333333326,
+          "post": -0.07106666666666667,
+          "change": -0.02633333333333334
+        },
+        {
+          "row": "IX",
+          "prep": "XpZp",
+          "control": false,
+          "baseline": -0.006733333333333333,
+          "post": 0.03766666666666667,
+          "change": 0.0444
+        },
+        {
+          "row": "IX",
+          "prep": "YpYp",
+          "control": true,
+          "baseline": 0.019200000000000002,
+          "post": 0.09413333333333333,
+          "change": 0.07493333333333332
+        },
+        {
+          "row": "IX",
+          "prep": "YpZm",
+          "control": false,
+          "baseline": -0.0398,
+          "post": -0.056466666666666665,
+          "change": -0.016666666666666663
+        },
+        {
+          "row": "IX",
+          "prep": "YpZp",
+          "control": false,
+          "baseline": -0.0172,
+          "post": 0.042333333333333334,
+          "change": 0.059533333333333334
+        },
+        {
+          "row": "IX",
+          "prep": "ZmYp",
+          "control": true,
+          "baseline": 0.005733333333333333,
+          "post": 0.41673333333333334,
+          "change": 0.41100000000000003
+        },
+        {
+          "row": "IX",
+          "prep": "ZmZm",
+          "control": false,
+          "baseline": -0.0526,
+          "post": -0.1544,
+          "change": -0.1018
+        },
+        {
+          "row": "IX",
+          "prep": "ZmZp",
+          "control": false,
+          "baseline": -0.021533333333333335,
+          "post": 0.09666666666666668,
+          "change": 0.11820000000000001
+        },
+        {
+          "row": "IX",
+          "prep": "ZpYp",
+          "control": true,
+          "baseline": 0.03266666666666667,
+          "post": -0.3085333333333333,
+          "change": -0.3412
+        },
+        {
+          "row": "IX",
+          "prep": "ZpZm",
+          "control": false,
+          "baseline": -0.0346,
+          "post": -0.010799999999999999,
+          "change": 0.0238
+        },
+        {
+          "row": "IX",
+          "prep": "ZpZp",
+          "control": false,
+          "baseline": -0.018666666666666668,
+          "post": -0.021,
+          "change": -0.002333333333333333
+        },
+        {
+          "row": "IY",
+          "prep": "XpYp",
+          "control": true,
+          "baseline": 0.8886666666666666,
+          "post": -0.7403333333333334,
+          "change": -1.629
+        },
+        {
+          "row": "IY",
+          "prep": "XpZm",
+          "control": false,
+          "baseline": -0.058600000000000006,
+          "post": 0.0964,
+          "change": 0.155
+        },
+        {
+          "row": "IY",
+          "prep": "XpZp",
+          "control": false,
+          "baseline": -0.008533333333333332,
+          "post": -0.1502,
+          "change": -0.14166666666666666
+        },
+        {
+          "row": "IY",
+          "prep": "YpYp",
+          "control": true,
+          "baseline": 0.8992,
+          "post": -0.7477333333333332,
+          "change": -1.6469333333333331
+        },
+        {
+          "row": "IY",
+          "prep": "YpZm",
+          "control": false,
+          "baseline": -0.05513333333333333,
+          "post": 0.005066666666666665,
+          "change": 0.0602
+        },
+        {
+          "row": "IY",
+          "prep": "YpZp",
+          "control": false,
+          "baseline": -0.011066666666666667,
+          "post": -0.12273333333333335,
+          "change": -0.11166666666666668
+        },
+        {
+          "row": "IY",
+          "prep": "ZmYp",
+          "control": true,
+          "baseline": 0.9014000000000001,
+          "post": -0.7035333333333332,
+          "change": -1.6049333333333333
+        },
+        {
+          "row": "IY",
+          "prep": "ZmZm",
+          "control": false,
+          "baseline": -0.058666666666666666,
+          "post": -0.025866666666666666,
+          "change": 0.032799999999999996
+        },
+        {
+          "row": "IY",
+          "prep": "ZmZp",
+          "control": false,
+          "baseline": -0.033800000000000004,
+          "post": 0.0304,
+          "change": 0.06420000000000001
+        },
+        {
+          "row": "IY",
+          "prep": "ZpYp",
+          "control": true,
+          "baseline": 0.8607333333333332,
+          "post": -0.7719999999999999,
+          "change": -1.6327333333333331
+        },
+        {
+          "row": "IY",
+          "prep": "ZpZm",
+          "control": false,
+          "baseline": -0.038,
+          "post": 0.1908,
+          "change": 0.2288
+        },
+        {
+          "row": "IY",
+          "prep": "ZpZp",
+          "control": false,
+          "baseline": -0.0021333333333333334,
+          "post": -0.2749333333333333,
+          "change": -0.2728
+        }
+      ],
+      "counts": {
+        "in_out": 7,
+        "in_in": 5,
+        "out_out": 2,
+        "out_in": 2
+      },
+      "change_pass": 6,
+      "rms_baseline": 0.0365752990418397,
+      "rms_post": 0.11339082120406983,
+      "rms_change": 0.11820211856533423,
+      "control_rms_change": 1.1673858478574157
+    }
+  ]
+}
