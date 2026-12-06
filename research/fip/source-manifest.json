@@ -133,5 +133,11 @@
     "url": "https://www.compadre.org/osp/document/ServeFile.cfm?ID=12037&DocID=5894&TrackerSet=1&type=.mp4",
     "bytes": 42041,
     "sha256": "6e3710cbc3bd4b600d304c8a96b7c83f62ebd32f1a7bf29a2e750978d0cbdb31"
+  },
+  {
+    "path": "sources/pucks/candidate-10579.mp4",
+    "url": "https://www.compadre.org/osp/document/ServeFile.cfm?ID=10579&DocID=5673&TrackerSet=1&type=.mp4",
+    "bytes": 39524,
+    "sha256": "7ef7a19e9f49d0d5239d7d1326ea6ee15dcdb68f63a8cd2f6282113c0dc18a29"
   }
 ]
