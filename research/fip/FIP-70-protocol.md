@@ -1,0 +1,3 @@
+# Which ancilla preparations expose an isotropic inversion?
+
+Analyze the candidate linear trace-preserving map L_a(r)=-a r on one member of a pure two-qubit probe sqrt(t)|00>+sqrt(1-t)|11>, 0<=a<=1, including product limits. Separately mix a maximally entangled probe with maximally mixed noise at visibility v. Derive when the output ceases to be positive, derive the maximally entangled projection probability for the noisy maximally entangled case, and check formulas against direct two-qubit matrices on a deterministic grid. Specify an operational test and distinguish sample resolution, access to joint measurement, and validity for general maps. Model calculation only.
