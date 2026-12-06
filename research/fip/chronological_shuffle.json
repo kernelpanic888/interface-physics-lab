@@ -1,0 +1,50 @@
+[
+  {
+    "run": "detecting-and-tracking-drift-in-quantum-information-processors/gst/experiment/data/1/all_circuits/data/dataset.txt",
+    "readout": "final_y",
+    "observed": 0.009413023549865653,
+    "quantiles": [
+      0.002737703492966651,
+      0.01001046309467362,
+      0.02487082345503396
+    ],
+    "p": 0.543922803859807,
+    "holm": 1.0
+  },
+  {
+    "run": "detecting-and-tracking-drift-in-quantum-information-processors/gst/experiment/data/1/all_circuits/data/dataset.txt",
+    "readout": "direct",
+    "observed": 0.0005193298561719624,
+    "quantiles": [
+      0.00017556503872293374,
+      0.0005382961909277702,
+      0.0012613877034929656
+    ],
+    "p": 0.6621668916554172,
+    "holm": 1.0
+  },
+  {
+    "run": "detecting-and-tracking-drift-in-quantum-information-processors/gst/experiment/data/2/data/dataset.txt",
+    "readout": "final_y",
+    "observed": 0.01635001487209994,
+    "quantiles": [
+      0.0026676829268292685,
+      0.010103732897085068,
+      0.024830829863176362
+    ],
+    "p": 0.168191590420479,
+    "holm": 0.672766361681916
+  },
+  {
+    "run": "detecting-and-tracking-drift-in-quantum-information-processors/gst/experiment/data/2/data/dataset.txt",
+    "readout": "direct",
+    "observed": 0.000659949434860202,
+    "quantiles": [
+      0.00021378643664485462,
+      0.00036250743604997085,
+      0.0009573914336704339
+    ],
+    "p": 0.22943852807359633,
+    "holm": 0.688315584220789
+  }
+]
