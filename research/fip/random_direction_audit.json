@@ -1,0 +1,321 @@
+{
+  "seed": 1701,
+  "trials": 10000,
+  "numpy": "2.4.6",
+  "families": [
+    {
+      "operation": "idling_380_ns_delay_q0q1",
+      "dataset": "hardware_demonstration_data/ibm_perth_2023_11_23_q0q1/tomographic_data_ibm_perth_q0q1.json",
+      "isotropic_mean_square": {
+        "1": 0.0018315781481481476,
+        "5": 0.03052549848148148
+      },
+      "candidates": [
+        0.08493335312673758,
+        0.0746606466644816,
+        0.08172545554036957
+      ],
+      "fixed": {
+        "passing": 1,
+        "quantiles": [
+          0.0967238093447709,
+          0.16713198039654975,
+          0.2460129785776255
+        ],
+        "fraction_at_or_below": [
+          0.0205,
+          0.0078,
+          0.0159
+        ]
+      },
+      "split": {
+        "passing": 2,
+        "quantiles": [
+          0.10794088521332672,
+          0.1691460193703445,
+          0.23751902210859016
+        ],
+        "fraction_at_or_below": [
+          0.011,
+          0.0044,
+          0.0081
+        ]
+      }
+    },
+    {
+      "operation": "idling_cnots_elsewhere_q0q1",
+      "dataset": "hardware_demonstration_data/ibm_perth_2023_11_23_q0q1/tomographic_data_ibm_perth_q0q1.json",
+      "isotropic_mean_square": {
+        "1": 0.007368985481481482,
+        "5": 0.10890482537037037
+      },
+      "candidates": [
+        0.23100820620211956,
+        0.34563932924500007,
+        0.06934274060329217
+      ],
+      "fixed": {
+        "passing": 0,
+        "quantiles": [
+          0.20427084681400093,
+          0.31369141129877054,
+          0.4612435004585879
+        ],
+        "fraction_at_or_below": [
+          0.12,
+          0.6474,
+          0.0
+        ]
+      },
+      "split": {
+        "passing": 0,
+        "quantiles": [
+          0.20572760623440503,
+          0.31936465596439684,
+          0.4427156113263243
+        ],
+        "fraction_at_or_below": [
+          0.1016,
+          0.6373,
+          0.0
+        ]
+      }
+    },
+    {
+      "operation": "idling_x_elsewhere_q0q1",
+      "dataset": "hardware_demonstration_data/ibm_perth_2023_11_23_q0q1/tomographic_data_ibm_perth_q0q1.json",
+      "isotropic_mean_square": {
+        "1": 0.0005351648888888889,
+        "5": 0.003380954074074074
+      },
+      "candidates": [
+        0.04417318639296335,
+        0.03736997483359724,
+        0.04914620152506928
+      ],
+      "fixed": {
+        "passing": 3637,
+        "quantiles": [
+          0.034243896242079755,
+          0.05496981233757696,
+          0.08253734085380839
+        ],
+        "fraction_at_or_below": [
+          0.2146,
+          0.087,
+          0.3417
+        ]
+      },
+      "split": {
+        "passing": 3141,
+        "quantiles": [
+          0.035962022687668564,
+          0.056177216098288824,
+          0.07842263604050626
+        ],
+        "fraction_at_or_below": [
+          0.1718,
+          0.0658,
+          0.2916
+        ]
+      }
+    },
+    {
+      "operation": "idling_380_ns_delay_q0q5",
+      "dataset": "hardware_demonstration_data/ibm_perth_2023_11_23_q0q5/tomographic_data_ibm_perth_q0q5.json",
+      "isotropic_mean_square": {
+        "1": 0.003428567481481482,
+        "5": 0.06819183711111113
+      },
+      "candidates": [
+        0.30885630899025035,
+        0.1834493567737328,
+        0.09757663865090518
+      ],
+      "fixed": {
+        "passing": 0,
+        "quantiles": [
+          0.14981002811420455,
+          0.24657354267708287,
+          0.370949383423683
+        ],
+        "fraction_at_or_below": [
+          0.7934,
+          0.1544,
+          0.0021
+        ]
+      },
+      "split": {
+        "passing": 0,
+        "quantiles": [
+          0.159551620160315,
+          0.2525399430248087,
+          0.35383022162145494
+        ],
+        "fraction_at_or_below": [
+          0.8176,
+          0.1154,
+          0.0016
+        ]
+      }
+    },
+    {
+      "operation": "idling_cnots_x_elsewhere_q0q5",
+      "dataset": "hardware_demonstration_data/ibm_perth_2023_11_23_q0q5/tomographic_data_ibm_perth_q0q5.json",
+      "isotropic_mean_square": {
+        "1": 0.0022224694814814818,
+        "5": 0.04495242522222221
+      },
+      "candidates": [
+        0.16411166334458008,
+        0.12106041069679532,
+        0.24880857526345293
+      ],
+      "fixed": {
+        "passing": 0,
+        "quantiles": [
+          0.1335997255438449,
+          0.20191688613849934,
+          0.29359236007605355
+        ],
+        "fraction_at_or_below": [
+          0.2063,
+          0.0205,
+          0.8068
+        ]
+      },
+      "split": {
+        "passing": 0,
+        "quantiles": [
+          0.13547634954475182,
+          0.2053302054243123,
+          0.2835022727645386
+        ],
+        "fraction_at_or_below": [
+          0.176,
+          0.0214,
+          0.8167
+        ]
+      }
+    },
+    {
+      "operation": "idling_x_elsewhere_q0q5",
+      "dataset": "hardware_demonstration_data/ibm_perth_2023_11_23_q0q5/tomographic_data_ibm_perth_q0q5.json",
+      "isotropic_mean_square": {
+        "1": 0.000625184148148148,
+        "5": 0.0017195406296296293
+      },
+      "candidates": [
+        0.02378162421821261,
+        0.04144189056721144,
+        0.043849109426481014
+      ],
+      "fixed": {
+        "passing": 8500,
+        "quantiles": [
+          0.02698368202174581,
+          0.039729605118868895,
+          0.056664018143331156
+        ],
+        "fraction_at_or_below": [
+          0.0145,
+          0.5751,
+          0.672
+        ]
+      },
+      "split": {
+        "passing": 8612,
+        "quantiles": [
+          0.02690989742100598,
+          0.04008519639796626,
+          0.055023213495787114
+        ],
+        "fraction_at_or_below": [
+          0.0162,
+          0.5629,
+          0.6618
+        ]
+      }
+    },
+    {
+      "operation": "RZX",
+      "dataset": "hardware_demonstration_data/ibm_perth_2023_11_24_q3q5/tomographic_data_ibm_perth_q3q5.json",
+      "isotropic_mean_square": {
+        "1": 0.02595423577777778,
+        "3": 0.18868635648148147,
+        "5": 0.3415687602962964
+      },
+      "candidates": [
+        0.11874516957559104,
+        0.07312393829876589,
+        0.1318259198289508
+      ],
+      "fixed": {
+        "passing": 0,
+        "quantiles": [
+          0.3572189493187861,
+          0.569413981104969,
+          0.7897582016732199
+        ],
+        "fraction_at_or_below": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "split": {
+        "passing": 0,
+        "quantiles": [
+          0.4119566018756809,
+          0.5744757733522545,
+          0.74178324157244
+        ],
+        "fraction_at_or_below": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "operation": "RZZ_cnot_decomp",
+      "dataset": "hardware_demonstration_data/ibm_perth_2023_11_24_q3q5/tomographic_data_ibm_perth_q3q5.json",
+      "isotropic_mean_square": {
+        "1": 0.023685240555555553,
+        "3": 0.1618183923333333,
+        "5": 0.28481496970370374
+      },
+      "candidates": [
+        0.09464826011109015,
+        0.0746770160453771,
+        0.12635793993030725
+      ],
+      "fixed": {
+        "passing": 0,
+        "quantiles": [
+          0.34519964471738174,
+          0.5208004872454299,
+          0.7041424692795181
+        ],
+        "fraction_at_or_below": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "split": {
+        "passing": 0,
+        "quantiles": [
+          0.3685744231390429,
+          0.5224952878237509,
+          0.6849901153274127
+        ],
+        "fraction_at_or_below": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ]
+}
