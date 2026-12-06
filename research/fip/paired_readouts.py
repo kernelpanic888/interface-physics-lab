@@ -50,6 +50,8 @@ def score():
         return (float(beta.ppf(.0125,k,n-k+1)) if k else 0.,
                 float(beta.ppf(.9875,k+1,n-k)) if k<n else 1.)
     choice=json.loads(forecast_path.read_text())["choice"]
+    if "--geometry" in sys.argv[3:]:
+        choice = {"low":{"a":"xxyx","b":"xyxx"}, "high":{"a":"xxyyxx","b":"xyxyxx"}}
     if choice is None:
         raise SystemExit("No eligible contrast pair; scoring unavailable.")
     result=[]
@@ -64,7 +66,8 @@ def score():
             row[key]=dict(a=a,b=b,difference=difference,ci=[la-ub,ua-lb])
         result.append(row)
         print(path.name,*(round(abs(row[k]["difference"]),4) for k in ("low","high")),row["low"]["ci"])
-    (root/f"{stem}_result.json").write_text(json.dumps(result,indent=2)+"\n")
+    output = "geometry_readout_result.json" if "--geometry" in sys.argv[3:] else f"{stem}_result.json"
+    (root/output).write_text(json.dumps(result,indent=2)+"\n")
 
 if sys.argv[1]=="design":
     design()
