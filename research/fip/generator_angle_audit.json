@@ -1,0 +1,297 @@
+{
+  "schema": 1,
+  "results": [
+    {
+      "gate": "RZX",
+      "gauge": "nominal_readout",
+      "models": [
+        {
+          "model": "axis_unitary",
+          "theta": 0.5312554508408689,
+          "gain": 1.0,
+          "forecasts": [
+            {
+              "n": 1,
+              "rmse": 0.02018511113179016,
+              "invalid": 0
+            },
+            {
+              "n": 3,
+              "rmse": 0.03764183440322758,
+              "invalid": 0
+            },
+            {
+              "n": 5,
+              "rmse": 0.04819932053907635,
+              "invalid": 0
+            }
+          ]
+        },
+        {
+          "model": "axis_depolarizing",
+          "theta": 0.5312554877182999,
+          "gain": 0.9920127253575164,
+          "forecasts": [
+            {
+              "n": 1,
+              "rmse": 0.01993113010373202,
+              "invalid": 0
+            },
+            {
+              "n": 3,
+              "rmse": 0.03655346429857509,
+              "invalid": 0
+            },
+            {
+              "n": 5,
+              "rmse": 0.04588963391380701,
+              "invalid": 0
+            }
+          ]
+        }
+      ],
+      "baselines": [
+        {
+          "n": 1,
+          "nominal_ideal": 0.02245789450940753,
+          "unconstrained": 1.4150891930106212e-16,
+          "identity": 0.16110318363638187,
+          "static": 0.0
+        },
+        {
+          "n": 3,
+          "nominal_ideal": 0.045769397966503624,
+          "unconstrained": 0.04950429084681109,
+          "identity": 0.4343804282900894,
+          "static": 0.3070003462418122
+        },
+        {
+          "n": 5,
+          "nominal_ideal": 0.06922258160494231,
+          "unconstrained": 0.09342684858961312,
+          "identity": 0.5844388422207206,
+          "static": 0.5256440701125091
+        }
+      ]
+    },
+    {
+      "gate": "RZX",
+      "gauge": "nominal_preparation",
+      "models": [
+        {
+          "model": "axis_unitary",
+          "theta": 0.5405545254792954,
+          "gain": 1.0,
+          "forecasts": [
+            {
+              "n": 1,
+              "rmse": 0.021421145339069404,
+              "invalid": 0
+            },
+            {
+              "n": 3,
+              "rmse": 0.04424239299361947,
+              "invalid": 0
+            },
+            {
+              "n": 5,
+              "rmse": 0.05707582038559597,
+              "invalid": 1
+            }
+          ]
+        },
+        {
+          "model": "axis_depolarizing",
+          "theta": 0.5404321685896111,
+          "gain": 0.9942337673084046,
+          "forecasts": [
+            {
+              "n": 1,
+              "rmse": 0.021295519634195903,
+              "invalid": 0
+            },
+            {
+              "n": 3,
+              "rmse": 0.04364517112929669,
+              "invalid": 0
+            },
+            {
+              "n": 5,
+              "rmse": 0.053371139780729375,
+              "invalid": 0
+            }
+          ]
+        }
+      ],
+      "baselines": [
+        {
+          "n": 1,
+          "nominal_ideal": 0.026502546731773713,
+          "unconstrained": 1.4150891930106212e-16,
+          "identity": 0.16110318363638187,
+          "static": 0.0
+        },
+        {
+          "n": 3,
+          "nominal_ideal": 0.0541018711024819,
+          "unconstrained": 0.04950429084681109,
+          "identity": 0.4343804282900894,
+          "static": 0.3070003462418122
+        },
+        {
+          "n": 5,
+          "nominal_ideal": 0.07656833739363438,
+          "unconstrained": 0.09342684858961312,
+          "identity": 0.5844388422207206,
+          "static": 0.5256440701125091
+        }
+      ]
+    },
+    {
+      "gate": "RZZ_cnot_decomp",
+      "gauge": "nominal_readout",
+      "models": [
+        {
+          "model": "axis_unitary",
+          "theta": 0.5509542401153734,
+          "gain": 1.0,
+          "forecasts": [
+            {
+              "n": 1,
+              "rmse": 0.037831677006508135,
+              "invalid": 0
+            },
+            {
+              "n": 3,
+              "rmse": 0.05499948804415147,
+              "invalid": 0
+            },
+            {
+              "n": 5,
+              "rmse": 0.07423082662125569,
+              "invalid": 0
+            }
+          ]
+        },
+        {
+          "model": "axis_depolarizing",
+          "theta": 0.5509545649593524,
+          "gain": 0.9672254142213118,
+          "forecasts": [
+            {
+              "n": 1,
+              "rmse": 0.035491871274757475,
+              "invalid": 0
+            },
+            {
+              "n": 3,
+              "rmse": 0.05278808781762588,
+              "invalid": 0
+            },
+            {
+              "n": 5,
+              "rmse": 0.07328791438681186,
+              "invalid": 0
+            }
+          ]
+        }
+      ],
+      "baselines": [
+        {
+          "n": 1,
+          "nominal_ideal": 0.043576993524136534,
+          "unconstrained": 1.4259306536026302e-16,
+          "identity": 0.15390009927077875,
+          "static": 0.0
+        },
+        {
+          "n": 3,
+          "nominal_ideal": 0.07802657655010078,
+          "unconstrained": 0.06239534699945284,
+          "identity": 0.4022665687492975,
+          "static": 0.27937586529818764
+        },
+        {
+          "n": 5,
+          "nominal_ideal": 0.10425085513513309,
+          "unconstrained": 0.10634365026307431,
+          "identity": 0.5336805877148837,
+          "static": 0.4714945549742546
+        }
+      ]
+    },
+    {
+      "gate": "RZZ_cnot_decomp",
+      "gauge": "nominal_preparation",
+      "models": [
+        {
+          "model": "axis_unitary",
+          "theta": 0.5527085927089728,
+          "gain": 1.0,
+          "forecasts": [
+            {
+              "n": 1,
+              "rmse": 0.038251952901621436,
+              "invalid": 0
+            },
+            {
+              "n": 3,
+              "rmse": 0.05840497314610691,
+              "invalid": 0
+            },
+            {
+              "n": 5,
+              "rmse": 0.081330256107862,
+              "invalid": 1
+            }
+          ]
+        },
+        {
+          "model": "axis_depolarizing",
+          "theta": 0.5522748473109714,
+          "gain": 0.9669883560397207,
+          "forecasts": [
+            {
+              "n": 1,
+              "rmse": 0.035873136769262515,
+              "invalid": 0
+            },
+            {
+              "n": 3,
+              "rmse": 0.05386237493154296,
+              "invalid": 0
+            },
+            {
+              "n": 5,
+              "rmse": 0.06936723223397283,
+              "invalid": 0
+            }
+          ]
+        }
+      ],
+      "baselines": [
+        {
+          "n": 1,
+          "nominal_ideal": 0.0440578508323177,
+          "unconstrained": 1.4259306536026302e-16,
+          "identity": 0.15390009927077875,
+          "static": 0.0
+        },
+        {
+          "n": 3,
+          "nominal_ideal": 0.07741138067961971,
+          "unconstrained": 0.06239534699945284,
+          "identity": 0.4022665687492975,
+          "static": 0.27937586529818764
+        },
+        {
+          "n": 5,
+          "nominal_ideal": 0.10691793710803096,
+          "unconstrained": 0.10634365026307431,
+          "identity": 0.5336805877148837,
+          "static": 0.4714945549742546
+        }
+      ]
+    }
+  ]
+}

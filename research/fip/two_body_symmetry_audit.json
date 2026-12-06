@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "steps": 30,
+  "cases": {
+    "isolated": {
+      "translation_equivariant": true,
+      "reflection_equivariant": true,
+      "symplectic": true,
+      "momentum_preserved": true,
+      "initial_P": "1",
+      "final_P": "1",
+      "relative_trajectory_identical": true
+    },
+    "common_kick": {
+      "translation_equivariant": true,
+      "reflection_equivariant": false,
+      "symplectic": true,
+      "momentum_preserved": false,
+      "initial_P": "1",
+      "final_P": "7",
+      "relative_trajectory_identical": true
+    },
+    "common_drag": {
+      "translation_equivariant": true,
+      "reflection_equivariant": true,
+      "symplectic": false,
+      "momentum_preserved": false,
+      "initial_P": "1",
+      "final_P": "42391158275216203514294433201/1000000000000000000000000000000",
+      "relative_trajectory_identical": true
+    }
+  },
+  "affine_search": {
+    "matrices_with_fixed_translation_column": 531441,
+    "symplectic_matrices": 444,
+    "reflection_equivariant_affine_maps": 444,
+    "symplectic_translation_only_momentum_drift_witnesses": 23976
+  }
+}

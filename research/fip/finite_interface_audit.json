@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "rows": [
+    {
+      "n": 1,
+      "partitions": 1,
+      "maps_examined": 1,
+      "preserving_maps": 1,
+      "bijections_examined": 1,
+      "preserving_bijections": 1,
+      "universal_invariant_single_component": 1,
+      "bijection_size_orbits": 1
+    },
+    {
+      "n": 2,
+      "partitions": 2,
+      "maps_examined": 8,
+      "preserving_maps": 6,
+      "bijections_examined": 4,
+      "preserving_bijections": 4,
+      "universal_invariant_single_component": 2,
+      "bijection_size_orbits": 2
+    },
+    {
+      "n": 3,
+      "partitions": 5,
+      "maps_examined": 135,
+      "preserving_maps": 51,
+      "bijections_examined": 30,
+      "preserving_bijections": 18,
+      "universal_invariant_single_component": 5,
+      "bijection_size_orbits": 5
+    },
+    {
+      "n": 4,
+      "partitions": 15,
+      "maps_examined": 3840,
+      "preserving_maps": 592,
+      "bijections_examined": 360,
+      "preserving_bijections": 120,
+      "universal_invariant_single_component": 15,
+      "bijection_size_orbits": 15
+    },
+    {
+      "n": 5,
+      "partitions": 52,
+      "maps_examined": 162500,
+      "preserving_maps": 8565,
+      "bijections_examined": 6240,
+      "preserving_bijections": 840,
+      "universal_invariant_single_component": 52,
+      "bijection_size_orbits": 52
+    }
+  ],
+  "equivariance_counterexample": {
+    "G": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "F": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "Q": [
+      0,
+      0,
+      1,
+      1
+    ]
+  }
+}

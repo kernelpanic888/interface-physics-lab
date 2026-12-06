@@ -526,6 +526,7 @@
         >
           В поисках физики интерфейса
         </h1>
+<p><a id="fip-reader" href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-principle/en.html" data-ru="Способ предсказывать, что останется почти неизменным, если повторить уже известное взаимодействие" data-en="A way to predict what will remain nearly unchanged when a known interaction is repeated">A way to predict what will remain nearly unchanged when a known interaction is repeated</a></p>
         <div class="plain-summary" id="plain-summary">
           <div
             class="tag"
@@ -7316,6 +7317,7 @@
       function language(l) {
         lang = l;
         document.documentElement.lang = l;
+        document.getElementById("fip-reader").href = "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-principle/" + (l === "en" ? "en.html" : "");
         document
           .querySelectorAll("[data-ru][data-en]")
           .forEach((e) => (e.textContent = e.dataset[l]));

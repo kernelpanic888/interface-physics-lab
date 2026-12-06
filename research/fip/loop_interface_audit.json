@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "seed": 811,
+  "rows": [
+    {
+      "p": 3,
+      "calibration_pairs": 6,
+      "inferred_form": [
+        [
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "holdout_compositions": 3000,
+      "gauge_checks": 3000,
+      "reversal_checks": 3000,
+      "additivity_checks": 3000,
+      "relative_only_compatible_forms": 243,
+      "relative_only_nondegenerate_forms": 162,
+      "relative_only_different_hidden_pairing": 162,
+      "witnesses": [
+        {
+          "name": "identity",
+          "endpoint_translation_preserved": true,
+          "phase_preserved": true
+        },
+        {
+          "name": "scale_Q_only",
+          "endpoint_translation_preserved": true,
+          "phase_preserved": false
+        },
+        {
+          "name": "canonical_squeeze",
+          "endpoint_translation_preserved": true,
+          "phase_preserved": true
+        },
+        {
+          "name": "invert_all",
+          "endpoint_translation_preserved": true,
+          "phase_preserved": true
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "calibration_pairs": 6,
+      "inferred_form": [
+        [
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          0,
+          0
+        ]
+      ],
+      "holdout_compositions": 3000,
+      "gauge_checks": 3000,
+      "reversal_checks": 3000,
+      "additivity_checks": 3000,
+      "relative_only_compatible_forms": 3125,
+      "relative_only_nondegenerate_forms": 2500,
+      "relative_only_different_hidden_pairing": 2500,
+      "witnesses": [
+        {
+          "name": "identity",
+          "endpoint_translation_preserved": true,
+          "phase_preserved": true
+        },
+        {
+          "name": "scale_Q_only",
+          "endpoint_translation_preserved": true,
+          "phase_preserved": false
+        },
+        {
+          "name": "canonical_squeeze",
+          "endpoint_translation_preserved": true,
+          "phase_preserved": true
+        },
+        {
+          "name": "invert_all",
+          "endpoint_translation_preserved": true,
+          "phase_preserved": true
+        }
+      ]
+    },
+    {
+      "p": 7,
+      "calibration_pairs": 6,
+      "inferred_form": [
+        [
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          5,
+          0,
+          1,
+          2
+        ],
+        [
+          5,
+          6,
+          0,
+          0
+        ],
+        [
+          5,
+          5,
+          0,
+          0
+        ]
+      ],
+      "holdout_compositions": 3000,
+      "gauge_checks": 3000,
+      "reversal_checks": 3000,
+      "additivity_checks": 3000,
+      "relative_only_compatible_forms": 16807,
+      "relative_only_nondegenerate_forms": 14406,
+      "relative_only_different_hidden_pairing": 14406,
+      "witnesses": [
+        {
+          "name": "identity",
+          "endpoint_translation_preserved": true,
+          "phase_preserved": true
+        },
+        {
+          "name": "scale_Q_only",
+          "endpoint_translation_preserved": true,
+          "phase_preserved": false
+        },
+        {
+          "name": "canonical_squeeze",
+          "endpoint_translation_preserved": true,
+          "phase_preserved": true
+        },
+        {
+          "name": "invert_all",
+          "endpoint_translation_preserved": true,
+          "phase_preserved": true
+        }
+      ]
+    }
+  ]
+}

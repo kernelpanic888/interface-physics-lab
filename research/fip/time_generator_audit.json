@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "dt": 0.125,
+  "trials": 128,
+  "holdout_times": 23,
+  "ideal_max_generator_error": 3.5007252708724317e-15,
+  "ideal_max_matrix_prediction_error": 1.2949217975076384e-14,
+  "ideal_max_charge_drift": 4.884981308350689e-15,
+  "finite_shot_control": {
+    "shots_per_transition_probability": 4096,
+    "mean_model_rmse": 0.08552271006171969,
+    "mean_identity_rmse": 0.6651442757932906,
+    "trials_model_better": 128,
+    "max_charge_drift_median": 0.12137974098676171,
+    "max_charge_drift_worst": 0.46616232519424017
+  },
+  "switched_control": {
+    "isometry_max_defect": 3.3059601015003313e-16,
+    "group_defect_1_plus_1": 1.804144565458817,
+    "common_fixed_axis_constraint_singular_values": [
+      5.6806124052781835,
+      5.267836157863286,
+      2.1258550074990006
+    ],
+    "frozen_axis_max_drift": 0.5395087857752753
+  },
+  "alias_control": {
+    "w1": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "w2": [
+      0.0,
+      0.0,
+      51.26548245743669
+    ],
+    "integer_times_max_matrix_difference": 2.7730250977361697e-14,
+    "half_step_matrix_difference": 2.8284271247461903
+  }
+}

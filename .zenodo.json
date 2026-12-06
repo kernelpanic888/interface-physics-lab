@@ -1,15 +1,15 @@
 {
-  "title": "Interface Physics Lab: IPD-01–56 observability and replicate diagnostics",
+  "title": "Interface Physics Lab: Predicting approximate invariants under repeated interactions",
   "upload_type": "software",
-  "description": "<p>Cumulative research software and evidence for secondary analysis of 28 electronic oscillator recordings. IPD-11–56 explore a middle-regime dip in known edge distinguishability. Projected core-band predictors improve middle scores in all six directed repeat splits on average, with endpoint losses. Score pooling and common-neighbor controls retain negative outcomes.</p><p>Single apparatus, dependent comparisons and unverified channel ordering. The physical mechanism remains open. Includes Russian and English readers, protocols, fit outputs and provenance. Original recordings are preserved at the source dataset DOI.</p>",
+  "description": "<p>Cumulative oscillator research and FIP-01–15 reports on symmetry, operational invariants, repeated qubit measurements and local exchange. Includes positive and negative controls and bilingual readers.</p>",
   "creators": [
     {
       "name": "Salkutsan, Aleksey",
       "orcid": "0009-0006-8717-0492"
     }
   ],
-  "version": "0.14.0",
-  "publication_date": "2026-12-05",
+  "version": "0.15.0",
+  "publication_date": "2026-12-06",
   "access_right": "open",
   "license": "cc-by-4.0",
   "keywords": [
@@ -29,6 +29,11 @@
     },
     {
       "identifier": "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-physics-lab/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-principle/",
       "relation": "isDocumentedBy",
       "scheme": "url"
     }

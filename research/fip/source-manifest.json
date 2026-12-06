@@ -1,0 +1,125 @@
+[
+  {
+    "path": "sources/collision2025/article.pdf",
+    "url": "https://inspirehep.net/files/90c4120b86cfb9f128a2c7bda0c97571",
+    "bytes": 872689,
+    "sha256": "53e4537b3f6f858c3f7031c1f312a0891fcf5bd5f8ec7c4acd33099519b2d420"
+  },
+  {
+    "path": "sources/collision2025/fig2.png",
+    "derived_from": "sources/collision2025/article.pdf",
+    "pdf_xref": 263,
+    "bytes": 156389,
+    "sha256": "4cfe1fa883225a5aa8b3970983ec3f87788926c9a9900775244658535d451b73"
+  },
+  {
+    "path": "sources/collision2025/fig3.png",
+    "derived_from": "sources/collision2025/article.pdf",
+    "pdf_xref": 31,
+    "bytes": 186372,
+    "sha256": "79858b22e5c4cd0ad709584208035a1e42e0de4dda3bcd781ecf88f486ce48fb"
+  },
+  {
+    "path": "sources/collision2025/fig4.png",
+    "derived_from": "sources/collision2025/article.pdf",
+    "pdf_xref": 37,
+    "bytes": 134818,
+    "sha256": "dcfd4ef7d3881dea5e8c01bad7cf1577132e30b24a63af016826dfd9575e6180"
+  },
+  {
+    "path": "sources/pechal2012/1109.1157v2.pdf",
+    "url": "https://arxiv.org/pdf/1109.1157v2",
+    "bytes": 317494,
+    "sha256": "e1f5ed1ef32d01b6fcde4c03cb827f379fbccc53c7c9f3461e4f493880bc2372"
+  },
+  {
+    "path": "sources/pechal2012/arxiv-source.tar.gz",
+    "url": "https://arxiv.org/src/1109.1157v2",
+    "bytes": 1046144,
+    "sha256": "c4bc1388100a3fe425ba08f95132067143640cdc5bc9e6c33883b59703d97047"
+  },
+  {
+    "path": "sources/photonic15925201/Experiment_vqc.pdf",
+    "url": "https://zenodo.org/api/records/15925201/files/Experiment_vqc.pdf/content",
+    "bytes": 121082,
+    "sha256": "8e375d684d03de3602f7bec586c64f1eb3eca912b7b1095212ce5e0d3acc0a9c"
+  },
+  {
+    "path": "sources/photonic15925201/Experimental_data_plot.py",
+    "url": "https://zenodo.org/api/records/15925201/files/Experimental_data_plot.py/content",
+    "bytes": 31565,
+    "sha256": "b1af1ac7bedfdfe5919dc5fae1e70a017bc4551f844a2a913444e1ce0a8322b4"
+  },
+  {
+    "path": "sources/photonic15925201/IBM_im.pdf",
+    "url": "https://zenodo.org/api/records/15925201/files/IBM_im.pdf/content",
+    "bytes": 63922,
+    "sha256": "acc869d09198ecf779e3e3335535913e004fe390a9e045ffa664681cb5d61c3c"
+  },
+  {
+    "path": "sources/photonic15925201/Main_resultsf.pdf",
+    "url": "https://zenodo.org/api/records/15925201/files/Main_resultsf.pdf/content",
+    "bytes": 212526,
+    "sha256": "5d0df71869e7ae0abfc95eda016f156ffd3fac396a4f21a09663c7ddbf2e27e2"
+  },
+  {
+    "path": "sources/photonic15925201/Tuna_im.pdf",
+    "url": "https://zenodo.org/api/records/15925201/files/Tuna_im.pdf/content",
+    "bytes": 62774,
+    "sha256": "c95b48a4e591fbd3c311d1d5f3bdfbf965590fb05250230ec155a2a98c2899f7"
+  },
+  {
+    "path": "sources/photonic15925201/circuit1.png",
+    "url": "https://zenodo.org/api/records/15925201/files/circuit1.png/content",
+    "bytes": 23324,
+    "sha256": "e52625161cadee74255362ec4e896854a5db74a02aa838a844e14a30019acbb3"
+  },
+  {
+    "path": "sources/zenodo15008144/Flament_data.zip",
+    "url": "https://zenodo.org/api/records/15008144/files/Flament_data.zip/content",
+    "bytes": 54418,
+    "sha256": "7e2f3b4c7546f270f75f5f8b464f07483a56202e3015f546a63cb87a82fa9cbf"
+  },
+  {
+    "path": "sources/zenodo17541057/data_for_upload.zip",
+    "url": "https://zenodo.org/api/records/17541057/files/data_for_upload.zip/content",
+    "bytes": 40362120,
+    "sha256": "cc0ac28f2802c2aae01dc1315648e18ee4251acdc3c6049f89a6fd9460ea7668"
+  },
+  {
+    "path": "sources/zenodo17750419/DataHLBicL51Ions.zip",
+    "url": "https://zenodo.org/api/records/17750419/files/DataHLBicL51Ions.zip/content",
+    "bytes": 3489637,
+    "sha256": "dbc5b744b27719bd87e65ac11cdfc12c2cda5af13301377f322c5c8d9bbf9eb5"
+  },
+  {
+    "path": "sources/zenodo17750419/NeelDataZ51.zip",
+    "url": "https://zenodo.org/api/records/17750419/files/NeelDataZ51.zip/content",
+    "bytes": 74025,
+    "sha256": "cb8fab2b025c6675bcdb63afb1876eb6d56394f183b110e85a35f8d06d2f1d3e"
+  },
+  {
+    "path": "sources/zenodo17750419/ReadMe.txt",
+    "url": "https://zenodo.org/api/records/17750419/files/ReadMe.txt/content",
+    "bytes": 1761,
+    "sha256": "63bb190be4fc01bf2daf75c2f45d72b7c6d14d28ce1cf993761425c88abe39ec"
+  },
+  {
+    "path": "sources/zenodo17750419/state1_2.zip",
+    "url": "https://zenodo.org/api/records/17750419/files/state1_2.zip/content",
+    "bytes": 2607912,
+    "sha256": "8060f1abb5566f5bd7a560610a7481421baa91d9ff0c4ff649778996c1c8b66e"
+  },
+  {
+    "path": "sources/zenodo18759706/hardware_demonstration_data.zip",
+    "url": "https://zenodo.org/api/records/18759706/files/hardware_demonstration_data.zip/content",
+    "bytes": 5358349,
+    "sha256": "e865d4209dc36fb9f2053b4d19e418b0005f620bc1d0f918cd6a7275797461e9"
+  },
+  {
+    "path": "sources/zenodo5146074/2103.03008.zip",
+    "url": "https://zenodo.org/api/records/5146074/files/2103.03008.zip/content",
+    "bytes": 253473,
+    "sha256": "e3735bfc0d279f4bb9c477297610e686f098f64dc20c6c80b6c0b86d3414e794"
+  }
+]

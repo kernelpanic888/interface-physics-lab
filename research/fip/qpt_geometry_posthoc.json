@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "duplicate_file_groups": [],
+  "out_of_range_files": 58,
+  "out_of_range_values": 650,
+  "out_of_range_min": -0.162259448982,
+  "out_of_range_max": 1.16225944898,
+  "mean_output_radii_above_one": 34,
+  "max_mean_output_radius": 1.0338552783468418,
+  "affine_wins_over_rotation_both": 19,
+  "affine_wins_over_rotation_per_split": 38,
+  "criteria_all_rows": 1,
+  "criteria_even": 1,
+  "criteria_odd": 2,
+  "quarter_turn_sign_sensitivity": [
+    {
+      "subset": "Fig2",
+      "variant": "v1_rabi_0.0",
+      "gate": "X%f2",
+      "positive": 1.7453085945127698,
+      "negative": 0.06444192382621358
+    },
+    {
+      "subset": "Fig2",
+      "variant": "v1_rabi_0.0",
+      "gate": "Y%f2",
+      "positive": 1.7209978797543704,
+      "negative": 0.09214236828136281
+    },
+    {
+      "subset": "set1",
+      "variant": "DG___1104",
+      "gate": "X%f2",
+      "positive": 1.7207834419174788,
+      "negative": 0.35452588139971536
+    },
+    {
+      "subset": "set1",
+      "variant": "DG___1104",
+      "gate": "Y%f2",
+      "positive": 1.7038692127768014,
+      "negative": 0.30814780029418565
+    },
+    {
+      "subset": "set1",
+      "variant": "v0__1104",
+      "gate": "X%f2",
+      "positive": 0.11815091580318232,
+      "negative": 1.7295543921534224
+    },
+    {
+      "subset": "set1",
+      "variant": "v0__1104",
+      "gate": "Y%f2",
+      "positive": 1.7332753899342346,
+      "negative": 0.0806976062196067
+    },
+    {
+      "subset": "set1",
+      "variant": "v1__1104",
+      "gate": "X%f2",
+      "positive": 1.7327757933975803,
+      "negative": 0.08624417985142437
+    },
+    {
+      "subset": "set1",
+      "variant": "v1__1104",
+      "gate": "Y%f2",
+      "positive": 0.15390909271474182,
+      "negative": 1.729668254938613
+    },
+    {
+      "subset": "set1",
+      "variant": "v1_rabi_0",
+      "gate": "X%f2",
+      "positive": 1.687128888515561,
+      "negative": 0.0966120498455237
+    },
+    {
+      "subset": "set1",
+      "variant": "v1_rabi_0",
+      "gate": "Y%f2",
+      "positive": 0.13066970916811124,
+      "negative": 1.7217322455250754
+    }
+  ]
+}

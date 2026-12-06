@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "controls": 600,
+  "max_observed_product_error_to_bound": 0.380017281892152,
+  "near_nonfaithful_exact": [
+    {
+      "delta": "1/10",
+      "lambda_min": "1/11",
+      "fixed_defect": "1/20",
+      "square_defect": "1/4"
+    },
+    {
+      "delta": "1/100",
+      "lambda_min": "1/101",
+      "fixed_defect": "1/200",
+      "square_defect": "1/4"
+    },
+    {
+      "delta": "1/1000",
+      "lambda_min": "1/1001",
+      "fixed_defect": "1/2000",
+      "square_defect": "1/4"
+    },
+    {
+      "delta": "1/10000",
+      "lambda_min": "1/10001",
+      "fixed_defect": "1/20000",
+      "square_defect": "1/4"
+    },
+    {
+      "delta": "1/100000",
+      "lambda_min": "1/100001",
+      "fixed_defect": "1/200000",
+      "square_defect": "1/4"
+    },
+    {
+      "delta": "1/1000000",
+      "lambda_min": "1/1000001",
+      "fixed_defect": "1/2000000",
+      "square_defect": "1/4"
+    },
+    {
+      "delta": "1/10000000",
+      "lambda_min": "1/10000001",
+      "fixed_defect": "1/20000000",
+      "square_defect": "1/4"
+    }
+  ]
+}
