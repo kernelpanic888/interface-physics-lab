@@ -1,0 +1,2 @@
+# Longer circuits under the same test
+After the negative FIP-38 label inventory, prospectively extend maximum total length from 6 to 12, keeping all exclusion, threshold, selection and scoring rules. Preserve FIP-38 files. For longer words exclude a candidate if either single-word frozen prediction lies outside [0,1], before selecting or scoring. Record all exclusions. This design change is motivated by label coverage, not new ion outcome scores.
