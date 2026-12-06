@@ -1,0 +1,53 @@
+[
+  {
+    "file": "2014_04_17-compensatedTraining.txt",
+    "ratio": -0.03625488410916709,
+    "below": false,
+    "interval": [
+      -0.08489652622667554,
+      -0.008264007941686736
+    ],
+    "certified_below": false
+  },
+  {
+    "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+    "ratio": -0.044988214417578824,
+    "below": true,
+    "interval": [
+      -1.2112605192738148,
+      0.5376620017917653
+    ],
+    "certified_below": false
+  },
+  {
+    "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+    "ratio": -0.03500468847950415,
+    "below": false,
+    "interval": [
+      -0.6635881308323419,
+      0.3164159309552793
+    ],
+    "certified_below": false
+  },
+  {
+    "file": "2015_03_02-GST_condensed.txt",
+    "ratio": -0.03832104420822815,
+    "below": true,
+    "interval": null,
+    "certified_below": false
+  },
+  {
+    "file": "2015_03_19-GSTBest_condensed.txt",
+    "ratio": -0.014709210228558473,
+    "below": false,
+    "interval": null,
+    "certified_below": false
+  },
+  {
+    "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+    "ratio": -0.059576023391812866,
+    "below": true,
+    "interval": null,
+    "certified_below": false
+  }
+]
