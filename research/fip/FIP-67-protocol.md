@@ -1,0 +1,3 @@
+# A distinct fully covered mixture with the same ideal volume prediction
+
+After the FIP-66 coverage failure, freeze equal weights on bare, XX and YY for every file. For ideal half-turns the average linear map has diagonal (1/3,1/3,−1/3), determinant −1/27. This yields a distinct test requiring no substitute words. Retain all six files, the previous fixed quartet and readouts. Compute branch and averaged probability determinants relative to bare. Use FIP-66 simultaneous box procedure. Report point and certified sign reversals separately. No directional claim about actual randomized hardware execution.
