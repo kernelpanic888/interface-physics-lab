@@ -1,0 +1,62 @@
+[
+  {
+    "file": "2014_04_17-compensatedTraining.txt",
+    "sha256": "77d0da7bba7c9a54f5e79fb8e2c00f962d5ea75be72b770f08c7c5d729656d99",
+    "choices": {
+      "": "",
+      "xx": "xx",
+      "yy": "yy",
+      "xxyy": null
+    }
+  },
+  {
+    "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+    "sha256": "2a3536a2078373e4808d83fed147a3f8eff140d2ee866a1a9fcda2cc36801910",
+    "choices": {
+      "": "",
+      "xx": "xx",
+      "yy": "yy",
+      "xxyy": null
+    }
+  },
+  {
+    "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+    "sha256": "d76439b88c30559421c7170a0706b0f1afed2be50fe9d2056c449dcf6bb7897c",
+    "choices": {
+      "": "",
+      "xx": "xx",
+      "yy": "yy",
+      "xxyy": null
+    }
+  },
+  {
+    "file": "2015_03_02-GST_condensed.txt",
+    "sha256": "3a03ba695f57f4e098d350b61659d3ca1804e90407e0ccd10764efd701bdd4c1",
+    "choices": {
+      "": "",
+      "xx": "xx",
+      "yy": "yy",
+      "xxyy": null
+    }
+  },
+  {
+    "file": "2015_03_19-GSTBest_condensed.txt",
+    "sha256": "4f2053233f282cabe65bd587d64688f7c16d4e7d52357da8ee66edd419178be1",
+    "choices": {
+      "": "",
+      "xx": "xx",
+      "yy": "yy",
+      "xxyy": null
+    }
+  },
+  {
+    "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+    "sha256": "5ca509cb8e6cfe8996b8a1339457bc7f96d4efe0a3bdb8b550c3c496ce53f686",
+    "choices": {
+      "": "",
+      "xx": "xx",
+      "yy": "yy",
+      "xxyy": null
+    }
+  }
+]
