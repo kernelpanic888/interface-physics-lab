@@ -44,32 +44,36 @@ def read(path):
         counts[w] = (prior_k+int(k),prior_n+int(n))
     return counts
 
-paths=sorted(Path(sys.argv[1]).glob("20*.txt"))
-assert len(paths)==6 and all("-RB_" not in p.name for p in paths)
-runs={p.name:read(p) for p in paths}
-words=set.intersection(*(set(run) for run in runs.values()))
-suffixes=sorted(w[2:] for w in words if w.startswith("xy") and "yx"+w[2:] in words
-                and w not in cal and "yx"+w[2:] not in cal)
-assert "" in suffixes
-pred={s:predict("xy"+s)-predict("yx"+s) for s in suffixes}
-for s in set(pred)&reference["summary"]["forecasts"].keys():
-    assert abs(pred[s]-reference["summary"]["forecasts"][s])<1e-10
-menu=[s for s in suffixes if s]
-winner=min(menu,key=lambda s:(-abs(pred[s]),len(s),s))
-rows=[]
-for path in paths:
-    run=runs[path.name]
-    def probability(w):
-        k,n=run[w]
-        return k/n
-    obs={s:abs(probability("xy"+s)-probability("yx"+s)) for s in suffixes}
-    uniform=mean(obs[s] for s in menu)
-    rows.append(dict(file=path.name,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
-                     observed=obs,uniform=uniform,gain=obs[winner]-uniform,
-                     regret=max(obs[s] for s in menu)-obs[winner],
-                     counts={w:run[w] for s in suffixes for w in ("xy"+s,"yx"+s)}))
-result=dict(upstream="fc939f90f7a2b32a20aec34f36465259f38837a3",predicted=pred,winner=winner,rows=rows)
-(root/"ion_readout_transfer.json").write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
-print(pred,winner)
-for r in rows:
-    print(r["file"],*[round(v,3) for v in (r["observed"][""],r["observed"][winner],r["gain"],r["regret"])])
+def main():
+    paths=sorted(Path(sys.argv[1]).glob("20*.txt"))
+    assert len(paths)==6 and all("-RB_" not in p.name for p in paths)
+    runs={p.name:read(p) for p in paths}
+    words=set.intersection(*(set(run) for run in runs.values()))
+    suffixes=sorted(w[2:] for w in words if w.startswith("xy") and "yx"+w[2:] in words
+                    and w not in cal and "yx"+w[2:] not in cal)
+    assert "" in suffixes
+    pred={s:predict("xy"+s)-predict("yx"+s) for s in suffixes}
+    for s in set(pred)&reference["summary"]["forecasts"].keys():
+        assert abs(pred[s]-reference["summary"]["forecasts"][s])<1e-10
+    menu=[s for s in suffixes if s]
+    winner=min(menu,key=lambda s:(-abs(pred[s]),len(s),s))
+    rows=[]
+    for path in paths:
+        run=runs[path.name]
+        def probability(w):
+            k,n=run[w]
+            return k/n
+        obs={s:abs(probability("xy"+s)-probability("yx"+s)) for s in suffixes}
+        uniform=mean(obs[s] for s in menu)
+        rows.append(dict(file=path.name,sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
+                         observed=obs,uniform=uniform,gain=obs[winner]-uniform,
+                         regret=max(obs[s] for s in menu)-obs[winner],
+                         counts={w:run[w] for s in suffixes for w in ("xy"+s,"yx"+s)}))
+    result=dict(upstream="fc939f90f7a2b32a20aec34f36465259f38837a3",predicted=pred,winner=winner,rows=rows)
+    (root/"ion_readout_transfer.json").write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
+    print(pred,winner)
+    for r in rows:
+        print(r["file"],*[round(v,3) for v in (r["observed"][""],r["observed"][winner],r["gain"],r["regret"])])
+
+if __name__ == "__main__":
+    main()
