@@ -1,0 +1,792 @@
+{
+  "maps": {
+    "x": [
+      1,
+      5,
+      0,
+      3,
+      4,
+      2
+    ],
+    "y": [
+      3,
+      1,
+      2,
+      5,
+      0,
+      4
+    ]
+  },
+  "group_size": 24,
+  "orbit": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "excluded": [
+    "",
+    "x",
+    "xx",
+    "xxx",
+    "xxxx",
+    "xxxxx",
+    "xxxxy",
+    "xxxy",
+    "xxxyx",
+    "xxxyy",
+    "xxy",
+    "xxyx",
+    "xxyy",
+    "xy",
+    "xyx",
+    "xyy",
+    "y",
+    "yx",
+    "yxx",
+    "yxy",
+    "yy",
+    "yyx",
+    "yyy",
+    "yyyx",
+    "yyyxx",
+    "yyyxy",
+    "yyyy",
+    "yyyyx",
+    "yyyyy"
+  ],
+  "rows": [
+    {
+      "word": "xyxy",
+      "pred": 4,
+      "reverse": 2
+    },
+    {
+      "word": "yxyx",
+      "pred": 2,
+      "reverse": 4
+    },
+    {
+      "word": "xxyxy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xyyyy",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "yxxxx",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "yxyxy",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "xxxxxx",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxxyx",
+      "pred": 3,
+      "reverse": 1
+    },
+    {
+      "word": "xxxyxy",
+      "pred": 3,
+      "reverse": 1
+    },
+    {
+      "word": "xxyxyy",
+      "pred": 3,
+      "reverse": 1
+    },
+    {
+      "word": "xxyyyy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "yyyxyx",
+      "pred": 1,
+      "reverse": 3
+    },
+    {
+      "word": "xxxxxxx",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "xxxxyxy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxyxyy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxyyyy",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "yxxyxyy",
+      "pred": 2,
+      "reverse": 1
+    },
+    {
+      "word": "yyyxxxx",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "yyyxyxy",
+      "pred": 1,
+      "reverse": 2
+    },
+    {
+      "word": "yyyyyyy",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "xxxxxxxx",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxxxyxyy",
+      "pred": 4,
+      "reverse": 2
+    },
+    {
+      "word": "xyxyxyxy",
+      "pred": 1,
+      "reverse": 3
+    },
+    {
+      "word": "yyyyyyyy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxxxxxxxx",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "xxxxxyxyy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxyxyxyxy",
+      "pred": 4,
+      "reverse": 3
+    },
+    {
+      "word": "xyyyyyyyy",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "yxxxxxxxx",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "yxyxyxyxy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "yyyxxyxyy",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "yyyyyyyyy",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "xxxxxxxxxx",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxyxyxyxy",
+      "pred": 2,
+      "reverse": 3
+    },
+    {
+      "word": "xxyyyyyyyy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxxxxxxxxx",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "xxxxyxyxyxy",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "xxxyyyyyyyy",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "yyyxxxxxxxx",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "yyyxyxyxyxy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "yyyyyyyyyyy",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "xxyxyyxxyxyy",
+      "pred": 2,
+      "reverse": 4
+    },
+    {
+      "word": "xxxyxyyxxyxyy",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "yxxyxyyxxyxyy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxxxyxyyxxyxyy",
+      "pred": 1,
+      "reverse": 4
+    },
+    {
+      "word": "xxxxxyxyyxxyxyy",
+      "pred": 3,
+      "reverse": 4
+    },
+    {
+      "word": "yyyxxyxyyxxyxyy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxx",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xyxyxyxyxyxyxyxy",
+      "pred": 4,
+      "reverse": 2
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxx",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "xxyxyxyxyxyxyxyxy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xyyyyyyyyyyyyyyyy",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "yxxxxxxxxxxxxxxxx",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "yxyxyxyxyxyxyxyxy",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyyy",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxx",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxyxyxyxyxyxyxyxy",
+      "pred": 3,
+      "reverse": 1
+    },
+    {
+      "word": "xxyyyyyyyyyyyyyyyy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxx",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "xxxxyxyxyxyxyxyxyxy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxyyyyyyyyyyyyyyyy",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "yyyxxxxxxxxxxxxxxxx",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "yyyxyxyxyxyxyxyxyxy",
+      "pred": 1,
+      "reverse": 2
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyyyyy",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 2,
+      "reverse": 4
+    },
+    {
+      "word": "xxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "yxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 1,
+      "reverse": 4
+    },
+    {
+      "word": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 1,
+      "reverse": 3
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "xxxxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 3,
+      "reverse": 4
+    },
+    {
+      "word": "xxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 4,
+      "reverse": 3
+    },
+    {
+      "word": "xyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "yxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "yxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "yyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 2,
+      "reverse": 3
+    },
+    {
+      "word": "xxyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "xxxxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "xxxyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "yyyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 3,
+      "reverse": 1
+    },
+    {
+      "word": "xxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "yxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 2,
+      "reverse": 1
+    },
+    {
+      "word": "xxxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 4,
+      "reverse": 2
+    },
+    {
+      "word": "xxxxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "yyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 4,
+      "reverse": 2
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "xxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "yxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "yxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 3,
+      "reverse": 1
+    },
+    {
+      "word": "xxyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "xxxxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "yyyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 1,
+      "reverse": 2
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "yxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 1,
+      "reverse": 3
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "xxxxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "xxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 4,
+      "reverse": 3
+    },
+    {
+      "word": "xyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "yxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "yxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "yyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 2,
+      "reverse": 3
+    },
+    {
+      "word": "xxyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "xxxxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "xxxyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "yyyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "xxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 1,
+      "reverse": 1
+    },
+    {
+      "word": "yxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 3,
+      "reverse": 3
+    },
+    {
+      "word": "xxxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 5,
+      "reverse": 5
+    },
+    {
+      "word": "xxxxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 2,
+      "reverse": 2
+    },
+    {
+      "word": "yyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyyxxyxyy",
+      "pred": 4,
+      "reverse": 4
+    },
+    {
+      "word": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "pred": 0,
+      "reverse": 0
+    },
+    {
+      "word": "xyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxyxy",
+      "pred": 4,
+      "reverse": 2
+    },
+    {
+      "word": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "pred": 0,
+      "reverse": 0
+    }
+  ]
+}
