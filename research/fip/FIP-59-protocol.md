@@ -1,0 +1,3 @@
+# FIP-59 · Precision design for a repeat of FIP-58
+
+Retain the signed mean projected contrast, all circuit weights and the 0.05 tolerance from FIP-58. Partition the squared Hoeffding radius by whether the circuit occurs in an initial fingerprint. Compare multiplying initial-circuit counts by 2, 4 and 8 with repeating all circuits. Compute the smallest initial-only integer multiplier whose planned radius plus the absolute archived estimate is below 0.05. This is retrospective planning conditional on independent shots and a stable mean. No new observations. Systematic drift requires interleaved measurements with time metadata.
