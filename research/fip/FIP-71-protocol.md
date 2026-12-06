@@ -1,0 +1,3 @@
+# How many matched local Pauli bases expose the inversion candidate?
+
+Consider FIP-70's white-noise Bell preparation and isotropic inversion; write u=av. With outcome correlations (-u,+u,-u) in matched X,Y,Z bases and vanishing single-qubit means, ask whether the full product outcome tables admit any common two-qubit density matrix. For all three settings use the Phi+ projector identity; for each pair construct a physical completion and verify its complete outcome tables, including endpoints. Assess minimality only for subsets of this specified menu and a state-consistency test without auxiliary channel assumptions. Distinguish prerequisites for the measurements from assumptions used to interpret them. Model verification only.
