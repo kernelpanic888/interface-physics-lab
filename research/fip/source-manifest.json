@@ -139,5 +139,11 @@
     "url": "https://www.compadre.org/osp/document/ServeFile.cfm?ID=10579&DocID=5673&TrackerSet=1&type=.mp4",
     "bytes": 39524,
     "sha256": "7ef7a19e9f49d0d5239d7d1326ea6ee15dcdb68f63a8cd2f6282113c0dc18a29"
+  },
+  {
+    "path": "sources/phys-track/HeadOn.MP4",
+    "url": "https://raw.githubusercontent.com/umartechboy/PhysTrack/64b079af92f664de5cb6d4e5d11837090f0d7d89/SampleVideos/CaromPuck/HeadOn.MP4",
+    "bytes": 2668734,
+    "sha256": "9c3c2a58374a2808f1077bf780d13b20c40e966ebe013a6635ef9daf3b08554e"
   }
 ]
