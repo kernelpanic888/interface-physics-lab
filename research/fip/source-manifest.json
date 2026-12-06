@@ -127,5 +127,11 @@
     "url": "https://codeload.github.com/Raubkatz/QuantumSymmetryViolations/zip/5c4bd5dce7066ceeb464ce086b03fbfdad73d153",
     "bytes": 2847286,
     "sha256": "d56eca78a5d665458415f374008be19fa1a1bcf5abe23925839aea57c9d7a126"
+  },
+  {
+    "path": "sources/pucks/collision.mp4",
+    "url": "https://www.compadre.org/osp/document/ServeFile.cfm?ID=12037&DocID=5894&TrackerSet=1&type=.mp4",
+    "bytes": 42041,
+    "sha256": "6e3710cbc3bd4b600d304c8a96b7c83f62ebd32f1a7bf29a2e750978d0cbdb31"
   }
 ]
