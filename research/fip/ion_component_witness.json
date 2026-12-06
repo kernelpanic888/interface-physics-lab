@@ -1,0 +1,6622 @@
+{
+  "summary": {
+    "primary": 143,
+    "unique_primary_probabilities": 131,
+    "within": 104,
+    "positive_control": 36,
+    "detected": 36,
+    "planned_positive_controls": 36,
+    "point": {
+      "unresolved": 116,
+      "inside": 27
+    },
+    "family": {
+      "unresolved": 130,
+      "inside": 13
+    }
+  },
+  "records": [
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "",
+      "n": 1,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xy",
+      "ideal_abs": 0.0,
+      "after": [
+        654,
+        1425
+      ],
+      "before": [
+        708,
+        1425
+      ],
+      "change": -0.037894736842105314,
+      "point": [
+        -0.09770820081151443,
+        0.022117477192961366
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.1320807152103739,
+        0.05676002659329815
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "",
+      "n": 1,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yy",
+      "ideal_abs": 0.5,
+      "after": [
+        1374,
+        1425
+      ],
+      "before": [
+        708,
+        1425
+      ],
+      "change": 0.4673684210526316
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "",
+      "n": 2,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1380,
+        2850
+      ],
+      "before": [
+        708,
+        1425
+      ],
+      "change": -0.012631578947368438,
+      "point": [
+        -0.06377169909010993,
+        0.038533220426211434
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.09328140415748454,
+        0.06807668643666764
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "",
+      "n": 2,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyy",
+      "ideal_abs": 0.0,
+      "after": [
+        1324,
+        2850
+      ],
+      "before": [
+        708,
+        1425
+      ],
+      "change": -0.032280701754385965
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "",
+      "n": 4,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1409,
+        2850
+      ],
+      "before": [
+        708,
+        1425
+      ],
+      "change": -0.0024561403508772117,
+      "point": [
+        -0.05361868594947167,
+        0.048704507002854114
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.08315184635616346,
+        0.07823516967569932
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "",
+      "n": 4,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        1436,
+        2850
+      ],
+      "before": [
+        708,
+        1425
+      ],
+      "change": 0.007017543859649089
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "",
+      "n": 8,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxxxxxxxy",
+      "ideal_abs": 0.0,
+      "missing": [
+        "xxxxxxxxy"
+      ]
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "",
+      "n": 8,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyyyyyyyy",
+      "ideal_abs": 0.0,
+      "missing": [
+        "yyyyyyyyy"
+      ]
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "x",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1380,
+        2850
+      ],
+      "before": [
+        654,
+        1425
+      ],
+      "change": 0.025263157894736876,
+      "point": [
+        -0.02587690673100146,
+        0.07622915168565603
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.055463867429180747,
+        0.1055798383254396
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "x",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyy",
+      "ideal_abs": 0.0,
+      "after": [
+        687,
+        1425
+      ],
+      "before": [
+        654,
+        1425
+      ],
+      "change": 0.023157894736842155
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "x",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        2083,
+        4275
+      ],
+      "before": [
+        654,
+        1425
+      ],
+      "change": 0.028304093567251498,
+      "point": [
+        -0.0189448759375353,
+        0.0753599094093993
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.04630765090670402,
+        0.1024604264336143
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "x",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        1364,
+        2850
+      ],
+      "before": [
+        654,
+        1425
+      ],
+      "change": 0.019649122807017583
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "x",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1389,
+        2850
+      ],
+      "before": [
+        654,
+        1425
+      ],
+      "change": 0.028421052631578958,
+      "point": [
+        -0.022726901805389388,
+        0.07938668800788617
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.05232168397203435,
+        0.10873394340078002
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "x",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        1425,
+        2850
+      ],
+      "before": [
+        654,
+        1425
+      ],
+      "change": 0.041052631578947396
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "x",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        670,
+        1425
+      ],
+      "before": [
+        654,
+        1425
+      ],
+      "change": 0.011228070175438642,
+      "point": [
+        -0.04866205715861799,
+        0.07105930497181423
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.08317929509894373,
+        0.10549653078735977
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "x",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        712,
+        1425
+      ],
+      "before": [
+        654,
+        1425
+      ],
+      "change": 0.04070175438596496
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xxx",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1409,
+        2850
+      ],
+      "before": [
+        2083,
+        4275
+      ],
+      "change": 0.0071345029239766045,
+      "point": [
+        -0.03127039454735653,
+        0.04553190574742805
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.053531557579403866,
+        0.0677827939891052
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xxx",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyy",
+      "ideal_abs": 0.0,
+      "after": [
+        2102,
+        4275
+      ],
+      "before": [
+        2083,
+        4275
+      ],
+      "change": 0.0044444444444444176
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xxx",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1389,
+        2850
+      ],
+      "before": [
+        2083,
+        4275
+      ],
+      "change": 0.00011695906432745984,
+      "point": [
+        -0.038273402762382724,
+        0.038518155493015516
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.060518931923578545,
+        0.060778415825413934
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xxx",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        2759,
+        5700
+      ],
+      "before": [
+        2083,
+        4275
+      ],
+      "change": -0.0032163742690058394
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xxx",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        718,
+        1425
+      ],
+      "before": [
+        2083,
+        4275
+      ],
+      "change": 0.016608187134502905,
+      "point": [
+        -0.030664544253635184,
+        0.06383851862827028
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.05798267388246642,
+        0.09109886572248121
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xxx",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        1413,
+        2850
+      ],
+      "before": [
+        2083,
+        4275
+      ],
+      "change": 0.0085380116959064
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xxx",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        695,
+        1425
+      ],
+      "before": [
+        2083,
+        4275
+      ],
+      "change": 0.0004678362573099504,
+      "point": [
+        -0.046754516651135614,
+        0.0477324375785827
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.07401046091602936,
+        0.07504561204245946
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xxx",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        707,
+        1425
+      ],
+      "before": [
+        2083,
+        4275
+      ],
+      "change": 0.00888888888888889
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xx",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        2083,
+        4275
+      ],
+      "before": [
+        1380,
+        2850
+      ],
+      "change": 0.003040935672514622,
+      "point": [
+        -0.03536061917078537,
+        0.041423407687994795
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.057624310750073515,
+        0.06366111538072494
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xx",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyy",
+      "ideal_abs": 0.5,
+      "after": [
+        59,
+        4275
+      ],
+      "before": [
+        1380,
+        2850
+      ],
+      "change": -0.4704093567251462
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xx",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1409,
+        2850
+      ],
+      "before": [
+        1380,
+        2850
+      ],
+      "change": 0.010175438596491226,
+      "point": [
+        -0.03213963682361326,
+        0.05246393654089421
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.05665096947122916,
+        0.07693901051158192
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xx",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        2150,
+        4275
+      ],
+      "before": [
+        1380,
+        2850
+      ],
+      "change": 0.018713450292397626
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xx",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        677,
+        1425
+      ],
+      "before": [
+        1380,
+        2850
+      ],
+      "change": -0.009122807017543866,
+      "point": [
+        -0.06019435681611429,
+        0.042038156839636076
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.0896392824141618,
+        0.07160433966909763
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xx",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        1316,
+        2850
+      ],
+      "before": [
+        1380,
+        2850
+      ],
+      "change": -0.022456140350877174
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xx",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        664,
+        1425
+      ],
+      "before": [
+        1380,
+        2850
+      ],
+      "change": -0.01824561403508773,
+      "point": [
+        -0.06926132100145449,
+        0.032907355420250806
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.0986551997234093,
+        0.06248750037631945
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "xx",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        668,
+        1425
+      ],
+      "before": [
+        1380,
+        2850
+      ],
+      "change": -0.015438596491228085
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "y",
+      "n": 1,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1379,
+        1425
+      ],
+      "before": [
+        1374,
+        1425
+      ],
+      "change": 0.0035087719298245723,
+      "point": [
+        -0.018782511213919495,
+        0.025776228792677713
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.03150395778707993,
+        0.038471076986578034
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "y",
+      "n": 1,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyy",
+      "ideal_abs": 0.5,
+      "after": [
+        1324,
+        2850
+      ],
+      "before": [
+        1374,
+        1425
+      ],
+      "change": -0.49964912280701756
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "y",
+      "n": 2,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1386,
+        1425
+      ],
+      "before": [
+        1374,
+        1425
+      ],
+      "change": 0.008421052631578885,
+      "point": [
+        -0.013085902848253839,
+        0.029869174965340806
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.025366190599816263,
+        0.04208535386114287
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "y",
+      "n": 2,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyy",
+      "ideal_abs": 1.0,
+      "after": [
+        48,
+        4275
+      ],
+      "before": [
+        1374,
+        1425
+      ],
+      "change": -0.9529824561403509
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "y",
+      "n": 4,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1374,
+        1425
+      ],
+      "before": [
+        1374,
+        1425
+      ],
+      "change": 0.0,
+      "point": [
+        -0.022811880893238823,
+        0.022811880893238823
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.035826012479124425,
+        0.035826012479124425
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "y",
+      "n": 4,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        5487,
+        5700
+      ],
+      "before": [
+        1374,
+        1425
+      ],
+      "change": -0.0015789473684211242
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "y",
+      "n": 8,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1385,
+        1425
+      ],
+      "before": [
+        1374,
+        1425
+      ],
+      "change": 0.007719298245614015,
+      "point": [
+        -0.013904160847350577,
+        0.02928906867333292
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.02624998779668164,
+        0.04157616616778148
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "y",
+      "n": 8,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        2749,
+        2850
+      ],
+      "before": [
+        1374,
+        1425
+      ],
+      "change": 0.000350877192982435
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "yyy",
+      "n": 1,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxy",
+      "ideal_abs": 0.0,
+      "after": [
+        12,
+        1425
+      ],
+      "before": [
+        48,
+        4275
+      ],
+      "change": -0.0028070175438596485,
+      "point": [
+        -0.011470809071531368,
+        0.007723525481939475
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.015786163434758128,
+        0.014406187970793505
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "yyy",
+      "n": 1,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyy",
+      "ideal_abs": 0.5,
+      "after": [
+        1436,
+        2850
+      ],
+      "before": [
+        48,
+        4275
+      ],
+      "change": 0.4926315789473684
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "yyy",
+      "n": 2,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        24,
+        1425
+      ],
+      "before": [
+        48,
+        4275
+      ],
+      "change": 0.005614035087719299,
+      "point": [
+        -0.005286487807711439,
+        0.018279331863371877
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.010858853812652974,
+        0.026156947072490406
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "yyy",
+      "n": 2,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyy",
+      "ideal_abs": 1.0,
+      "after": [
+        5487,
+        5700
+      ],
+      "before": [
+        48,
+        4275
+      ],
+      "change": 0.9514035087719298
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "yyy",
+      "n": 4,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        18,
+        1425
+      ],
+      "before": [
+        48,
+        4275
+      ],
+      "change": 0.001403508771929825,
+      "point": [
+        -0.0084765976778583,
+        0.013092524663510177
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.013468822849755303,
+        0.020422369167585372
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "yyy",
+      "n": 4,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        75,
+        4275
+      ],
+      "before": [
+        48,
+        4275
+      ],
+      "change": 0.00631578947368421
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "yyy",
+      "n": 8,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        19,
+        1425
+      ],
+      "before": [
+        48,
+        4275
+      ],
+      "change": 0.0021052631578947385,
+      "point": [
+        -0.007955960158758098,
+        0.013967367486189855
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.013050505998660138,
+        0.021394212199645036
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2014_04_17-compensatedTraining.txt",
+      "prep": "yyy",
+      "n": 8,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        41,
+        2850
+      ],
+      "before": [
+        48,
+        4275
+      ],
+      "change": 0.003157894736842106
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "",
+      "n": 1,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xy",
+      "ideal_abs": 0.0,
+      "after": [
+        155,
+        280
+      ],
+      "before": [
+        129,
+        280
+      ],
+      "change": 0.09285714285714292,
+      "point": [
+        -0.04457014108769197,
+        0.22777090603119793
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.12235656256953498,
+        0.3022199642702198
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "",
+      "n": 1,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yy",
+      "ideal_abs": 0.5,
+      "after": [
+        277,
+        280
+      ],
+      "before": [
+        129,
+        280
+      ],
+      "change": 0.5285714285714287
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "",
+      "n": 2,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxy",
+      "ideal_abs": 0.0,
+      "after": [
+        137,
+        280
+      ],
+      "before": [
+        129,
+        280
+      ],
+      "change": 0.02857142857142858,
+      "point": [
+        -0.1083519014507267,
+        0.16472137968821993
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.18518980403491003,
+        0.24053240526411535
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "",
+      "n": 2,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyy",
+      "ideal_abs": 0.0,
+      "after": [
+        134,
+        280
+      ],
+      "before": [
+        129,
+        280
+      ],
+      "change": 0.017857142857142905
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "",
+      "n": 4,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        147,
+        280
+      ],
+      "before": [
+        129,
+        280
+      ],
+      "change": 0.06428571428571433,
+      "point": [
+        -0.07305327853076704,
+        0.19988470770970573
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.15049476418265628,
+        0.275015754340572
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "",
+      "n": 4,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        144,
+        280
+      ],
+      "before": [
+        129,
+        280
+      ],
+      "change": 0.05357142857142855
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "",
+      "n": 8,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        120,
+        280
+      ],
+      "before": [
+        129,
+        280
+      ],
+      "change": -0.03214285714285714,
+      "point": [
+        -0.16758002562741853,
+        0.10416479498173992
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.24295176393325996,
+        0.18069191288662556
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "",
+      "n": 8,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        156,
+        280
+      ],
+      "before": [
+        129,
+        280
+      ],
+      "change": 0.09642857142857147
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "x",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxy",
+      "ideal_abs": 0.0,
+      "after": [
+        137,
+        280
+      ],
+      "before": [
+        155,
+        280
+      ],
+      "change": -0.06428571428571433,
+      "point": [
+        -0.1997757534141008,
+        0.07294446670808807
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.27484530072348334,
+        0.15032450025200383
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "x",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyy",
+      "ideal_abs": 0.0,
+      "after": [
+        139,
+        280
+      ],
+      "before": [
+        155,
+        280
+      ],
+      "change": -0.05714285714285716
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "x",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        134,
+        280
+      ],
+      "before": [
+        155,
+        280
+      ],
+      "change": -0.07500000000000001,
+      "point": [
+        -0.21029938839006895,
+        0.06232952275929238
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.28515062091660365,
+        0.1398763122376313
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "x",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        129,
+        280
+      ],
+      "before": [
+        155,
+        280
+      ],
+      "change": -0.09285714285714292
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "x",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        145,
+        280
+      ],
+      "before": [
+        155,
+        280
+      ],
+      "change": -0.0357142857142857,
+      "point": [
+        -0.17156391642891722,
+        0.1011022022310335
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.24713161199143868,
+        0.17795353832394512
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "x",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        155,
+        280
+      ],
+      "before": [
+        155,
+        280
+      ],
+      "change": 0.0
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "x",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        140,
+        280
+      ],
+      "before": [
+        155,
+        280
+      ],
+      "change": -0.0535714285714286,
+      "point": [
+        -0.18922166855517542,
+        0.0835289739852445
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.2644923383112315,
+        0.16072506364971206
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "x",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        127,
+        280
+      ],
+      "before": [
+        155,
+        280
+      ],
+      "change": -0.10000000000000003
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xxx",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        147,
+        280
+      ],
+      "before": [
+        134,
+        280
+      ],
+      "change": 0.04642857142857143,
+      "point": [
+        -0.09081266020236745,
+        0.18241319006857676
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.1680145138507526,
+        0.25794641098695587
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xxx",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyy",
+      "ideal_abs": 0.0,
+      "after": [
+        150,
+        280
+      ],
+      "before": [
+        134,
+        280
+      ],
+      "change": 0.057142857142857106
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xxx",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        145,
+        280
+      ],
+      "before": [
+        134,
+        280
+      ],
+      "change": 0.03928571428571431,
+      "point": [
+        -0.09789944613714352,
+        0.17540759757003638
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.1749958649709617,
+        0.2510920999824405
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xxx",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        141,
+        280
+      ],
+      "before": [
+        134,
+        280
+      ],
+      "change": 0.024999999999999967
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xxx",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        135,
+        280
+      ],
+      "before": [
+        134,
+        280
+      ],
+      "change": 0.0035714285714285587,
+      "point": [
+        -0.13313042650919082,
+        0.14017661719798907
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.2095850659649875,
+        0.21650289898841463
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xxx",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        135,
+        280
+      ],
+      "before": [
+        134,
+        280
+      ],
+      "change": 0.0035714285714285587
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xxx",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        139,
+        280
+      ],
+      "before": [
+        134,
+        280
+      ],
+      "change": 0.01785714285714285,
+      "point": [
+        -0.11907860731570569,
+        0.15430958034630254
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.19581286846068252,
+        0.23040205967328814
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xxx",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        146,
+        280
+      ],
+      "before": [
+        134,
+        280
+      ],
+      "change": 0.04285714285714287
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        134,
+        280
+      ],
+      "before": [
+        137,
+        280
+      ],
+      "change": -0.010714285714285676,
+      "point": [
+        -0.14724986204709095,
+        0.1261112831223271
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.2234630619104992,
+        0.20270955370300636
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyy",
+      "ideal_abs": 0.5,
+      "after": [
+        1,
+        280
+      ],
+      "before": [
+        137,
+        280
+      ],
+      "change": -0.4857142857142857
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        147,
+        280
+      ],
+      "before": [
+        137,
+        280
+      ],
+      "change": 0.035714285714285754,
+      "point": [
+        -0.10142760415116314,
+        0.17188955509260861
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.17846270186512514,
+        0.24764109079383556
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        153,
+        280
+      ],
+      "before": [
+        137,
+        280
+      ],
+      "change": 0.057142857142857106
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        144,
+        280
+      ],
+      "before": [
+        137,
+        280
+      ],
+      "change": 0.024999999999999967,
+      "point": [
+        -0.11205270404384199,
+        0.16137608341297005
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.18892678122970186,
+        0.23735167174599536
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        146,
+        280
+      ],
+      "before": [
+        137,
+        280
+      ],
+      "change": 0.032142857142857195
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        135,
+        280
+      ],
+      "before": [
+        137,
+        280
+      ],
+      "change": -0.0071428571428571175,
+      "point": [
+        -0.14374537045798652,
+        0.12965298222202093
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.22003325397936002,
+        0.20619757879529432
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        115,
+        280
+      ],
+      "before": [
+        137,
+        280
+      ],
+      "change": -0.07857142857142857
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "y",
+      "n": 1,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxy",
+      "ideal_abs": 0.0,
+      "after": [
+        274,
+        280
+      ],
+      "before": [
+        277,
+        280
+      ],
+      "change": -0.010714285714285787,
+      "point": [
+        -0.04831503667939219,
+        0.027628130467611145
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.07063032756476428,
+        0.04996607647133933
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "y",
+      "n": 1,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyy",
+      "ideal_abs": 0.5,
+      "after": [
+        134,
+        280
+      ],
+      "before": [
+        277,
+        280
+      ],
+      "change": -0.5107142857142857
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "y",
+      "n": 2,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        279,
+        280
+      ],
+      "before": [
+        277,
+        280
+      ],
+      "change": 0.0071428571428571175,
+      "point": [
+        -0.0208734277453122,
+        0.03432178617565207
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.03839055951775405,
+        0.052862955368033426
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "y",
+      "n": 2,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyy",
+      "ideal_abs": 1.0,
+      "after": [
+        2,
+        280
+      ],
+      "before": [
+        277,
+        280
+      ],
+      "change": -0.9821428571428572
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "y",
+      "n": 4,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        278,
+        280
+      ],
+      "before": [
+        277,
+        280
+      ],
+      "change": 0.0035714285714285587,
+      "point": [
+        -0.026994892636946877,
+        0.03376901322908976
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.045755669354979656,
+        0.05279328160448438
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "y",
+      "n": 4,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        277,
+        280
+      ],
+      "before": [
+        277,
+        280
+      ],
+      "change": 0.0
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "y",
+      "n": 8,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        277,
+        280
+      ],
+      "before": [
+        277,
+        280
+      ],
+      "change": 0.0,
+      "point": [
+        -0.03266886538143121,
+        0.03266886538143121
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.05247855218542152,
+        0.05247855218542152
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "y",
+      "n": 8,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        278,
+        280
+      ],
+      "before": [
+        277,
+        280
+      ],
+      "change": 0.0035714285714285587
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "n": 1,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxy",
+      "ideal_abs": 0.0,
+      "after": [
+        2,
+        280
+      ],
+      "before": [
+        2,
+        280
+      ],
+      "change": 0.0,
+      "point": [
+        -0.02809504048460544,
+        0.02809504048460544
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.046070398774042384,
+        0.046070398774042384
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "n": 1,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyy",
+      "ideal_abs": 0.5,
+      "after": [
+        144,
+        280
+      ],
+      "before": [
+        2,
+        280
+      ],
+      "change": 0.5071428571428571
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "n": 2,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        5,
+        280
+      ],
+      "before": [
+        2,
+        280
+      ],
+      "change": 0.010714285714285714,
+      "point": [
+        -0.023835406770097246,
+        0.04436341050246068
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.04430287983392297,
+        0.06513687863424453
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "n": 2,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyy",
+      "ideal_abs": 1.0,
+      "after": [
+        277,
+        280
+      ],
+      "before": [
+        2,
+        280
+      ],
+      "change": 0.9821428571428572
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "n": 4,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        3,
+        280
+      ],
+      "before": [
+        2,
+        280
+      ],
+      "change": 0.0035714285714285718,
+      "point": [
+        -0.026994892636946922,
+        0.033769013229089824
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.0457556693549795,
+        0.052793281604484196
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "n": 4,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        280
+      ],
+      "before": [
+        2,
+        280
+      ],
+      "change": -0.007142857142857143
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "n": 8,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1,
+        280
+      ],
+      "before": [
+        2,
+        280
+      ],
+      "change": -0.0035714285714285713,
+      "point": [
+        -0.028647813431167707,
+        0.021973575592970737
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.04614007253759137,
+        0.03870528893681673
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "n": 8,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        2,
+        280
+      ],
+      "before": [
+        2,
+        280
+      ],
+      "change": 0.0
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "",
+      "n": 1,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xy",
+      "ideal_abs": 0.0,
+      "after": [
+        137,
+        300
+      ],
+      "before": [
+        148,
+        300
+      ],
+      "change": -0.03666666666666668,
+      "point": [
+        -0.1680100853323615,
+        0.09560243947804181
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.24123419968019694,
+        0.17005769217096528
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "",
+      "n": 1,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yy",
+      "ideal_abs": 0.5,
+      "after": [
+        291,
+        300
+      ],
+      "before": [
+        148,
+        300
+      ],
+      "change": 0.4766666666666666
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "",
+      "n": 2,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxy",
+      "ideal_abs": 0.0,
+      "after": [
+        150,
+        300
+      ],
+      "before": [
+        148,
+        300
+      ],
+      "change": 0.006666666666666654,
+      "point": [
+        -0.12546471714149116,
+        0.13862976713856034
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.19955271250800194,
+        0.2124939271997332
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "",
+      "n": 2,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyy",
+      "ideal_abs": 0.0,
+      "after": [
+        144,
+        300
+      ],
+      "before": [
+        148,
+        300
+      ],
+      "change": -0.013333333333333364
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "",
+      "n": 4,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        147,
+        300
+      ],
+      "before": [
+        148,
+        300
+      ],
+      "change": -0.003333333333333355,
+      "point": [
+        -0.13532569369307856,
+        0.12874316959285015
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.20923856149478803,
+        0.20276795535488085
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "",
+      "n": 4,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        160,
+        300
+      ],
+      "before": [
+        148,
+        300
+      ],
+      "change": 0.03999999999999998
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "",
+      "n": 8,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        147,
+        300
+      ],
+      "before": [
+        148,
+        300
+      ],
+      "change": -0.003333333333333355,
+      "point": [
+        -0.13532569369307856,
+        0.12874316959285015
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.20923856149478803,
+        0.20276795535488085
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "",
+      "n": 8,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        156,
+        300
+      ],
+      "before": [
+        148,
+        300
+      ],
+      "change": 0.026666666666666672
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "x",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxy",
+      "ideal_abs": 0.0,
+      "after": [
+        150,
+        300
+      ],
+      "before": [
+        137,
+        300
+      ],
+      "change": 0.043333333333333335,
+      "point": [
+        -0.08902560771903684,
+        0.17459830357042572
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.16359600052580375,
+        0.24771372272676667
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "x",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyy",
+      "ideal_abs": 0.0,
+      "after": [
+        137,
+        300
+      ],
+      "before": [
+        137,
+        300
+      ],
+      "change": 0.0
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "x",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        152,
+        300
+      ],
+      "before": [
+        137,
+        300
+      ],
+      "change": 0.050000000000000044,
+      "point": [
+        -0.0824373894809724,
+        0.18117513532943064
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.15711647747923407,
+        0.2541754143719282
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "x",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        153,
+        300
+      ],
+      "before": [
+        137,
+        300
+      ],
+      "change": 0.053333333333333344
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "x",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        160,
+        300
+      ],
+      "before": [
+        137,
+        300
+      ],
+      "change": 0.07666666666666666,
+      "point": [
+        -0.055970529196334384,
+        0.2073684173712963
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.13101987431243695,
+        0.2798435925771176
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "x",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        145,
+        300
+      ],
+      "before": [
+        137,
+        300
+      ],
+      "change": 0.026666666666666672
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "x",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        143,
+        300
+      ],
+      "before": [
+        137,
+        300
+      ],
+      "change": 0.020000000000000018,
+      "point": [
+        -0.11199465885617843,
+        0.15148969860660244
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.18613384215664108,
+        0.22495733829221692
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "x",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        143,
+        300
+      ],
+      "before": [
+        137,
+        300
+      ],
+      "change": 0.020000000000000018
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xxx",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        147,
+        300
+      ],
+      "before": [
+        152,
+        300
+      ],
+      "change": -0.01666666666666672,
+      "point": [
+        -0.1484907436901477,
+        0.11557811959578074
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.2221797761865193,
+        0.18982674066314964
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xxx",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyy",
+      "ideal_abs": 0.0,
+      "after": [
+        150,
+        300
+      ],
+      "before": [
+        152,
+        300
+      ],
+      "change": -0.00666666666666671
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xxx",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        160,
+        300
+      ],
+      "before": [
+        152,
+        300
+      ],
+      "change": 0.026666666666666616,
+      "point": [
+        -0.10557468861585784,
+        0.15823483094236152
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.1799178009863664,
+        0.23168258235835293
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xxx",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        157,
+        300
+      ],
+      "before": [
+        152,
+        300
+      ],
+      "change": 0.016666666666666607
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xxx",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        136,
+        300
+      ],
+      "before": [
+        152,
+        300
+      ],
+      "change": -0.0533333333333334,
+      "point": [
+        -0.18442779776243395,
+        0.07910755974765621
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.2573502748507435,
+        0.15382077466141097
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xxx",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        138,
+        300
+      ],
+      "before": [
+        152,
+        300
+      ],
+      "change": -0.04666666666666669
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xxx",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        141,
+        300
+      ],
+      "before": [
+        152,
+        300
+      ],
+      "change": -0.036666666666666736,
+      "point": [
+        -0.16813572242862823,
+        0.09572798904349206
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.24143093635459834,
+        0.17025431138709435
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xxx",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        147,
+        300
+      ],
+      "before": [
+        152,
+        300
+      ],
+      "change": -0.01666666666666672
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        152,
+        300
+      ],
+      "before": [
+        150,
+        300
+      ],
+      "change": 0.00666666666666671,
+      "point": [
+        -0.12546471714149093,
+        0.1386297671385603
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.199552712508002,
+        0.2124939271997332
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyy",
+      "ideal_abs": 0.5,
+      "after": [
+        0,
+        300
+      ],
+      "before": [
+        150,
+        300
+      ],
+      "change": -0.5
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        147,
+        300
+      ],
+      "before": [
+        150,
+        300
+      ],
+      "change": -0.010000000000000009,
+      "point": [
+        -0.14191391193114278,
+        0.12216633783384517
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.21571808454135777,
+        0.19630626370971932
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        138,
+        300
+      ],
+      "before": [
+        150,
+        300
+      ],
+      "change": -0.03999999999999998
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        146,
+        300
+      ],
+      "before": [
+        150,
+        300
+      ],
+      "change": -0.013333333333333308,
+      "point": [
+        -0.1451952079590943,
+        0.11886511084016332
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.21893778080901555,
+        0.1930553552854049
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        139,
+        300
+      ],
+      "before": [
+        150,
+        300
+      ],
+      "change": -0.03666666666666668
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        149,
+        300
+      ],
+      "before": [
+        150,
+        300
+      ],
+      "change": -0.003333333333333355,
+      "point": [
+        -0.13534277470594336,
+        0.12876024952780435
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.2092653104963738,
+        0.20279470290938867
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        144,
+        300
+      ],
+      "before": [
+        150,
+        300
+      ],
+      "change": -0.020000000000000018
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "y",
+      "n": 1,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxy",
+      "ideal_abs": 0.0,
+      "after": [
+        295,
+        300
+      ],
+      "before": [
+        291,
+        300
+      ],
+      "change": 0.013333333333333308,
+      "point": [
+        -0.029772545741766132,
+        0.055780874860263396
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.05442417996649562,
+        0.08012053314062828
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "y",
+      "n": 1,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyy",
+      "ideal_abs": 0.5,
+      "after": [
+        144,
+        300
+      ],
+      "before": [
+        291,
+        300
+      ],
+      "change": -0.49
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "y",
+      "n": 2,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        295,
+        300
+      ],
+      "before": [
+        291,
+        300
+      ],
+      "change": 0.013333333333333308,
+      "point": [
+        -0.029772545741766132,
+        0.055780874860263396
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.05442417996649562,
+        0.08012053314062828
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "y",
+      "n": 2,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyy",
+      "ideal_abs": 1.0,
+      "after": [
+        2,
+        300
+      ],
+      "before": [
+        291,
+        300
+      ],
+      "change": -0.9633333333333333
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "y",
+      "n": 4,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        299,
+        300
+      ],
+      "before": [
+        291,
+        300
+      ],
+      "change": 0.026666666666666727,
+      "point": [
+        -0.008849898717917859,
+        0.06027101161937631
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.029698403046052646,
+        0.08183452670504987
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "y",
+      "n": 4,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        297,
+        300
+      ],
+      "before": [
+        291,
+        300
+      ],
+      "change": 0.020000000000000018
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "y",
+      "n": 8,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        294,
+        300
+      ],
+      "before": [
+        291,
+        300
+      ],
+      "change": 0.010000000000000009,
+      "point": [
+        -0.034494462907188383,
+        0.0540259672100557
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.05985962455207072,
+        0.07913214024509951
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "y",
+      "n": 8,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        295,
+        300
+      ],
+      "before": [
+        291,
+        300
+      ],
+      "change": 0.013333333333333308
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "n": 1,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        300
+      ],
+      "before": [
+        2,
+        300
+      ],
+      "change": -0.006666666666666667,
+      "point": [
+        -0.026799404269397746,
+        0.013942800075411248
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.04312187300845067,
+        0.028077651608780282
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "n": 1,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyy",
+      "ideal_abs": 0.5,
+      "after": [
+        160,
+        300
+      ],
+      "before": [
+        2,
+        300
+      ],
+      "change": 0.5266666666666666
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "n": 2,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        3,
+        300
+      ],
+      "before": [
+        2,
+        300
+      ],
+      "change": 0.003333333333333333,
+      "point": [
+        -0.025215039387597796,
+        0.0315435661191757
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.04276254194832297,
+        0.04934486126855135
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "n": 2,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyy",
+      "ideal_abs": 1.0,
+      "after": [
+        297,
+        300
+      ],
+      "before": [
+        2,
+        300
+      ],
+      "change": 0.9833333333333333
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "n": 4,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        4,
+        300
+      ],
+      "before": [
+        2,
+        300
+      ],
+      "change": 0.006666666666666667,
+      "point": [
+        -0.023855200481714335,
+        0.03658545940427379
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.04220177407682977,
+        0.05525399480337815
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "n": 4,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        300
+      ],
+      "before": [
+        2,
+        300
+      ],
+      "change": -0.006666666666666667
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "n": 8,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1,
+        300
+      ],
+      "before": [
+        2,
+        300
+      ],
+      "change": -0.0033333333333333335,
+      "point": [
+        -0.026757475874394605,
+        0.02052220390962384
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.04312123681563015,
+        0.0361681028857671
+      ],
+      "family_class": "inside"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "n": 8,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        1,
+        300
+      ],
+      "before": [
+        2,
+        300
+      ],
+      "change": -0.0033333333333333335
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "",
+      "n": 1,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xy",
+      "ideal_abs": 0.0,
+      "after": [
+        72,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.03571428571428564,
+      "point": [
+        -0.15950546311670666,
+        0.22898700557399992
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.26612638435334185,
+        0.3330810509430579
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "",
+      "n": 1,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yy",
+      "ideal_abs": 0.5,
+      "after": [
+        138,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.5071428571428571
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "",
+      "n": 2,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxy",
+      "ideal_abs": 0.0,
+      "after": [
+        67,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.0,
+      "point": [
+        -0.1941989242045839,
+        0.1941989242045839
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.29953064682450053,
+        0.29953064682450053
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "",
+      "n": 2,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyy",
+      "ideal_abs": 0.0,
+      "after": [
+        79,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.08571428571428569
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "",
+      "n": 4,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        70,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.021428571428571408,
+      "point": [
+        -0.1734396078457096,
+        0.21512852267592214
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.27957575451207817,
+        0.3197485416764047
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "",
+      "n": 4,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        70,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.021428571428571408
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "",
+      "n": 8,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        71,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.028571428571428525,
+      "point": [
+        -0.16648199198410718,
+        0.2220672259436694
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.2728656760328368,
+        0.3264294092979649
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "",
+      "n": 8,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        77,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.07142857142857145
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "x",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxy",
+      "ideal_abs": 0.0,
+      "after": [
+        67,
+        140
+      ],
+      "before": [
+        72,
+        140
+      ],
+      "change": -0.03571428571428564,
+      "point": [
+        -0.22898700557399992,
+        0.15950546311670666
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.3330810509430579,
+        0.26612638435334185
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "x",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyy",
+      "ideal_abs": 0.0,
+      "after": [
+        61,
+        140
+      ],
+      "before": [
+        72,
+        140
+      ],
+      "change": -0.07857142857142851
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "x",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        76,
+        140
+      ],
+      "before": [
+        72,
+        140
+      ],
+      "change": 0.02857142857142858,
+      "point": [
+        -0.1661978887080357,
+        0.22178280198594336
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.2724268297540192,
+        0.3259901778978705
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "x",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        69,
+        140
+      ],
+      "before": [
+        72,
+        140
+      ],
+      "change": -0.021428571428571352
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "x",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        82,
+        140
+      ],
+      "before": [
+        72,
+        140
+      ],
+      "change": 0.07142857142857151,
+      "point": [
+        -0.12347964985786442,
+        0.2624397469091644
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.23066396682375045,
+        0.36456971875560945
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "x",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        60,
+        140
+      ],
+      "before": [
+        72,
+        140
+      ],
+      "change": -0.08571428571428569
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "x",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        61,
+        140
+      ],
+      "before": [
+        72,
+        140
+      ],
+      "change": -0.07857142857142851,
+      "point": [
+        -0.26999140274644096,
+        0.11713319341593009
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.37219685095902433,
+        0.22489800528594744
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "x",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        63,
+        140
+      ],
+      "before": [
+        72,
+        140
+      ],
+      "change": -0.06428571428571422
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xxx",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        70,
+        140
+      ],
+      "before": [
+        76,
+        140
+      ],
+      "change": -0.042857142857142816,
+      "point": [
+        -0.2357169467149463,
+        0.15233940580995792
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.3394395480566068,
+        0.259094320487366
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xxx",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyy",
+      "ideal_abs": 0.0,
+      "after": [
+        75,
+        140
+      ],
+      "before": [
+        76,
+        140
+      ],
+      "change": -0.0071428571428571175
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xxx",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        82,
+        140
+      ],
+      "before": [
+        76,
+        140
+      ],
+      "change": 0.04285714285714293,
+      "point": [
+        -0.1509689073576851,
+        0.2343440911310774
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.25697735624972173,
+        0.33731976003772945
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xxx",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        72,
+        140
+      ],
+      "before": [
+        76,
+        140
+      ],
+      "change": -0.02857142857142858
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xxx",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        66,
+        140
+      ],
+      "before": [
+        76,
+        140
+      ],
+      "change": -0.0714285714285714,
+      "point": [
+        -0.26335811627641104,
+        0.12439540535862542
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.3659875145933721,
+        0.2320786305826218
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xxx",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        73,
+        140
+      ],
+      "before": [
+        76,
+        140
+      ],
+      "change": -0.021428571428571352
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xxx",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        58,
+        140
+      ],
+      "before": [
+        76,
+        140
+      ],
+      "change": -0.1285714285714285,
+      "point": [
+        -0.3177216320360658,
+        0.06759136645269664
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.4176649876069703,
+        0.17663212868048073
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xxx",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        78,
+        140
+      ],
+      "before": [
+        76,
+        140
+      ],
+      "change": 0.014285714285714346
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        76,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.06428571428571422,
+      "point": [
+        -0.13140980733861968,
+        0.2564762630738206
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.23887642563546185,
+        0.3593944403690292
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyy",
+      "ideal_abs": 0.5,
+      "after": [
+        0,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": -0.4785714285714286
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        70,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.021428571428571408,
+      "point": [
+        -0.1734396078457096,
+        0.21512852267592214
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.27957575451207817,
+        0.3197485416764047
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        70,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.021428571428571408
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        58,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": -0.06428571428571428,
+      "point": [
+        -0.2554442931668291,
+        0.13038048331866087
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.35780119406244165,
+        0.2372863498695194
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        71,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.028571428571428525
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        76,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.06428571428571422,
+      "point": [
+        -0.13140980733861968,
+        0.2564762630738206
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.23887642563546185,
+        0.3593944403690292
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        69,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "change": 0.01428571428571429
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "y",
+      "n": 1,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxy",
+      "ideal_abs": 0.0,
+      "after": [
+        137,
+        140
+      ],
+      "before": [
+        138,
+        140
+      ],
+      "change": -0.0071428571428572285,
+      "point": [
+        -0.06671300220004905,
+        0.05335690328429765
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.10332893435743606,
+        0.08969370216894068
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "y",
+      "n": 1,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyy",
+      "ideal_abs": 0.5,
+      "after": [
+        79,
+        140
+      ],
+      "before": [
+        138,
+        140
+      ],
+      "change": -0.4214285714285715
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "y",
+      "n": 2,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        138,
+        140
+      ],
+      "before": [
+        138,
+        140
+      ],
+      "change": 0.0,
+      "point": [
+        -0.05556475994609156,
+        0.05556475994609156
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.09032554391841585,
+        0.09032554391841585
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "y",
+      "n": 2,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyy",
+      "ideal_abs": 1.0,
+      "after": [
+        0,
+        140
+      ],
+      "before": [
+        138,
+        140
+      ],
+      "change": -0.9857142857142858
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "y",
+      "n": 4,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        139,
+        140
+      ],
+      "before": [
+        138,
+        140
+      ],
+      "change": 0.0071428571428571175,
+      "point": [
+        -0.04351473090211844,
+        0.05667209706640053
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.07603939155159567,
+        0.09046513932363198
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "y",
+      "n": 4,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        139,
+        140
+      ],
+      "before": [
+        138,
+        140
+      ],
+      "change": 0.0071428571428571175
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "y",
+      "n": 8,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        138,
+        140
+      ],
+      "before": [
+        138,
+        140
+      ],
+      "change": 0.0,
+      "point": [
+        -0.05556475994609156,
+        0.05556475994609156
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.09032554391841585,
+        0.09032554391841585
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "y",
+      "n": 8,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        137,
+        140
+      ],
+      "before": [
+        138,
+        140
+      ],
+      "change": -0.0071428571428572285
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "n": 1,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        140
+      ],
+      "before": [
+        0,
+        140
+      ],
+      "change": 0.0,
+      "point": [
+        -0.030815410358986488,
+        0.030815410358986488
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.05933854625211879,
+        0.05933854625211879
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "n": 1,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyy",
+      "ideal_abs": 0.5,
+      "after": [
+        70,
+        140
+      ],
+      "before": [
+        0,
+        140
+      ],
+      "change": 0.5
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "n": 2,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        140
+      ],
+      "before": [
+        0,
+        140
+      ],
+      "change": 0.0,
+      "point": [
+        -0.030815410358986488,
+        0.030815410358986488
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.05933854625211879,
+        0.05933854625211879
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "n": 2,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyy",
+      "ideal_abs": 1.0,
+      "after": [
+        139,
+        140
+      ],
+      "before": [
+        0,
+        140
+      ],
+      "change": 0.9928571428571429
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "n": 4,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        2,
+        140
+      ],
+      "before": [
+        0,
+        140
+      ],
+      "change": 0.014285714285714285,
+      "point": [
+        -0.029618228830593354,
+        0.056761941474484705
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.059197587577068514,
+        0.09046650259346575
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "n": 4,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        1,
+        140
+      ],
+      "before": [
+        0,
+        140
+      ],
+      "change": 0.007142857142857143
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "n": 8,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        140
+      ],
+      "before": [
+        0,
+        140
+      ],
+      "change": 0.0,
+      "point": [
+        -0.030815410358986488,
+        0.030815410358986488
+      ],
+      "point_class": "inside",
+      "family": [
+        -0.05933854625211879,
+        0.05933854625211879
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "n": 8,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        1,
+        140
+      ],
+      "before": [
+        0,
+        140
+      ],
+      "change": 0.007142857142857143
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "",
+      "n": 1,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xy",
+      "ideal_abs": 0.0,
+      "after": [
+        9,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.10000000000000003,
+      "point": [
+        -0.4151432337733464,
+        0.5772530669785839
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.6331720969034781,
+        0.7566110848805795
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "",
+      "n": 1,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yy",
+      "ideal_abs": 0.5,
+      "after": [
+        20,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.65
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "",
+      "n": 2,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxy",
+      "ideal_abs": 0.0,
+      "after": [
+        7,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.0,
+      "point": [
+        -0.4873909111767144,
+        0.4873909111767144
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.6834131419384742,
+        0.6834131419384742
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "",
+      "n": 2,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyy",
+      "ideal_abs": 0.0,
+      "after": [
+        9,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.10000000000000003
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "",
+      "n": 4,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        11,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.20000000000000007,
+      "point": [
+        -0.33398982507805564,
+        0.6584064756738748
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.571447933113785,
+        0.8183352486702729
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "",
+      "n": 4,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        11,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.20000000000000007
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "",
+      "n": 8,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        9,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.10000000000000003,
+      "point": [
+        -0.4151432337733464,
+        0.5772530669785839
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.6331720969034781,
+        0.7566110848805795
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "",
+      "n": 8,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        12,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.25
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "x",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxy",
+      "ideal_abs": 0.0,
+      "after": [
+        7,
+        20
+      ],
+      "before": [
+        9,
+        20
+      ],
+      "change": -0.10000000000000003,
+      "point": [
+        -0.5772530669785839,
+        0.4151432337733464
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.7566110848805795,
+        0.6331720969034781
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "x",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyy",
+      "ideal_abs": 0.0,
+      "after": [
+        9,
+        20
+      ],
+      "before": [
+        9,
+        20
+      ],
+      "change": 0.0
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "x",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        12,
+        20
+      ],
+      "before": [
+        9,
+        20
+      ],
+      "change": 0.14999999999999997,
+      "point": [
+        -0.38003587265575167,
+        0.6234483791844097
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.6095243331123699,
+        0.794693297717569
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "x",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        15,
+        20
+      ],
+      "before": [
+        9,
+        20
+      ],
+      "change": 0.3
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "x",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        12,
+        20
+      ],
+      "before": [
+        9,
+        20
+      ],
+      "change": 0.14999999999999997,
+      "point": [
+        -0.38003587265575167,
+        0.6234483791844097
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.6095243331123699,
+        0.794693297717569
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "x",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        14,
+        20
+      ],
+      "before": [
+        9,
+        20
+      ],
+      "change": 0.24999999999999994
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "x",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        6,
+        20
+      ],
+      "before": [
+        9,
+        20
+      ],
+      "change": -0.15000000000000002,
+      "point": [
+        -0.609671192754373,
+        0.3667266519644242
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.7771167682757378,
+        0.5919474137534008
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "x",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        7,
+        20
+      ],
+      "before": [
+        9,
+        20
+      ],
+      "change": -0.10000000000000003
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xxx",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        11,
+        20
+      ],
+      "before": [
+        12,
+        20
+      ],
+      "change": -0.04999999999999993,
+      "point": [
+        -0.5422949704891189,
+        0.46118928135104253
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.7329691339278759,
+        0.6712484969020631
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xxx",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyy",
+      "ideal_abs": 0.0,
+      "after": [
+        9,
+        20
+      ],
+      "before": [
+        12,
+        20
+      ],
+      "change": -0.14999999999999997
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xxx",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        12,
+        20
+      ],
+      "before": [
+        12,
+        20
+      ],
+      "change": 0.0,
+      "point": [
+        -0.4984788622649454,
+        0.4984788622649454
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.6978475909843556,
+        0.6978475909843556
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xxx",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        12,
+        20
+      ],
+      "before": [
+        12,
+        20
+      ],
+      "change": 0.0
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xxx",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        9,
+        20
+      ],
+      "before": [
+        12,
+        20
+      ],
+      "change": -0.14999999999999997,
+      "point": [
+        -0.6234483791844097,
+        0.38003587265575167
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.794693297717569,
+        0.6095243331123699
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xxx",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        9,
+        20
+      ],
+      "before": [
+        12,
+        20
+      ],
+      "change": -0.14999999999999997
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xxx",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        8,
+        20
+      ],
+      "before": [
+        12,
+        20
+      ],
+      "change": -0.19999999999999996,
+      "point": [
+        -0.6607379600983128,
+        0.3362197644315782
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.8212923917998614,
+        0.5744027901688493
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xxx",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        10,
+        20
+      ],
+      "before": [
+        12,
+        20
+      ],
+      "change": -0.09999999999999998
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        12,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.25,
+      "point": [
+        -0.29017371685388216,
+        0.6956960565877777
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.5363263901702646,
+        0.8449343427525652
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyy",
+      "ideal_abs": 0.5,
+      "after": [
+        0,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": -0.35
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        11,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.20000000000000007,
+      "point": [
+        -0.33398982507805564,
+        0.6584064756738748
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.571447933113785,
+        0.8183352486702729
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        10,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.15000000000000002
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        12,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.25,
+      "point": [
+        -0.29017371685388216,
+        0.6956960565877777
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.5363263901702646,
+        0.8449343427525652
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        10,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.15000000000000002
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        11,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.20000000000000007,
+      "point": [
+        -0.33398982507805564,
+        0.6584064756738748
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.571447933113785,
+        0.8183352486702729
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        10,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "change": 0.15000000000000002
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "y",
+      "n": 1,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxy",
+      "ideal_abs": 0.0,
+      "after": [
+        20,
+        20
+      ],
+      "before": [
+        20,
+        20
+      ],
+      "change": 0.0,
+      "point": [
+        -0.19675967970462538,
+        0.19675967970462538
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.34832143616019207,
+        0.34832143616019207
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "y",
+      "n": 1,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyy",
+      "ideal_abs": 0.5,
+      "after": [
+        9,
+        20
+      ],
+      "before": [
+        20,
+        20
+      ],
+      "change": -0.55
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "y",
+      "n": 2,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        20,
+        20
+      ],
+      "before": [
+        20,
+        20
+      ],
+      "change": 0.0,
+      "point": [
+        -0.19675967970462538,
+        0.19675967970462538
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.34832143616019207,
+        0.34832143616019207
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "y",
+      "n": 2,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyy",
+      "ideal_abs": 1.0,
+      "after": [
+        1,
+        20
+      ],
+      "before": [
+        20,
+        20
+      ],
+      "change": -0.95
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "y",
+      "n": 4,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        20,
+        20
+      ],
+      "before": [
+        20,
+        20
+      ],
+      "change": 0.0,
+      "point": [
+        -0.19675967970462538,
+        0.19675967970462538
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.34832143616019207,
+        0.34832143616019207
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "y",
+      "n": 4,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        19,
+        20
+      ],
+      "before": [
+        20,
+        20
+      ],
+      "change": -0.050000000000000044
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "y",
+      "n": 8,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        20,
+        20
+      ],
+      "before": [
+        20,
+        20
+      ],
+      "change": 0.0,
+      "point": [
+        -0.19675967970462538,
+        0.19675967970462538
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.34832143616019207,
+        0.34832143616019207
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "y",
+      "n": 8,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        20,
+        20
+      ],
+      "before": [
+        20,
+        20
+      ],
+      "change": 0.0
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "n": 1,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        20
+      ],
+      "before": [
+        1,
+        20
+      ],
+      "change": -0.05,
+      "point": [
+        -0.27932249020359623,
+        0.19613093833502696
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.4331807976331504,
+        0.3483118933103804
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "n": 1,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyy",
+      "ideal_abs": 0.5,
+      "after": [
+        11,
+        20
+      ],
+      "before": [
+        1,
+        20
+      ],
+      "change": 0.5
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "n": 2,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        20
+      ],
+      "before": [
+        1,
+        20
+      ],
+      "change": -0.05,
+      "point": [
+        -0.27932249020359623,
+        0.19613093833502696
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.4331807976331504,
+        0.3483118933103804
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "n": 2,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyy",
+      "ideal_abs": 1.0,
+      "after": [
+        19,
+        20
+      ],
+      "before": [
+        1,
+        20
+      ],
+      "change": 0.8999999999999999
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "n": 4,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        20
+      ],
+      "before": [
+        1,
+        20
+      ],
+      "change": -0.05,
+      "point": [
+        -0.27932249020359623,
+        0.19613093833502696
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.4331807976331504,
+        0.3483118933103804
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "n": 4,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        20
+      ],
+      "before": [
+        1,
+        20
+      ],
+      "change": -0.05
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "n": 8,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        1,
+        20
+      ],
+      "before": [
+        1,
+        20
+      ],
+      "change": 0.0,
+      "point": [
+        -0.27869374883399767,
+        0.27869374883399767
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.4331712547833403,
+        0.4331712547833403
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "n": 8,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        20
+      ],
+      "before": [
+        1,
+        20
+      ],
+      "change": -0.05
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "",
+      "n": 1,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xy",
+      "ideal_abs": 0.0,
+      "after": [
+        24,
+        50
+      ],
+      "before": [
+        28,
+        50
+      ],
+      "change": -0.08000000000000007,
+      "point": [
+        -0.3988909398576125,
+        0.25117636152308664
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.5515632083007542,
+        0.41867312004876317
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "",
+      "n": 1,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yy",
+      "ideal_abs": 0.5,
+      "after": [
+        50,
+        50
+      ],
+      "before": [
+        28,
+        50
+      ],
+      "change": 0.43999999999999995
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "",
+      "n": 2,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxy",
+      "ideal_abs": 0.0,
+      "after": [
+        27,
+        50
+      ],
+      "before": [
+        28,
+        50
+      ],
+      "change": -0.020000000000000018,
+      "point": [
+        -0.3431384865007543,
+        0.30621180843198936
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.501200703206624,
+        0.4679798133023744
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "",
+      "n": 2,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyy",
+      "ideal_abs": 0.0,
+      "after": [
+        28,
+        50
+      ],
+      "before": [
+        28,
+        50
+      ],
+      "change": 0.0
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "",
+      "n": 4,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        24,
+        50
+      ],
+      "before": [
+        28,
+        50
+      ],
+      "change": -0.08000000000000007,
+      "point": [
+        -0.3988909398576125,
+        0.25117636152308664
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.5515632083007542,
+        0.41867312004876317
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "",
+      "n": 4,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        26,
+        50
+      ],
+      "before": [
+        28,
+        50
+      ],
+      "change": -0.040000000000000036
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "",
+      "n": 8,
+      "axis": "x",
+      "baseline": "y",
+      "word": "xxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        31,
+        50
+      ],
+      "before": [
+        28,
+        50
+      ],
+      "change": 0.05999999999999994,
+      "point": [
+        -0.26541895152153144,
+        0.3761763619043319
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.4290619327067745,
+        0.5287061490429379
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "",
+      "n": 8,
+      "axis": "y",
+      "baseline": "y",
+      "word": "yyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        26,
+        50
+      ],
+      "before": [
+        28,
+        50
+      ],
+      "change": -0.040000000000000036
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "x",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxy",
+      "ideal_abs": 0.0,
+      "after": [
+        27,
+        50
+      ],
+      "before": [
+        24,
+        50
+      ],
+      "change": 0.06000000000000005,
+      "point": [
+        -0.2702390745062806,
+        0.3810269747720415
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.43616604052820873,
+        0.5358352388759502
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "x",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyy",
+      "ideal_abs": 0.0,
+      "after": [
+        22,
+        50
+      ],
+      "before": [
+        24,
+        50
+      ],
+      "change": -0.03999999999999998
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "x",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        27,
+        50
+      ],
+      "before": [
+        24,
+        50
+      ],
+      "change": 0.06000000000000005,
+      "point": [
+        -0.2702390745062806,
+        0.3810269747720415
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.43616604052820873,
+        0.5358352388759502
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "x",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        28,
+        50
+      ],
+      "before": [
+        24,
+        50
+      ],
+      "change": 0.08000000000000007
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "x",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        19,
+        50
+      ],
+      "before": [
+        24,
+        50
+      ],
+      "change": -0.09999999999999998,
+      "point": [
+        -0.41406190311722074,
+        0.22944916465422105
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.563338237877202,
+        0.39725060676767066
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "x",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        26,
+        50
+      ],
+      "before": [
+        24,
+        50
+      ],
+      "change": 0.040000000000000036
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "x",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xy",
+      "word": "xxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        25,
+        50
+      ],
+      "before": [
+        24,
+        50
+      ],
+      "change": 0.020000000000000018,
+      "point": [
+        -0.30764603082200803,
+        0.3445756559491714
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.47009258440524143,
+        0.503315921144553
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "x",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xy",
+      "word": "xyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        21,
+        50
+      ],
+      "before": [
+        24,
+        50
+      ],
+      "change": -0.06
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xxx",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        24,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": -0.06000000000000005,
+      "point": [
+        -0.3810269747720415,
+        0.2702390745062806
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.5358352388759502,
+        0.43616604052820873
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xxx",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyy",
+      "ideal_abs": 0.0,
+      "after": [
+        20,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": -0.14
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xxx",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        19,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": -0.16000000000000003,
+      "point": [
+        -0.46909735002612346,
+        0.17369671129736286
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.6126449311308133,
+        0.34688810167354045
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xxx",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        20,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": -0.14
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xxx",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        27,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": 0.0,
+      "point": [
+        -0.3252745214151833,
+        0.3252745214151833
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.48547273378182,
+        0.48547273378182
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xxx",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        26,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": -0.020000000000000018
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xxx",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xxxy",
+      "word": "xxxxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        23,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": -0.08000000000000002,
+      "point": [
+        -0.3991327965537809,
+        0.25141624627658576
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.5519185953902499,
+        0.41902687217338996
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xxx",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xxxy",
+      "word": "xxxyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        27,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": 0.0
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "n": 1,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        27,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": 0.0,
+      "point": [
+        -0.3252745214151833,
+        0.3252745214151833
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.48547273378182,
+        0.48547273378182
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "n": 1,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyy",
+      "ideal_abs": 0.5,
+      "after": [
+        0,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": -0.54
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "n": 2,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        24,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": -0.06000000000000005,
+      "point": [
+        -0.3810269747720415,
+        0.2702390745062806
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.5358352388759502,
+        0.43616604052820873
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "n": 2,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        25,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": -0.040000000000000036
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "n": 4,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        20,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": -0.14,
+      "point": [
+        -0.4519843717579699,
+        0.19349793849423902
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.5980168601209668,
+        0.36547078985148174
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "n": 4,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        31,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": 0.07999999999999996
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "n": 8,
+      "axis": "x",
+      "baseline": "xxy",
+      "word": "xxxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        20,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": -0.14,
+      "point": [
+        -0.4519843717579699,
+        0.19349793849423902
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.5980168601209668,
+        0.36547078985148174
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "n": 8,
+      "axis": "y",
+      "baseline": "xxy",
+      "word": "xxyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        21,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "change": -0.12000000000000005
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "y",
+      "n": 1,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxy",
+      "ideal_abs": 0.0,
+      "after": [
+        50,
+        50
+      ],
+      "before": [
+        50,
+        50
+      ],
+      "change": 0.0,
+      "point": [
+        -0.08390987800799043,
+        0.08390987800799043
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.15741567736166373,
+        0.15741567736166373
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "y",
+      "n": 1,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyy",
+      "ideal_abs": 0.5,
+      "after": [
+        28,
+        50
+      ],
+      "before": [
+        50,
+        50
+      ],
+      "change": -0.43999999999999995
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "y",
+      "n": 2,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        49,
+        50
+      ],
+      "before": [
+        50,
+        50
+      ],
+      "change": -0.020000000000000018,
+      "point": [
+        -0.1209628827453686,
+        0.08365833400635203
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.20016905321746103,
+        0.15741186021081166
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "y",
+      "n": 2,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyy",
+      "ideal_abs": 1.0,
+      "after": [
+        0,
+        50
+      ],
+      "before": [
+        50,
+        50
+      ],
+      "change": -1.0
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "y",
+      "n": 4,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        50,
+        50
+      ],
+      "before": [
+        50,
+        50
+      ],
+      "change": 0.0,
+      "point": [
+        -0.08390987800799043,
+        0.08390987800799043
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.15741567736166373,
+        0.15741567736166373
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "y",
+      "n": 4,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        47,
+        50
+      ],
+      "before": [
+        50,
+        50
+      ],
+      "change": -0.06000000000000005
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "y",
+      "n": 8,
+      "axis": "x",
+      "baseline": "yy",
+      "word": "yxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        49,
+        50
+      ],
+      "before": [
+        50,
+        50
+      ],
+      "change": -0.020000000000000018,
+      "point": [
+        -0.1209628827453686,
+        0.08365833400635203
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.20016905321746103,
+        0.15741186021081166
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "y",
+      "n": 8,
+      "axis": "y",
+      "baseline": "yy",
+      "word": "yyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        48,
+        50
+      ],
+      "before": [
+        50,
+        50
+      ],
+      "change": -0.040000000000000036
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "n": 1,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        50
+      ],
+      "before": [
+        0,
+        50
+      ],
+      "change": 0.0,
+      "point": [
+        -0.0839098780079905,
+        0.0839098780079905
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.15741567736166298,
+        0.15741567736166298
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "n": 1,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyy",
+      "ideal_abs": 0.5,
+      "after": [
+        26,
+        50
+      ],
+      "before": [
+        0,
+        50
+      ],
+      "change": 0.52
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "n": 2,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        2,
+        50
+      ],
+      "before": [
+        0,
+        50
+      ],
+      "change": 0.04,
+      "point": [
+        -0.08053951513891916,
+        0.1528099100092389
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.15701846326380176,
+        0.235955682995022
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "n": 2,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyy",
+      "ideal_abs": 1.0,
+      "after": [
+        47,
+        50
+      ],
+      "before": [
+        0,
+        50
+      ],
+      "change": 0.94
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "n": 4,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        50
+      ],
+      "before": [
+        0,
+        50
+      ],
+      "change": 0.0,
+      "point": [
+        -0.0839098780079905,
+        0.0839098780079905
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.15741567736166298,
+        0.15741567736166298
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "n": 4,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        1,
+        50
+      ],
+      "before": [
+        0,
+        50
+      ],
+      "change": 0.02
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "n": 8,
+      "axis": "x",
+      "baseline": "yyyy",
+      "word": "yyyxxxxxxxxy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        50
+      ],
+      "before": [
+        0,
+        50
+      ],
+      "change": 0.0,
+      "point": [
+        -0.0839098780079905,
+        0.0839098780079905
+      ],
+      "point_class": "unresolved",
+      "family": [
+        -0.15741567736166298,
+        0.15741567736166298
+      ],
+      "family_class": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "n": 8,
+      "axis": "y",
+      "baseline": "yyyy",
+      "word": "yyyyyyyyyyyy",
+      "ideal_abs": 0.0,
+      "after": [
+        0,
+        50
+      ],
+      "before": [
+        0,
+        50
+      ],
+      "change": 0.0
+    }
+  ]
+}
