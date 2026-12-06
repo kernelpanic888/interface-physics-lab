@@ -1,0 +1,141 @@
+[
+  {
+    "file": "2014_04_17-compensatedTraining.txt",
+    "pair": "low",
+    "counts": {
+      "yxyy": [
+        1386,
+        2850
+      ],
+      "yyxy": [
+        1322,
+        2850
+      ]
+    },
+    "missing": [],
+    "difference": 0.022456140350877174,
+    "interval": [
+      -0.01982404886532435,
+      0.06467767371276795
+    ]
+  },
+  {
+    "file": "2014_04_17-compensatedTraining.txt",
+    "pair": "high",
+    "counts": {},
+    "missing": [
+      "yxyyx",
+      "yyxyx"
+    ]
+  },
+  {
+    "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+    "pair": "low",
+    "counts": {
+      "yxyy": [
+        149,
+        280
+      ]
+    },
+    "missing": [
+      "yyxy"
+    ]
+  },
+  {
+    "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+    "pair": "high",
+    "counts": {},
+    "missing": [
+      "yxyyx",
+      "yyxyx"
+    ]
+  },
+  {
+    "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+    "pair": "low",
+    "counts": {
+      "yxyy": [
+        137,
+        300
+      ]
+    },
+    "missing": [
+      "yyxy"
+    ]
+  },
+  {
+    "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+    "pair": "high",
+    "counts": {},
+    "missing": [
+      "yxyyx",
+      "yyxyx"
+    ]
+  },
+  {
+    "file": "2015_03_02-GST_condensed.txt",
+    "pair": "low",
+    "counts": {
+      "yxyy": [
+        69,
+        140
+      ]
+    },
+    "missing": [
+      "yyxy"
+    ]
+  },
+  {
+    "file": "2015_03_02-GST_condensed.txt",
+    "pair": "high",
+    "counts": {},
+    "missing": [
+      "yxyyx",
+      "yyxyx"
+    ]
+  },
+  {
+    "file": "2015_03_19-GSTBest_condensed.txt",
+    "pair": "low",
+    "counts": {
+      "yxyy": [
+        11,
+        20
+      ]
+    },
+    "missing": [
+      "yyxy"
+    ]
+  },
+  {
+    "file": "2015_03_19-GSTBest_condensed.txt",
+    "pair": "high",
+    "counts": {},
+    "missing": [
+      "yxyyx",
+      "yyxyx"
+    ]
+  },
+  {
+    "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+    "pair": "low",
+    "counts": {
+      "yxyy": [
+        22,
+        50
+      ]
+    },
+    "missing": [
+      "yyxy"
+    ]
+  },
+  {
+    "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+    "pair": "high",
+    "counts": {},
+    "missing": [
+      "yxyyx",
+      "yyxyx"
+    ]
+  }
+]
