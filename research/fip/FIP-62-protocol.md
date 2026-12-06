@@ -1,0 +1,5 @@
+# Origin-free orientation of four preparations
+
+Enumerate every four-element subset of the six FIP-56 preparations in archive order. Include all nonempty common suffixes for which all four base words are FIP-57 targets. List empty coverage too. Fingerprint columns are direct, x, y. Compute det(rows 1,2,3 minus row 0) at baseline and after each suffix. Retain all comparisons including small, zero and reversed signs.
+
+Bound every distinct circuit probability used (including all baselines) by simultaneous 95% independent-shot Hoeffding intervals clipped to [0,1]. For each four-by-three probability box evaluate the affine determinant at all 4096 corners. It is multi-affine (equivalently the four-row homogeneous determinant), hence the min and max enclose all possible values even if some entries share a circuit. Certify sign agreement only when both intervals strictly exclude zero on the same side. Report results by quartet. This is retrospective reuse of run 2. Compare neither absolute physical volumes nor general dynamics.
