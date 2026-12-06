@@ -1,34 +1,15 @@
 """FIP-36. Run with the path to the Zenodo 5146074 archive."""
-import hashlib
 import json
-import re
 import sys
-import zipfile
 from pathlib import Path
 from statistics import mean
 
 import numpy as np
+from rudinger_counts import read_counts
 
 root = Path(__file__).resolve().parent
 archive = Path(sys.argv[1])
-digest = hashlib.sha256(archive.read_bytes()).hexdigest()
-assert digest == "e3735bfc0d279f4bb9c477297610e686f098f64dc20c6c80b6c0b86d3414e794"
-with zipfile.ZipFile(archive) as source:
-    member, = [name for name in source.namelist() if name.endswith("no_Iz.txt")]
-    header, *lines = source.read(member).decode().splitlines()
-delays = list(map(int, re.findall(r"delay_(\d+) 0 count", header)))
-counts = {}
-for line in lines:
-    if not line.strip() or line.startswith("#"):
-        continue
-    label, *values = line.split()
-    word = "".join(re.findall(r"G([ixy])", label))
-    assert re.sub(r"[(){}]", "", label) == "".join("G"+g for g in word)
-    arr = np.asarray(values, dtype=int).reshape(len(delays), 2)
-    assert np.all(arr >= 0) and np.all(arr.sum(axis=1)>0)
-    if word in counts:
-        assert np.array_equal(counts[word], arr)
-    counts[word] = arr
+digest, member, delays, counts = read_counts(archive)
 fid = ["", "xx", "xxx", "yyy"]
 train = {p+g+m for p in fid for m in fid for g in ["","i","x","y"]}
 ref = delays.index(min(delays))
