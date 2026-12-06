@@ -1,0 +1,3 @@
+# FIP-32 · Adjacent swaps on one qubit
+
+Use the FIP-07 held-out predictions for Zenodo 5146074. Within each delay, pair all held-out words differing by one transposition of distinct adjacent gates. Keep both surrounding words fixed. Define the signed contrast as lexicographically first minus second, outcome zero. Compare raw predicted contrast RMSE against a zero-contrast forecast. Report per-delay wins and signs for absolute predicted contrast at least 0.10. Report empty subsets. This retrospective test reuses previously inspected records. Overlapping pairs and delays do not constitute independent replications. The two-qubit forecast of FIP-31 is a separate question.
