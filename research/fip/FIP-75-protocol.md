@@ -1,0 +1,3 @@
+# Angular tolerance after the detector envelope
+
+Use both FIP-74 sensitivity-ratio cases at e=0.02 and the same simultaneous count event. Bound each nominal correlation when each arm's actual binary projective Bloch axis is within δ of nominal, allowing distinct deviations at each setting. Use the angular triangle inequality for two observable vectors in a purification. Report the first δ for which the sufficient bound on the half-inversion Bell weight reaches zero, plus values at 0, 5 and 10 degrees. Separately assess arbitrary fixed proper local frame rotations for existential nonpositivity and for a fixed laboratory projector. Numerical cross-check on physical states. No new acquisition.
