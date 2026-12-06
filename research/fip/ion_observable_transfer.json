@@ -1,0 +1,1035 @@
+{
+  "summary": {
+    "available": 45,
+    "within": 32,
+    "unique": 60,
+    "resolved": 4,
+    "violated": 0,
+    "controls": [
+      -0.5107142857142857,
+      -0.49,
+      -0.42142857142857143,
+      -0.55,
+      -0.44
+    ]
+  },
+  "rows": [
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "n": 16,
+      "a": "xxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        137,
+        280
+      ],
+      "before": [
+        137,
+        280
+      ],
+      "delta": 0.0,
+      "interval": [
+        -0.20097116430765627,
+        0.20097116430765627
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "n": 32,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        136,
+        280
+      ],
+      "before": [
+        137,
+        280
+      ],
+      "delta": -0.0035714285714285713,
+      "interval": [
+        -0.20442480118548645,
+        0.1974826100207322
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "n": 64,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        144,
+        280
+      ],
+      "before": [
+        137,
+        280
+      ],
+      "delta": 0.025,
+      "interval": [
+        -0.17665602760261678,
+        0.22525138360360197
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xxx",
+      "n": 16,
+      "a": "xxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        146,
+        280
+      ],
+      "before": [
+        134,
+        280
+      ],
+      "delta": 0.04285714285714286,
+      "interval": [
+        -0.1591833012238243,
+        0.24248959645127016
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xxx",
+      "n": 32,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        145,
+        280
+      ],
+      "before": [
+        134,
+        280
+      ],
+      "delta": 0.039285714285714285,
+      "interval": [
+        -0.16268184152098564,
+        0.23904595132994594
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xxx",
+      "n": 64,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        132,
+        280
+      ],
+      "before": [
+        134,
+        280
+      ],
+      "delta": -0.007142857142857143,
+      "interval": [
+        -0.2077087271199587,
+        0.19382436844244305
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "n": 16,
+      "a": "yyyxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        2,
+        280
+      ],
+      "before": [
+        2,
+        280
+      ],
+      "delta": 0.0,
+      "interval": [
+        -0.0429088028139752,
+        0.0429088028139752
+      ],
+      "status": "inside"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "n": 32,
+      "a": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        1,
+        280
+      ],
+      "before": [
+        2,
+        280
+      ],
+      "delta": -0.0035714285714285713,
+      "interval": [
+        -0.04301159902467107,
+        0.03572856650555014
+      ],
+      "status": "inside"
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "n": 64,
+      "a": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        4,
+        280
+      ],
+      "before": [
+        2,
+        280
+      ],
+      "delta": 0.007142857142857143,
+      "interval": [
+        -0.04179935181060294,
+        0.05565142551631703
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "n": 16,
+      "a": "xxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        159,
+        300
+      ],
+      "before": [
+        150,
+        300
+      ],
+      "delta": 0.03,
+      "interval": [
+        -0.16484573204149472,
+        0.2232723471254191
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "n": 32,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        146,
+        300
+      ],
+      "before": [
+        150,
+        300
+      ],
+      "delta": -0.013333333333333334,
+      "interval": [
+        -0.20717947238398293,
+        0.18121206743394724
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "n": 64,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        150,
+        300
+      ],
+      "before": [
+        150,
+        300
+      ],
+      "delta": 0.0,
+      "interval": [
+        -0.19422939658072091,
+        0.19422939658072091
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xxx",
+      "n": 16,
+      "a": "xxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        156,
+        300
+      ],
+      "before": [
+        152,
+        300
+      ],
+      "delta": 0.013333333333333334,
+      "interval": [
+        -0.1811616175323829,
+        0.20712901116382754
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xxx",
+      "n": 32,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        132,
+        300
+      ],
+      "before": [
+        152,
+        300
+      ],
+      "delta": -0.06666666666666667,
+      "interval": [
+        -0.2584560200452067,
+        0.12861943318269098
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xxx",
+      "n": 64,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        153,
+        300
+      ],
+      "before": [
+        152,
+        300
+      ],
+      "delta": 0.0033333333333333335,
+      "interval": [
+        -0.1909561519761218,
+        0.19744800297826415
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "n": 16,
+      "a": "yyyxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        2,
+        300
+      ],
+      "before": [
+        2,
+        300
+      ],
+      "delta": 0.0,
+      "interval": [
+        -0.040097189697739316,
+        0.040097189697739316
+      ],
+      "status": "inside"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "n": 32,
+      "a": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        1,
+        300
+      ],
+      "before": [
+        2,
+        300
+      ],
+      "delta": -0.0033333333333333335,
+      "interval": [
+        -0.0401931215397109,
+        0.03338318317893093
+      ],
+      "status": "inside"
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "n": 64,
+      "a": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        5,
+        300
+      ],
+      "before": [
+        2,
+        300
+      ],
+      "delta": 0.01,
+      "interval": [
+        -0.03815853817800328,
+        0.05753682781789135
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "n": 16,
+      "a": "xxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        64,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "delta": -0.02142857142857143,
+      "interval": [
+        -0.30274719916971227,
+        0.26228934527940534
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "n": 32,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        61,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "delta": -0.04285714285714286,
+      "interval": [
+        -0.32235085653212137,
+        0.24143585338725077
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "n": 64,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        73,
+        140
+      ],
+      "before": [
+        67,
+        140
+      ],
+      "delta": 0.04285714285714286,
+      "interval": [
+        -0.24243366380807585,
+        0.3233500676969417
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xxx",
+      "n": 16,
+      "a": "xxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        60,
+        140
+      ],
+      "before": [
+        76,
+        140
+      ],
+      "delta": -0.11428571428571428,
+      "interval": [
+        -0.3891424293215417,
+        0.17336767253862945
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xxx",
+      "n": 32,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        63,
+        140
+      ],
+      "before": [
+        76,
+        140
+      ],
+      "delta": -0.09285714285714286,
+      "interval": [
+        -0.3696234007646035,
+        0.19430547636052647
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xxx",
+      "n": 64,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        62,
+        140
+      ],
+      "before": [
+        76,
+        140
+      ],
+      "delta": -0.1,
+      "interval": [
+        -0.3761579980728898,
+        0.18735435264537842
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "n": 16,
+      "a": "yyyxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        0,
+        140
+      ],
+      "before": [
+        0,
+        140
+      ],
+      "delta": 0.0,
+      "interval": [
+        -0.05407732981270784,
+        0.05407732981270784
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "n": 32,
+      "a": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        1,
+        140
+      ],
+      "before": [
+        0,
+        140
+      ],
+      "delta": 0.007142857142857143,
+      "interval": [
+        -0.054074353006450374,
+        0.07050472860081716
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "n": 64,
+      "a": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        3,
+        140
+      ],
+      "before": [
+        0,
+        140
+      ],
+      "delta": 0.02142857142857143,
+      "interval": [
+        -0.053066619186831636,
+        0.09720506727769003
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "n": 16,
+      "a": "xxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        13,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "delta": 0.3,
+      "interval": [
+        -0.46063406178925725,
+        0.8508239290248771
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "n": 32,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        5,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "delta": -0.1,
+      "interval": [
+        -0.6970276351487835,
+        0.5671172780948419
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "n": 64,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        8,
+        20
+      ],
+      "before": [
+        7,
+        20
+      ],
+      "delta": 0.05,
+      "interval": [
+        -0.630280821716029,
+        0.6952870459272802
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xxx",
+      "n": 16,
+      "a": "xxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        11,
+        20
+      ],
+      "before": [
+        12,
+        20
+      ],
+      "delta": -0.05,
+      "interval": [
+        -0.7065198079806358,
+        0.6414834930306914
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xxx",
+      "n": 32,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        7,
+        20
+      ],
+      "before": [
+        12,
+        20
+      ],
+      "delta": -0.25,
+      "interval": [
+        -0.8253757553338383,
+        0.5001921123094697
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xxx",
+      "n": 64,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        9,
+        20
+      ],
+      "before": [
+        12,
+        20
+      ],
+      "delta": -0.15,
+      "interval": [
+        -0.7715722024372502,
+        0.5764310985740775
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "n": 16,
+      "a": "yyyxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        0,
+        20
+      ],
+      "before": [
+        1,
+        20
+      ],
+      "delta": -0.05,
+      "interval": [
+        -0.4077252943632491,
+        0.3223541350409915
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "n": 32,
+      "a": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        0,
+        20
+      ],
+      "before": [
+        1,
+        20
+      ],
+      "delta": -0.05,
+      "interval": [
+        -0.4077252943632491,
+        0.3223541350409915
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "n": 64,
+      "a": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        0,
+        20
+      ],
+      "before": [
+        1,
+        20
+      ],
+      "delta": -0.05,
+      "interval": [
+        -0.4077252943632491,
+        0.3223541350409915
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "n": 16,
+      "a": "xxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        24,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "delta": -0.06,
+      "interval": [
+        -0.5123816948861375,
+        0.4106761827900402
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "n": 32,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        30,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "delta": 0.06,
+      "interval": [
+        -0.40662293468118094,
+        0.5083118563105635
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "n": 64,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxy",
+      "after": [
+        32,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "delta": 0.1,
+      "interval": [
+        -0.368599862114579,
+        0.5380588871155676
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xxx",
+      "n": 16,
+      "a": "xxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        21,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "delta": -0.12,
+      "interval": [
+        -0.560700609252185,
+        0.3572978114407854
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xxx",
+      "n": 32,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        24,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "delta": -0.06,
+      "interval": [
+        -0.5123816948861375,
+        0.4106761827900402
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xxx",
+      "n": 64,
+      "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "xxxy",
+      "after": [
+        26,
+        50
+      ],
+      "before": [
+        27,
+        50
+      ],
+      "delta": -0.02,
+      "interval": [
+        -0.478479556181687,
+        0.44457832149449067
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "n": 16,
+      "a": "yyyxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        0,
+        50
+      ],
+      "before": [
+        0,
+        50
+      ],
+      "delta": 0.0,
+      "interval": [
+        -0.14415370452694742,
+        0.14415370452694742
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "n": 32,
+      "a": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        1,
+        50
+      ],
+      "before": [
+        0,
+        50
+      ],
+      "delta": 0.02,
+      "interval": [
+        -0.14414536949175719,
+        0.18623831418002795
+      ],
+      "status": "unresolved"
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "n": 64,
+      "a": "yyyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "b": "yyyy",
+      "after": [
+        0,
+        50
+      ],
+      "before": [
+        0,
+        50
+      ],
+      "delta": 0.0,
+      "interval": [
+        -0.14415370452694742,
+        0.14415370452694742
+      ],
+      "status": "unresolved"
+    }
+  ],
+  "controls": [
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "a": "yyy",
+      "b": "yy",
+      "after": [
+        134,
+        280
+      ],
+      "before": [
+        277,
+        280
+      ],
+      "delta": -0.5107142857142857
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "a": "yyy",
+      "b": "yy",
+      "after": [
+        144,
+        300
+      ],
+      "before": [
+        291,
+        300
+      ],
+      "delta": -0.49
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "a": "yyy",
+      "b": "yy",
+      "after": [
+        79,
+        140
+      ],
+      "before": [
+        138,
+        140
+      ],
+      "delta": -0.42142857142857143
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "a": "yyy",
+      "b": "yy",
+      "after": [
+        9,
+        20
+      ],
+      "before": [
+        20,
+        20
+      ],
+      "delta": -0.55
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "a": "yyy",
+      "b": "yy",
+      "after": [
+        28,
+        50
+      ],
+      "before": [
+        50,
+        50
+      ],
+      "delta": -0.44
+    }
+  ]
+}
