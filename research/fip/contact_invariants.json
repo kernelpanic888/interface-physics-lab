@@ -1,0 +1,122 @@
+[
+  {
+    "L": 2,
+    "normals": [
+      [
+        1,
+        0
+      ]
+    ],
+    "constraints": 9,
+    "rank": 4,
+    "dimension": 5,
+    "changes_x_squared": 0
+  },
+  {
+    "L": 2,
+    "normals": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "constraints": 10,
+    "rank": 5,
+    "dimension": 4,
+    "changes_x_squared": 1
+  },
+  {
+    "L": 3,
+    "normals": [
+      [
+        1,
+        0
+      ]
+    ],
+    "constraints": 36,
+    "rank": 9,
+    "dimension": 7,
+    "changes_x_squared": 0
+  },
+  {
+    "L": 3,
+    "normals": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "constraints": 42,
+    "rank": 12,
+    "dimension": 4,
+    "changes_x_squared": 6
+  },
+  {
+    "L": 4,
+    "normals": [
+      [
+        1,
+        0
+      ]
+    ],
+    "constraints": 100,
+    "rank": 16,
+    "dimension": 9,
+    "changes_x_squared": 0
+  },
+  {
+    "L": 4,
+    "normals": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "constraints": 120,
+    "rank": 21,
+    "dimension": 4,
+    "changes_x_squared": 20
+  },
+  {
+    "L": 5,
+    "normals": [
+      [
+        1,
+        0
+      ]
+    ],
+    "constraints": 225,
+    "rank": 25,
+    "dimension": 11,
+    "changes_x_squared": 0
+  },
+  {
+    "L": 5,
+    "normals": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "constraints": 275,
+    "rank": 32,
+    "dimension": 4,
+    "changes_x_squared": 50
+  }
+]

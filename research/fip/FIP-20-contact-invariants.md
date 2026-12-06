@@ -1,0 +1,19 @@
+# FIP-20 — From two contact orientations to four additive invariants
+
+**Question.** How much can be deduced about conserved quantities from a specified microscopic update? Consider identical particles with velocities on the full square integer grid [0,L]², L≥2. For contact normal n, exchange the projections of the incoming velocities on n while leaving each tangential component intact. Keep every pair with both output velocities on the grid. The enumeration never inspects candidate charges, momentum or kinetic energy to decide whether to admit a transition. A candidate is a real one-particle function f whose sum over the two particles is unchanged at every allowed collision.
+
+**One normal.** For n=(1,0) every pair of velocities exchanges x coordinates. Taking an incoming pair (x,y),(0,0) gives f(x,y)+f(0,0)=f(x,0)+f(0,y). Hence all and only f(x,y)=g(x)+h(y) work. The dimension is 2L+1, accounting for the shared constant. In particular x² and y² are conserved separately. This extra conservation is an observable consequence of the restricted contact geometry.
+
+**Add a diagonal normal.** For every interior i,j the new contact takes (i-1,j),(i+1,j) to (i,j+1),(i,j-1), up to ordering. Substitution gives g(i-1)-2g(i)+g(i+1)=h(j-1)-2h(j)+h(j+1). The interior indices can be chosen independently, so both second differences have one common constant. Discrete summation gives
+
+    f(x,y) = a + b x + c y + d (x²+y²).
+
+Conversely each of these four terms works for every permitted contact: a pair stays a pair, velocity components sum to the same vector, and the sum of the two squared normal components is unchanged by exchange while the tangential components are fixed. Independence follows by evaluating on the full grid with L≥2. This proves completeness for additive one-particle functions; arbitrary many-particle invariants are outside the claim.
+
+**A discriminating event.** At i=j=1 the sum of x² changes from 4 to 2, the sum of y² from 2 to 4, and the total squared speed stays 6. This is a model prediction for a specified incoming pair and contact. The independent physical test would measure both incoming and outgoing velocity vectors and the contact normal, with calibrated masses and uncertainties. Compare component exchange and tangential persistence directly before interpreting summed invariants. Selecting events only after checking energy balance would bias that test.
+
+**Exact computational control.** The accompanying standard-library script constructs pair updates by integer arithmetic, identifies duplicate or reversed constraints, and computes the rank over rational numbers. For grid sides of 3, 4, 5 and 6 velocity values, one-normal dimensions were 5, 7, 9 and 11. Adding the diagonal gave 4 throughout. For the largest grid, 50 of 275 distinct nontrivial constraints change the separate sum of x². The result was reproduced byte for byte.
+
+**Physical scope.** With equal calibrated mass the four sums are proportional to particle number, the two components of momentum and kinetic energy. The update already encodes reciprocal elastic contact, with an ordinary Euclidean projection metric. It is an independent way to specify an operator in the mathematical construction; its applicability to a physical experiment remains an empirical assumption. The proof derives the complete list conditional on that operator. The Euclidean metric, elasticity, and existence of the two contact operators do not follow from distinguishability alone. Missing allowed transitions in a limited sample can enlarge the inferred nullspace. No novelty or priority claim; discrete velocity models and additional collision invariants have an established literature, e.g. [Bobylev, Vinerean and Windfäll (2010)](https://doi.org/10.3934/krm.2010.3.35).
+
+Protocol 904931a3. Run python3 contact_invariants.py and compare the output to contact_invariants.json. No experimental data were generated or fitted.
