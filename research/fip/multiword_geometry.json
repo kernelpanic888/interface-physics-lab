@@ -1,0 +1,134 @@
+{
+  "ranks": {
+    "2": {
+      "words": 4,
+      "rank": 2,
+      "full_rank": 2,
+      "norm": 7.850462293418876e-17
+    },
+    "3": {
+      "words": 8,
+      "rank": 4,
+      "full_rank": 4,
+      "norm": 0.0
+    },
+    "4": {
+      "words": 15,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 0.7559289460184544
+    },
+    "5": {
+      "words": 19,
+      "rank": 4,
+      "full_rank": 4,
+      "norm": 0.0
+    },
+    "6": {
+      "words": 31,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 1.0655308978114149
+    },
+    "7": {
+      "words": 24,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 1.1256729387479856
+    },
+    "8": {
+      "words": 31,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 1.1068989227681203
+    },
+    "9": {
+      "words": 11,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 0.6298366572977735
+    },
+    "10": {
+      "words": 23,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 2.2899490247207317
+    },
+    "11": {
+      "words": 12,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 0.8350482413373678
+    },
+    "12": {
+      "words": 24,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 1.2804994813788544
+    },
+    "13": {
+      "words": 11,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 0.7439038587602431
+    },
+    "14": {
+      "words": 12,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 0.7930001706585604
+    },
+    "18": {
+      "words": 13,
+      "rank": 3,
+      "full_rank": 4,
+      "norm": 0.886379481967212
+    },
+    "19": {
+      "words": 12,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 3.0515413685204793
+    },
+    "20": {
+      "words": 24,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 1.4290834867402475
+    },
+    "21": {
+      "words": 11,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 2.6278451944916754
+    },
+    "22": {
+      "words": 12,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 1.0080065329242698
+    },
+    "34": {
+      "words": 13,
+      "rank": 4,
+      "full_rank": 5,
+      "norm": 0.6666666666666667
+    }
+  },
+  "best": {
+    "length": 19,
+    "norm": 3.0515413685204793,
+    "weights": {
+      "xxxxxxxxxxxxxxxxxxx": 0.09175485281679992,
+      "xxxxxxxxxxxxxxxxxxy": -0.13500732306042038,
+      "xxxyxyxyxyxyxyxyxyx": 0.11871609216741966,
+      "xxyyyyyyyyyyyyyyyyx": -0.1079068424201167,
+      "xxyyyyyyyyyyyyyyyyy": 0.030370072405470395,
+      "xyxyxyxyxyxyxyxyxxx": 0.11871609216741966,
+      "xyyyyyyyyyyyyyyyyxx": -0.1079068424201167,
+      "yxxxxxxxxxxxxxxxxxx": -0.13500732306042038,
+      "yxyxyxyxyxyxyxyxyxx": 0.0959011489984942,
+      "yyyyyyyyyyyyyyyyyxx": 0.030370072405470395
+    }
+  }
+}

@@ -21,7 +21,7 @@ def probability(word, e, d):
     return (1+state[2])/2
 
 
-def select(directory, strict):
+def shared_menu(directory):
     menus = []
     for ref in json.loads((root/'ion_readout_transfer.json').read_text())['rows']:
         path=directory/ref['file']
@@ -33,8 +33,12 @@ def select(directory, strict):
                 if w and len(w)>=2 and 'i' not in w:
                     words.add(w)
         menus.append(words)
+    return set.intersection(*menus)
+
+
+def select(directory, strict):
     groups=defaultdict(list)
-    menu=set.intersection(*menus)
+    menu=shared_menu(directory)
     h=1e-6
     for w in sorted(menu):
         p=probability(w,0,0)
