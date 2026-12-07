@@ -1,0 +1,192 @@
+{
+  "files": {
+    "2014_04_17-compensatedTraining.txt": {
+      "missing": "insufficient target repeats"
+    },
+    "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt": {
+      "missing": "insufficient target repeats"
+    },
+    "2015_02_09-GSTCompensatedDrift_condensed.txt": {
+      "refit": {
+        "point": -0.005640740010576647,
+        "quantiles": [
+          -0.010443517150939871,
+          0.0,
+          0.0172426884093634
+        ],
+        "fraction_below_zero": 0.422119140625
+      },
+      "target_only": {
+        "point": -0.005640740010576647,
+        "quantiles": [
+          -0.006483941912105738,
+          -0.0042887082419731,
+          0.007011189913158595
+        ],
+        "fraction_below_zero": 0.774658203125
+      },
+      "fits": {
+        "orthogonal": {
+          "boundary_fraction": 0.0,
+          "tilt_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "free": {
+          "boundary_fraction": 0.0,
+          "tilt_deg": [
+            -0.35000000000000003,
+            -0.1,
+            0.2
+          ]
+        }
+      }
+    },
+    "2015_03_02-GST_condensed.txt": {
+      "refit": {
+        "point": -0.00471488641979444,
+        "quantiles": [
+          -0.013346206232418951,
+          0.00421149087896195,
+          0.02839505446694048
+        ],
+        "fraction_below_zero": 0.27099609375
+      },
+      "target_only": {
+        "point": -0.00471488641979444,
+        "quantiles": [
+          -0.004714886419794444,
+          -0.003995724245731053,
+          0.0040280369526118544
+        ],
+        "fraction_below_zero": 0.70166015625
+      },
+      "fits": {
+        "orthogonal": {
+          "boundary_fraction": 0.0,
+          "tilt_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "free": {
+          "boundary_fraction": 0.0,
+          "tilt_deg": [
+            -0.4,
+            -0.05,
+            0.30000000000000004
+          ]
+        }
+      }
+    },
+    "2015_03_19-GSTBest_condensed.txt": {
+      "refit": {
+        "point": 0.025271574067764382,
+        "quantiles": [
+          -0.023235650713994027,
+          0.020538254067445957,
+          0.10894421569056978
+        ],
+        "fraction_below_zero": 0.211181640625
+      },
+      "target_only": {
+        "point": 0.025271574067764382,
+        "quantiles": [
+          -0.024120168750384918,
+          0.021116382037181955,
+          0.029658020702055254
+        ],
+        "fraction_below_zero": 0.135498046875
+      },
+      "fits": {
+        "orthogonal": {
+          "boundary_fraction": 0.0,
+          "tilt_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "free": {
+          "boundary_fraction": 0.017822265625,
+          "tilt_deg": [
+            -1.25,
+            -0.30000000000000004,
+            1.1
+          ]
+        }
+      }
+    },
+    "2015_03_30-GST_BB1_XYXY_8192_condensed.txt": {
+      "refit": {
+        "point": -0.011540130811193629,
+        "quantiles": [
+          -0.025741761787431514,
+          0.005958283288521757,
+          0.14179655492967
+        ],
+        "fraction_below_zero": 0.335693359375
+      },
+      "target_only": {
+        "point": -0.011540130811193629,
+        "quantiles": [
+          -0.01434044787584978,
+          -0.009780413658316146,
+          0.01105941345135441
+        ],
+        "fraction_below_zero": 0.6787109375
+      },
+      "fits": {
+        "orthogonal": {
+          "boundary_fraction": 0.0,
+          "tilt_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "free": {
+          "boundary_fraction": 0.04736328125,
+          "tilt_deg": [
+            -0.5,
+            0.15000000000000002,
+            2.0
+          ]
+        }
+      }
+    }
+  },
+  "refit": {
+    "point": 0.0008439542065499166,
+    "quantiles": [
+      -0.006685081066474601,
+      0.009674571125231759,
+      0.04601561877256908
+    ],
+    "fraction_below_zero": 0.1533203125
+  },
+  "target_only": {
+    "point": 0.0008439542065499166,
+    "quantiles": [
+      -0.009145844119923393,
+      0.0022727392650006965,
+      0.009099352953526646
+    ],
+    "fraction_below_zero": 0.241943359375
+  },
+  "half_quantiles": [
+    [
+      -0.005915790101255806,
+      0.009736813903675024,
+      0.04471932090227281
+    ],
+    [
+      -0.007478952523554164,
+      0.009583670672003674,
+      0.04696260577147949
+    ]
+  ]
+}

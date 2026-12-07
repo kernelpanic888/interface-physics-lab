@@ -62,9 +62,10 @@ def analyze(counts):
     return result
 
 
-files={}
-for ref in json.loads((root/'ion_readout_transfer.json').read_text())['rows']:
-    path=Path(sys.argv[1])/ref['file']
-    assert hashlib.sha256(path.read_bytes()).hexdigest()==ref['sha256']
-    files[path.name]=analyze(read(path,515))
-print(json.dumps(files,indent=2))
+if __name__ == "__main__":
+    files={}
+    for ref in json.loads((root/'ion_readout_transfer.json').read_text())['rows']:
+        path=Path(sys.argv[1])/ref['file']
+        assert hashlib.sha256(path.read_bytes()).hexdigest()==ref['sha256']
+        files[path.name]=analyze(read(path,515))
+    print(json.dumps(files,indent=2))
