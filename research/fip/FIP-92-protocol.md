@@ -1,0 +1,3 @@
+# Does phase transfer between nominal quarter-turn axes?
+
+Freeze lengths 128, 256, 512 for all six FIP-37 files. Construct FIP-90 four-word phasors separately for pure X and pure Y; normalize each to its own n=0 phase. Predict Y direction from same-length X, with zero relative phase as nominal control. Report principal Y−X angle, chord errors, radii, all missing words and equal-file averages. February 512 is the primary contrast, other rows descriptive. For count uncertainty use 20,000 Jeffreys beta draws per unique word and reuse the empty word between axes; unwrap the difference locally around its point estimate. Angles are observable proxies modulo 360 degrees. Agreement alone cannot identify a common physical drive mechanism.
