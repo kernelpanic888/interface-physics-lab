@@ -1,0 +1,78 @@
+{
+  "width": 0.32435999223079093,
+  "anchor": -0.03,
+  "anchor_contrast": 1.7578061037125334,
+  "orientation": -1,
+  "tests": [
+    {
+      "command": -0.027,
+      "measured": 1.9296922413492916,
+      "predicted": 1,
+      "agrees": true,
+      "excludes_zero": true
+    },
+    {
+      "command": -0.021,
+      "measured": 1.828134417926052,
+      "predicted": 1,
+      "agrees": true,
+      "excludes_zero": true
+    },
+    {
+      "command": -0.015,
+      "measured": 1.4374639961884732,
+      "predicted": 1,
+      "agrees": true,
+      "excludes_zero": true
+    },
+    {
+      "command": -0.009,
+      "measured": 0.7812553437338328,
+      "predicted": 1,
+      "agrees": true,
+      "excludes_zero": true
+    },
+    {
+      "command": -0.003,
+      "measured": 0.14842091175473243,
+      "predicted": 1,
+      "agrees": true,
+      "excludes_zero": false
+    },
+    {
+      "command": 0.003,
+      "measured": -0.5390761929131181,
+      "predicted": -1,
+      "agrees": true,
+      "excludes_zero": true
+    },
+    {
+      "command": 0.009,
+      "measured": -1.2031405389302603,
+      "predicted": -1,
+      "agrees": true,
+      "excludes_zero": true
+    },
+    {
+      "command": 0.015,
+      "measured": -1.742176249011312,
+      "predicted": -1,
+      "agrees": true,
+      "excludes_zero": true
+    },
+    {
+      "command": 0.021,
+      "measured": -1.8906093865813285,
+      "predicted": -1,
+      "agrees": true,
+      "excludes_zero": true
+    },
+    {
+      "command": 0.027,
+      "measured": -1.7421730913504108,
+      "predicted": -1,
+      "agrees": true,
+      "excludes_zero": true
+    }
+  ]
+}

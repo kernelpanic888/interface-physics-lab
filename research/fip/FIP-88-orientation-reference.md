@@ -1,0 +1,15 @@
+# What one reference measurement fixes in a mirrored scan
+
+Start with a +Z state, two same-axis pulse trains of opposite sign, a shared terminal X rotation of angle φ, and a Z readout. A train of n pulses of magnitude π+ε gives z± = cos(φ ± n(π+ε)). Subtraction gives
+
+    z+ − z− = −2 (−1)^n sin(φ) sin(nε).
+
+The measurement protocol specifies the operators and observable independently of the observed ordering. Inside |nε|<π, with sin(φ) nonzero and fixed n, the contrast changes sign with ε. If ε is strictly monotone with command within that interval and its zero is known, one labeled, nonzero contrast away from the zero fixes the orientation for the interval. Any common strictly increasing transformation of both expected readouts at the same command preserves this order; an unknown fixed branch swap reverses every sign together. Without a phase or label reference, the two global orientations yield the same crossing. A known, fully calibrated phase and label convention already fixes that bit without the anchor. Nothing here determines the crossing from a single measurement.
+
+The restrictions matter. With φ=0 the difference vanishes. At nε=0.9π and 1.1π, offsets have the same sign but contrasts have opposite signs. With true readings +0.01 and −0.01 a branch-dependent +0.03 bias on the second reading flips their order. Independent branch distortions and unknown crossing drift therefore defeat inference from one anchor alone.
+
+**Observed check.** Reuse the fitted FIP-86 crossing (−0.001579 in command units) and only the lowest command (−0.030) to orient the rule. The observed anchor contrast is +1.758. All ten interleaved settings have the predicted observed contrast sign. These are the same ten outcomes already used to evaluate FIP-86. The result checks the ordinal reduction and supplies no additional hardware replication. None of the repeat summaries in FIP-87 measures orientation in a second scan.
+
+**Sampling sensitivity.** Conditional on independent bounded ±1 outcomes with 256 shots for each branch and uncorrected sample means, a two-sided Hoeffding bound on each difference is 2 exp(−256 t²/4). A union bound over 21 commands gives a simultaneous 95% half-width of 0.3244 in Z-contrast units. The anchor and nine of ten held-out contrasts exclude zero. At command −0.003 the measured +0.148 does not. This checks signs of mean readouts only. Unknown drift, systematic readout bias, processing or uncertainty in the fitted physical crossing are outside this calculation. Figure coordinates were digitized; this calculation does not reconstruct individual shots.
+
+[Hardware source, Fig. 3.1(b)](https://publica-rest.fraunhofer.de/server/api/core/bitstreams/49f59dc1-ef76-4e94-9a25-1e35db7cc0cf/content#page=46). Reproduce with mirror_orientation.py and the unchanged mirror_scan.json. Next acquisition needs tagged branch outcomes at a reference and at held-out commands on both sides, plus an independent crossing estimate or bounds. Reacquire the reference after the run to test orientation drift.
