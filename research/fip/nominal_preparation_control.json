@@ -1,0 +1,1736 @@
+{
+  "primary": {
+    "calibrated": {
+      "rmse": 0.12129527799181314,
+      "corrected_mse": 0.0033417812381411668,
+      "outside": 4
+    },
+    "nominal": {
+      "rmse": 0.12366333926092363,
+      "corrected_mse": 0.003040353901280932,
+      "outside": 9
+    }
+  },
+  "all": {
+    "calibrated": {
+      "rmse": 0.11754219719663568,
+      "corrected_mse": 0.003176118022942237,
+      "outside": 8
+    },
+    "nominal": {
+      "rmse": 0.11983852882390435,
+      "corrected_mse": 0.0029197487302061523,
+      "outside": 13
+    }
+  },
+  "by_file": {
+    "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt": {
+      "calibrated": {
+        "rmse": 0.059683564931604365,
+        "corrected_mse": 0.0011542130435148329,
+        "outside": 0
+      },
+      "nominal": {
+        "rmse": 0.04657551315504725,
+        "corrected_mse": -0.00042742980448707576,
+        "outside": 0
+      }
+    },
+    "2015_02_09-GSTCompensatedDrift_condensed.txt": {
+      "calibrated": {
+        "rmse": 0.039752418389031985,
+        "corrected_mse": -0.0006692019547784384,
+        "outside": 0
+      },
+      "nominal": {
+        "rmse": 0.04094130525753275,
+        "corrected_mse": -0.0007501035196687349,
+        "outside": 3
+      }
+    },
+    "2015_03_02-GST_condensed.txt": {
+      "calibrated": {
+        "rmse": 0.10365343282929693,
+        "corrected_mse": 0.005969408854695412,
+        "outside": 0
+      },
+      "nominal": {
+        "rmse": 0.09252294648800452,
+        "corrected_mse": 0.003410973844830833,
+        "outside": 2
+      }
+    },
+    "2015_03_19-GSTBest_condensed.txt": {
+      "calibrated": {
+        "rmse": 0.19931547927836654,
+        "corrected_mse": 0.005668584547541413,
+        "outside": 2
+      },
+      "nominal": {
+        "rmse": 0.20873770280289225,
+        "corrected_mse": 0.006879699248120302,
+        "outside": 2
+      }
+    },
+    "2015_03_30-GST_BB1_XYXY_8192_condensed.txt": {
+      "calibrated": {
+        "rmse": 0.13397628598961805,
+        "corrected_mse": 0.004585901699732614,
+        "outside": 2
+      },
+      "nominal": {
+        "rmse": 0.14312831406019666,
+        "corrected_mse": 0.006088629737609336,
+        "outside": 2
+      }
+    }
+  },
+  "by_prep": {
+    "xx": {
+      "calibrated": {
+        "rmse": 0.1539100401730859,
+        "corrected_mse": 0.011027765105541758,
+        "outside": 2
+      },
+      "nominal": {
+        "rmse": 0.15145708776120903,
+        "corrected_mse": 0.009441964085670228,
+        "outside": 4
+      }
+    },
+    "yyy": {
+      "calibrated": {
+        "rmse": 0.09862055237297288,
+        "corrected_mse": -0.0009282097993036063,
+        "outside": 2
+      },
+      "nominal": {
+        "rmse": 0.10509279154619039,
+        "corrected_mse": -0.0005160962011575661,
+        "outside": 5
+      }
+    }
+  },
+  "rows": [
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "",
+      "word": "xx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.9255527371352243,
+        "sq": 0.004529883029580625,
+        "corrected": 0.0028354665515812425
+      },
+      "nominal": {
+        "forecast": 0.9392857142857143,
+        "sq": 0.002869897959183671,
+        "corrected": 0.001004864311315922
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "x",
+      "word": "xxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.4763920718094781,
+        "sq": 0.0030209863741219303,
+        "corrected": 0.00123555163933726
+      },
+      "nominal": {
+        "forecast": 0.46785714285714297,
+        "sq": 0.002155612244897969,
+        "corrected": 0.0003152658913027674
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "y",
+      "word": "xxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.6036817818776066,
+        "sq": 0.013086460280488783,
+        "corrected": 0.009744045918896018
+      },
+      "nominal": {
+        "forecast": 0.5714285714285715,
+        "sq": 0.006747448979591853,
+        "corrected": 0.0031810950186526386
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "",
+      "word": "yyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.47821292269513044,
+        "sq": 1.2852646334030738e-07,
+        "corrected": -0.003265889328395774
+      },
+      "nominal": {
+        "forecast": 0.5,
+        "sq": 0.00045918367346938686,
+        "corrected": -0.0030902092019603547
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "x",
+      "word": "yyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5445457263330603,
+        "sq": 0.002315260596102577,
+        "corrected": 0.0005563465123191633
+      },
+      "nominal": {
+        "forecast": 0.5285714285714285,
+        "sq": 0.0010331632653061186,
+        "corrected": -0.0008331504644868736
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "y",
+      "word": "yyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.06882800591465257,
+        "sq": 0.003805057578998535,
+        "corrected": 0.002149109871169283
+      },
+      "nominal": {
+        "forecast": 0.042857142857142955,
+        "sq": 0.0012755102040816395,
+        "corrected": -0.0005680820715382856
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "",
+      "word": "xxxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": -0.0439690347840622,
+        "sq": 0.003393615789182624,
+        "corrected": 0.0017170460786476182
+      },
+      "nominal": {
+        "forecast": -0.06071428571428567,
+        "sq": 0.005624999999999994,
+        "corrected": 0.0037795333187038193
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "x",
+      "word": "xxxxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.5623762193038763,
+        "sq": 0.0026689553822152722,
+        "corrected": 0.000832518844076577
+      },
+      "nominal": {
+        "forecast": 0.5714285714285713,
+        "sq": 0.0036862244897959058,
+        "corrected": 0.0017910174822617093
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "y",
+      "word": "xxxxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5414320175634306,
+        "sq": 0.0002700112012048908,
+        "corrected": -0.0030836783044204115
+      },
+      "nominal": {
+        "forecast": 0.5071428571428573,
+        "sq": 0.00031887755102040196,
+        "corrected": -0.0032599114914783176
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "",
+      "word": "yyyxx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.46191315844362185,
+        "sq": 0.004443324976431651,
+        "corrected": 0.0011704137907617516
+      },
+      "nominal": {
+        "forecast": 0.43571428571428567,
+        "sq": 0.008622448979591848,
+        "corrected": 0.0050637297929924776
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "x",
+      "word": "yyyxxx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.44702617306909415,
+        "sq": 0.005535716881642353,
+        "corrected": 0.0037350031169686784
+      },
+      "nominal": {
+        "forecast": 0.4642857142857142,
+        "sq": 0.0032653061224489945,
+        "corrected": 0.001352132250749777
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "y",
+      "word": "yyyxxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.027872307617601684,
+        "sq": 0.00010030352517913634,
+        "corrected": -0.0015791483236570125
+      },
+      "nominal": {
+        "forecast": 6.245004513516506e-17,
+        "sq": 0.0003188775510204059,
+        "corrected": -0.0015460646624241114
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "",
+      "word": "xxyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.05374580853288071,
+        "sq": 0.00251746840451617,
+        "corrected": 0.0008501223483667198
+      },
+      "nominal": {
+        "forecast": 0.04285714285714283,
+        "sq": 0.0015433673469387732,
+        "corrected": -0.0002948760149220999
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "x",
+      "word": "xxyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.50935792108968,
+        "sq": 0.0007406597056296562,
+        "corrected": -0.001093099337239693
+      },
+      "nominal": {
+        "forecast": 0.49999999999999994,
+        "sq": 0.0003188775510204064,
+        "corrected": -0.0015705690878501954
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "y",
+      "word": "xxyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.45190991680640324,
+        "sq": 0.008933776071584703,
+        "corrected": 0.0055892813753178824
+      },
+      "nominal": {
+        "forecast": 0.48571428571428565,
+        "sq": 0.003686224489795919,
+        "corrected": 0.00011694462731329193
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "",
+      "word": "yyyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.573999077676403,
+        "sq": 0.003565685767428451,
+        "corrected": 0.0002751176388523821
+      },
+      "nominal": {
+        "forecast": 0.5535714285714286,
+        "sq": 0.0015433673469387775,
+        "corrected": -0.0020338673103650036
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "x",
+      "word": "yyyyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.4975901725556925,
+        "sq": 0.0008840530550548343,
+        "corrected": -0.0008973627321029961
+      },
+      "nominal": {
+        "forecast": 0.4821428571428571,
+        "sq": 0.00020408163265305977,
+        "corrected": -0.0016844049447736096
+      }
+    },
+    {
+      "file": "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "y",
+      "word": "yyyyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.9286896389135798,
+        "sq": 0.0036718843505054023,
+        "corrected": 0.002008720062371668
+      },
+      "nominal": {
+        "forecast": 0.9571428571428571,
+        "sq": 0.0010331632653061312,
+        "corrected": -0.0008167837027283943
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "",
+      "word": "xx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.9564345826582471,
+        "sq": 0.0007235427878804507,
+        "corrected": -0.00086486333905927
+      },
+      "nominal": {
+        "forecast": 0.97,
+        "sq": 0.0001777777777777771,
+        "corrected": -0.0015696023782980312
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "x",
+      "word": "xxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.4970495379683946,
+        "sq": 0.0004154614425028032,
+        "corrected": -0.0012710290933794417
+      },
+      "nominal": {
+        "forecast": 0.48666666666666664,
+        "sq": 9.999999999999865e-05,
+        "corrected": -0.0016363433667781506
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "y",
+      "word": "xxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5040998401506323,
+        "sq": 1.6808689260736044e-05,
+        "corrected": -0.0031117279433479084
+      },
+      "nominal": {
+        "forecast": 0.47,
+        "sq": 0.0009000000000000016,
+        "corrected": -0.002437904124860645
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "",
+      "word": "yyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.4603473357742484,
+        "sq": 0.0003862272111701356,
+        "corrected": -0.0026869353337271766
+      },
+      "nominal": {
+        "forecast": 0.48333333333333334,
+        "sq": 1.1111111111111254e-05,
+        "corrected": -0.003330063173541434
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "x",
+      "word": "yyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.49679759996778516,
+        "sq": 0.00039477981148460396,
+        "corrected": -0.0012444894794167547
+      },
+      "nominal": {
+        "forecast": 0.4799999999999999,
+        "sq": 0.0013444444444444537,
+        "corrected": -0.00039264214046821856
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "y",
+      "word": "yyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.021471321846498984,
+        "sq": 0.0002191778149937358,
+        "corrected": -0.001383614897712081
+      },
+      "nominal": {
+        "forecast": -0.00666666666666653,
+        "sq": 0.00017777777777777415,
+        "corrected": -0.0016075065031586808
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "",
+      "word": "xxxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.02924292772780869,
+        "sq": 0.0006713070816862289,
+        "corrected": -0.000902492104722076
+      },
+      "nominal": {
+        "forecast": 0.016666666666666753,
+        "sq": 0.00017777777777778006,
+        "corrected": -0.0015567447045707894
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "x",
+      "word": "xxxxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.4801382984103947,
+        "sq": 0.0018658110419938895,
+        "corrected": 0.0001358104385768787
+      },
+      "nominal": {
+        "forecast": 0.4933333333333333,
+        "sq": 0.0009000000000000016,
+        "corrected": -0.0008874767744332944
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "y",
+      "word": "xxxxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5716384075268787,
+        "sq": 0.006664829583524727,
+        "corrected": 0.0035342064978490895
+      },
+      "nominal": {
+        "forecast": 0.54,
+        "sq": 0.0025000000000000044,
+        "corrected": -0.000840282422891114
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "",
+      "word": "yyyxx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5386831050689181,
+        "sq": 0.0038460386321002497,
+        "corrected": 0.0007756593869138006
+      },
+      "nominal": {
+        "forecast": 0.5166666666666666,
+        "sq": 0.0015999999999999983,
+        "corrected": -0.0017380899293942787
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "x",
+      "word": "yyyxxx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5209671973384391,
+        "sq": 0.0008429036303851401,
+        "corrected": -0.000817710514431253
+      },
+      "nominal": {
+        "forecast": 0.54,
+        "sq": 0.00010000000000000129,
+        "corrected": -0.0016663693794128564
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "y",
+      "word": "yyyxxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.08217132836630968,
+        "sq": 0.005208700638157697,
+        "corrected": 0.0036300704831165875
+      },
+      "nominal": {
+        "forecast": 0.05666666666666675,
+        "sq": 0.002177777777777785,
+        "corrected": 0.00042147900408770673
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "",
+      "word": "xxyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.0008040370599615848,
+        "sq": 6.464755937916691e-07,
+        "corrected": -0.0015995974536915844
+      },
+      "nominal": {
+        "forecast": -0.013333333333333308,
+        "sq": 0.0001777777777777771,
+        "corrected": -0.0015855072463768123
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "x",
+      "word": "xxyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.49117015771290096,
+        "sq": 1.369269073061667e-06,
+        "corrected": -0.0016556425945765127
+      },
+      "nominal": {
+        "forecast": 0.4799999999999998,
+        "sq": 0.00010000000000000392,
+        "corrected": -0.0016042363433667742
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "y",
+      "word": "xxyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5163831067817307,
+        "sq": 0.00317905473036005,
+        "corrected": 5.3362825812856406e-05
+      },
+      "nominal": {
+        "forecast": 0.5533333333333335,
+        "sq": 0.008711111111111119,
+        "corrected": 0.005375473801560766
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "",
+      "word": "yyyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5002105973969149,
+        "sq": 0.0010971156359137067,
+        "corrected": -0.0019685539745176368
+      },
+      "nominal": {
+        "forecast": 0.4766666666666667,
+        "sq": 0.0032111111111111086,
+        "corrected": -0.00012203641768859406
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "x",
+      "word": "yyyyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.4978210380328369,
+        "sq": 0.00024063130548980315,
+        "corrected": -0.0013680221995018421
+      },
+      "nominal": {
+        "forecast": 0.4799999999999999,
+        "sq": 0.0011111111111111144,
+        "corrected": -0.0005928651059085811
+      }
+    },
+    {
+      "file": "2015_02_09-GSTCompensatedDrift_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "y",
+      "word": "yyyyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.9950282523172207,
+        "sq": 2.5283321365635842e-05,
+        "corrected": -0.0015258321696677217
+      },
+      "nominal": {
+        "forecast": 1.0266666666666666,
+        "sq": 0.0013444444444444445,
+        "corrected": -0.00038089929394277233
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "",
+      "word": "xx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.9093613070347423,
+        "sq": 0.006971554599681277,
+        "corrected": 0.0036844162884055423
+      },
+      "nominal": {
+        "forecast": 0.9214285714285715,
+        "sq": 0.005102040816326534,
+        "corrected": 0.001477756570254004
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "x",
+      "word": "xxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.5308198828494842,
+        "sq": 0.006531853463804348,
+        "corrected": 0.003006442971592397
+      },
+      "nominal": {
+        "forecast": 0.5214285714285714,
+        "sq": 0.005102040816326526,
+        "corrected": 0.0014777565702539961
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "y",
+      "word": "xxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.6088774788552914,
+        "sq": 0.01697966674058058,
+        "corrected": 0.010256905465847028
+      },
+      "nominal": {
+        "forecast": 0.5785714285714285,
+        "sq": 0.009999999999999974,
+        "corrected": 0.0028270444868594667
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "",
+      "word": "yyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.42161625020199855,
+        "sq": 0.02035457598193465,
+        "corrected": 0.013791193825641639
+      },
+      "nominal": {
+        "forecast": 0.44285714285714284,
+        "sq": 0.014744897959183677,
+        "corrected": 0.007607546615768613
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "x",
+      "word": "yyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5010108197983634,
+        "sq": 0.0008751094186120586,
+        "corrected": -0.002564515855997529
+      },
+      "nominal": {
+        "forecast": 0.48571428571428577,
+        "sq": 0.00020408163265306294,
+        "corrected": -0.003437821171634119
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "y",
+      "word": "yyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.09507011914613961,
+        "sq": 0.00903832755446118,
+        "corrected": 0.00573410935778421
+      },
+      "nominal": {
+        "forecast": 0.07142857142857117,
+        "sq": 0.005102040816326495,
+        "corrected": 0.0014182939362795124
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "",
+      "word": "xxxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": -0.017655558216741217,
+        "sq": 0.0003117187359447383,
+        "corrected": -0.0029768950420010825
+      },
+      "nominal": {
+        "forecast": -0.03571428571428581,
+        "sq": 0.0012755102040816395,
+        "corrected": -0.0023542798414329692
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "x",
+      "word": "xxxxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.5199316835736383,
+        "sq": 0.00016355408147664653,
+        "corrected": -0.0034546007987879676
+      },
+      "nominal": {
+        "forecast": 0.5285714285714286,
+        "sq": 0.00045918367346938925,
+        "corrected": -0.0032704448685949186
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "y",
+      "word": "xxxxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.6766196345879959,
+        "sq": 0.03119449532199719,
+        "corrected": 0.024514338957966314
+      },
+      "nominal": {
+        "forecast": 0.6499999999999999,
+        "sq": 0.022499999999999975,
+        "corrected": 0.015375128468653623
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "",
+      "word": "yyyxx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.45581234609538684,
+        "sq": 0.006384319954862158,
+        "corrected": -0.00020149219593940115
+      },
+      "nominal": {
+        "forecast": 0.42857142857142855,
+        "sq": 0.011479591836734696,
+        "corrected": 0.004318749082366761
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "x",
+      "word": "yyyxxx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.448136057087893,
+        "sq": 0.0009263118373408114,
+        "corrected": -0.0025982059921706374
+      },
+      "nominal": {
+        "forecast": 0.4642857142857143,
+        "sq": 0.00020408163265306137,
+        "corrected": -0.003539127881368374
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "y",
+      "word": "yyyxxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.16244174947515222,
+        "sq": 0.026387321972548117,
+        "corrected": 0.023128298223792074
+      },
+      "nominal": {
+        "forecast": 0.1428571428571428,
+        "sq": 0.020408163265306103,
+        "corrected": 0.016775803846718524
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "",
+      "word": "xxyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.0049518173959884546,
+        "sq": 2.4520495523213878e-05,
+        "corrected": -0.003292737746177856
+      },
+      "nominal": {
+        "forecast": -0.014285714285714346,
+        "sq": 0.00020408163265306294,
+        "corrected": -0.003455439729848772
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "x",
+      "word": "xxyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5837823058729732,
+        "sq": 0.021924138593713473,
+        "corrected": 0.018454766398132642
+      },
+      "nominal": {
+        "forecast": 0.5785714285714285,
+        "sq": 0.020408163265306103,
+        "corrected": 0.016842607546615748
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "y",
+      "word": "xxyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.40913907762762974,
+        "sq": 0.008255707214357894,
+        "corrected": 0.0015436283376116001
+      },
+      "nominal": {
+        "forecast": 0.44285714285714284,
+        "sq": 0.003265306122448982,
+        "corrected": -0.003897371898399645
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "",
+      "word": "yyyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.4346555695832711,
+        "sq": 0.004269894586486723,
+        "corrected": -0.002285542840367725
+      },
+      "nominal": {
+        "forecast": 0.40714285714285714,
+        "sq": 0.008622448979591838,
+        "corrected": 0.0014968433416532086
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "x",
+      "word": "yyyyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5318448090404063,
+        "sq": 0.003650121767169694,
+        "corrected": 0.00021549450515289444
+      },
+      "nominal": {
+        "forecast": 0.5214285714285715,
+        "sq": 0.0025000000000000044,
+        "corrected": -0.0011363970048450986
+      }
+    },
+    {
+      "file": "2015_03_02-GST_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "y",
+      "word": "yyyyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.9805296742370968,
+        "sq": 0.0001519664825782194,
+        "corrected": -0.003124516475539479
+      },
+      "nominal": {
+        "forecast": 1.0071428571428571,
+        "sq": 0.00020408163265305977,
+        "corrected": -0.0034422258111877855
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "",
+      "word": "xx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.8797837215748093,
+        "sq": 0.014451953598402971,
+        "corrected": -0.009135484734763817
+      },
+      "nominal": {
+        "forecast": 0.8999999999999999,
+        "sq": 0.010000000000000007,
+        "corrected": -0.016052631578947367
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "x",
+      "word": "xxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.5719929382053949,
+        "sq": 0.014882276971985289,
+        "corrected": -0.010471273471086834
+      },
+      "nominal": {
+        "forecast": 0.55,
+        "sq": 0.009999999999999995,
+        "corrected": -0.016052631578947377
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "y",
+      "word": "xxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.7267427156705213,
+        "sq": 0.1419350738107993,
+        "corrected": 0.09550101347444315
+      },
+      "nominal": {
+        "forecast": 0.7,
+        "sq": 0.12250000000000003,
+        "corrected": 0.07289473684210529
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "",
+      "word": "yyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.522095983659143,
+        "sq": 0.005197830859779405,
+        "corrected": -0.04179315105943963
+      },
+      "nominal": {
+        "forecast": 0.55,
+        "sq": 0.010000000000000007,
+        "corrected": -0.04105263157894737
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "x",
+      "word": "yyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.32517850976700635,
+        "sq": 0.030562553447284695,
+        "corrected": 0.007567363780381402
+      },
+      "nominal": {
+        "forecast": 0.30000000000000004,
+        "sq": 0.03999999999999998,
+        "corrected": 0.015789473684210506
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "y",
+      "word": "yyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.06659642961970143,
+        "sq": 0.0002754414761217028,
+        "corrected": -0.025253349774885425
+      },
+      "nominal": {
+        "forecast": 0.05,
+        "sq": 0.0,
+        "corrected": -0.028157894736842107
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "",
+      "word": "xxxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": -0.08385832899990417,
+        "sq": 0.007032219342656168,
+        "corrected": -0.016560390830847344
+      },
+      "nominal": {
+        "forecast": -0.10000000000000003,
+        "sq": 0.010000000000000007,
+        "corrected": -0.016052631578947367
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "x",
+      "word": "xxxxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.5355863975686197,
+        "sq": 0.007325031448773835,
+        "corrected": -0.018038216194929645
+      },
+      "nominal": {
+        "forecast": 0.55,
+        "sq": 0.009999999999999995,
+        "corrected": -0.016052631578947377
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "y",
+      "word": "xxxxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.8707007036094964,
+        "sq": 0.10284894129562601,
+        "corrected": 0.05572582661350561
+      },
+      "nominal": {
+        "forecast": 0.85,
+        "sq": 0.08999999999999996,
+        "corrected": 0.03973684210526311
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "",
+      "word": "yyyxx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.47700535317316356,
+        "sq": 0.0005287537826909392,
+        "corrected": -0.04752770138258994
+      },
+      "nominal": {
+        "forecast": 0.45,
+        "sq": 0.0024999999999999988,
+        "corrected": -0.04973684210526316
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "x",
+      "word": "yyyxxx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5286245170911851,
+        "sq": 0.00045691126958504087,
+        "corrected": -0.024157751260000006
+      },
+      "nominal": {
+        "forecast": 0.55,
+        "sq": 3.0814879110195774e-33,
+        "corrected": -0.02605263157894737
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "y",
+      "word": "yyyxxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.21095974899072745,
+        "sq": 0.04450401569423073,
+        "corrected": 0.021840851951641514
+      },
+      "nominal": {
+        "forecast": 0.19999999999999996,
+        "sq": 0.03999999999999998,
+        "corrected": 0.014736842105263138
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "",
+      "word": "xxyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": -0.08385832899990417,
+        "sq": 0.007032219342656168,
+        "corrected": -0.016560390830847344
+      },
+      "nominal": {
+        "forecast": -0.10000000000000003,
+        "sq": 0.010000000000000007,
+        "corrected": -0.016052631578947367
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "x",
+      "word": "xxyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5094414494460883,
+        "sq": 8.914096764303955e-05,
+        "corrected": -0.02553030109670391
+      },
+      "nominal": {
+        "forecast": 0.5,
+        "sq": 0.0,
+        "corrected": -0.02631578947368421
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "y",
+      "word": "xxyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.8510037021917406,
+        "sq": 0.12320359895230812,
+        "corrected": 0.07748991088843779
+      },
+      "nominal": {
+        "forecast": 0.9,
+        "sq": 0.16000000000000003,
+        "corrected": 0.11131578947368424
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "",
+      "word": "yyyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.47700535317316356,
+        "sq": 0.00532821846537459,
+        "corrected": -0.04259665775253787
+      },
+      "nominal": {
+        "forecast": 0.45,
+        "sq": 0.010000000000000007,
+        "corrected": -0.04210526315789473
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "x",
+      "word": "yyyyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5160160871116657,
+        "sq": 0.0011549063352019016,
+        "corrected": -0.023576810201859016
+      },
+      "nominal": {
+        "forecast": 0.5,
+        "sq": 0.0025000000000000044,
+        "corrected": -0.023684210526315783
+      }
+    },
+    {
+      "file": "2015_03_19-GSTBest_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "y",
+      "word": "yyyyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 1.2550502224555946,
+        "sq": 0.09305563822020775,
+        "corrected": 0.06823133031603346
+      },
+      "nominal": {
+        "forecast": 1.3,
+        "sq": 0.12250000000000003,
+        "corrected": 0.09500000000000003
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "",
+      "word": "xx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.8578142447568416,
+        "sq": 0.020216788994067342,
+        "corrected": 0.011330659116276388
+      },
+      "nominal": {
+        "forecast": 0.86,
+        "sq": 0.019600000000000003,
+        "corrected": 0.009795918367346942
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "x",
+      "word": "xxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.5066376667669523,
+        "sq": 0.02150260531485575,
+        "corrected": 0.011968696375564317
+      },
+      "nominal": {
+        "forecast": 0.5,
+        "sq": 0.019600000000000003,
+        "corrected": 0.009795918367346942
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "branch": "",
+      "readout": "y",
+      "word": "xxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.4952472754890206,
+        "sq": 0.0020028063511556195,
+        "corrected": -0.01698339257895181
+      },
+      "nominal": {
+        "forecast": 0.45999999999999996,
+        "sq": 0.006400000000000012,
+        "corrected": -0.013861224489795905
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "",
+      "word": "yyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.28868032167372726,
+        "sq": 0.07361436784707215,
+        "corrected": 0.055328445929144494
+      },
+      "nominal": {
+        "forecast": 0.29999999999999993,
+        "sq": 0.06760000000000006,
+        "corrected": 0.04773877551020415
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "x",
+      "word": "yyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5536925961592672,
+        "sq": 0.0006920794968393982,
+        "corrected": -0.008789208153571693
+      },
+      "nominal": {
+        "forecast": 0.54,
+        "sq": 0.0015999999999999983,
+        "corrected": -0.008440816326530614
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "branch": "",
+      "readout": "y",
+      "word": "yyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.04995683104683135,
+        "sq": 0.002495684968241653,
+        "corrected": -0.006622865879670139
+      },
+      "nominal": {
+        "forecast": 0.020000000000000018,
+        "sq": 0.0004000000000000007,
+        "corrected": -0.009763265306122447
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "",
+      "word": "xxxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": -0.21937780980769062,
+        "sq": 0.04812662343601928,
+        "corrected": 0.03943577734132102
+      },
+      "nominal": {
+        "forecast": -0.24,
+        "sq": 0.0576,
+        "corrected": 0.048
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "x",
+      "word": "xxxxx",
+      "disjoint": false,
+      "calibrated": {
+        "forecast": 0.6208421962137977,
+        "sq": 0.04877127562853349,
+        "corrected": 0.039418795359117915
+      },
+      "nominal": {
+        "forecast": 0.64,
+        "sq": 0.0576,
+        "corrected": 0.048
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "branch": "xx",
+      "readout": "y",
+      "word": "xxxxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.42030768615833536,
+        "sq": 0.003563172331771789,
+        "corrected": -0.015234151548161325
+      },
+      "nominal": {
+        "forecast": 0.38,
+        "sq": 0.009999999999999995,
+        "corrected": -0.010040816326530616
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "",
+      "word": "yyyxx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.37212524559040705,
+        "sq": 0.0007770019333951228,
+        "corrected": -0.017126700007164822
+      },
+      "nominal": {
+        "forecast": 0.34,
+        "sq": 0.0036,
+        "corrected": -0.015869387755102042
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "x",
+      "word": "yyyxxx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.5524628410849141,
+        "sq": 0.02324491791168375,
+        "corrected": 0.013924973345231361
+      },
+      "nominal": {
+        "forecast": 0.5800000000000001,
+        "sq": 0.0324,
+        "corrected": 0.022530612244897958
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "branch": "xx",
+      "readout": "y",
+      "word": "yyyxxy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": -0.023303992310312584,
+        "sq": 0.004007395442424115,
+        "corrected": -0.006001000710979653
+      },
+      "nominal": {
+        "forecast": -0.05999999999999998,
+        "sq": 0.009999999999999995,
+        "corrected": -0.0010612244897959238
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "",
+      "word": "xxyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": -0.13278697686326188,
+        "sq": 0.017632381224484447,
+        "corrected": 0.008640499328147035
+      },
+      "nominal": {
+        "forecast": -0.16000000000000003,
+        "sq": 0.02560000000000001,
+        "corrected": 0.015673469387755115
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "x",
+      "word": "xxyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.6315271956770662,
+        "sq": 0.06326593016516913,
+        "corrected": 0.05390326102610933
+      },
+      "nominal": {
+        "forecast": 0.62,
+        "sq": 0.0576,
+        "corrected": 0.047983673469387755
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "xx",
+      "branch": "yy",
+      "readout": "y",
+      "word": "xxyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.37021311917994004,
+        "sq": 0.01684463443300045,
+        "corrected": -0.0019623223837807492
+      },
+      "nominal": {
+        "forecast": 0.4,
+        "sq": 0.009999999999999995,
+        "corrected": -0.010057142857142862
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "",
+      "word": "yyyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.3172512342550152,
+        "sq": 0.04110706201111472,
+        "corrected": 0.02265429352955347
+      },
+      "nominal": {
+        "forecast": 0.27999999999999997,
+        "sq": 0.05760000000000002,
+        "corrected": 0.037551020408163285
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "x",
+      "word": "yyyyyx",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.4347709919604995,
+        "sq": 0.0020456631682371986,
+        "corrected": -0.0074704556133152085
+      },
+      "nominal": {
+        "forecast": 0.42000000000000004,
+        "sq": 0.003599999999999993,
+        "corrected": -0.006465306122448988
+      }
+    },
+    {
+      "file": "2015_03_30-GST_BB1_XYXY_8192_condensed.txt",
+      "prep": "yyy",
+      "branch": "yy",
+      "readout": "y",
+      "word": "yyyyyy",
+      "disjoint": true,
+      "calibrated": {
+        "forecast": 0.938608733879728,
+        "sq": 1.9356214174167498e-06,
+        "corrected": -0.010058752486333698
+      },
+      "nominal": {
+        "forecast": 0.9600000000000001,
+        "sq": 0.00040000000000000517,
+        "corrected": -0.010677551020408158
+      }
+    }
+  ]
+}
