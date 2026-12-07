@@ -1,0 +1,360 @@
+{
+  "design": {
+    "1": {
+      "derivative_per_radian": [
+        0.0,
+        1.9999999999742446
+      ],
+      "cases": [
+        {
+          "error_deg": -1,
+          "tilt_deg": -0.3,
+          "contrast": -0.008635719159425848
+        },
+        {
+          "error_deg": -1,
+          "tilt_deg": 0,
+          "contrast": 0.0018264058370952019
+        },
+        {
+          "error_deg": -1,
+          "tilt_deg": 0.3,
+          "contrast": 0.01228843069062524
+        },
+        {
+          "error_deg": 0,
+          "tilt_deg": -0.3,
+          "contrast": -0.010471640571620144
+        },
+        {
+          "error_deg": 0,
+          "tilt_deg": 0,
+          "contrast": 0.0
+        },
+        {
+          "error_deg": 0,
+          "tilt_deg": 0.3,
+          "contrast": 0.010471640571620144
+        },
+        {
+          "error_deg": 1,
+          "tilt_deg": -0.3,
+          "contrast": -0.008635719159425903
+        },
+        {
+          "error_deg": 1,
+          "tilt_deg": 0,
+          "contrast": 0.0018264058370950353
+        },
+        {
+          "error_deg": 1,
+          "tilt_deg": 0.3,
+          "contrast": 0.01228843069062524
+        }
+      ],
+      "shots_per_branch": {
+        "1": 92760,
+        "0.8": 144937
+      }
+    },
+    "2": {
+      "derivative_per_radian": [
+        0.0,
+        -4.000000000004
+      ],
+      "cases": [
+        {
+          "error_deg": -1,
+          "tilt_deg": -0.3,
+          "contrast": 0.01970573985255375
+        },
+        {
+          "error_deg": -1,
+          "tilt_deg": 0,
+          "contrast": -0.0012176032136326231
+        },
+        {
+          "error_deg": -1,
+          "tilt_deg": 0.3,
+          "contrast": -0.022140212322849073
+        },
+        {
+          "error_deg": 0,
+          "tilt_deg": -0.3,
+          "contrast": 0.020942132809846914
+        },
+        {
+          "error_deg": 0,
+          "tilt_deg": 0,
+          "contrast": 0.0
+        },
+        {
+          "error_deg": 0,
+          "tilt_deg": 0.3,
+          "contrast": -0.02094213280984686
+        },
+        {
+          "error_deg": 1,
+          "tilt_deg": -0.3,
+          "contrast": 0.01970573985255375
+        },
+        {
+          "error_deg": 1,
+          "tilt_deg": 0,
+          "contrast": -0.0012176032136326231
+        },
+        {
+          "error_deg": 1,
+          "tilt_deg": 0.3,
+          "contrast": -0.022140212322848962
+        }
+      ],
+      "shots_per_branch": {
+        "1": 23193,
+        "0.8": 36238
+      }
+    },
+    "4": {
+      "derivative_per_radian": [
+        0.0,
+        -7.999999999924734
+      ],
+      "cases": [
+        {
+          "error_deg": -1,
+          "tilt_deg": -0.3,
+          "contrast": 0.03940405415332132
+        },
+        {
+          "error_deg": -1,
+          "tilt_deg": 0,
+          "contrast": -0.0024352037162102547
+        },
+        {
+          "error_deg": -1,
+          "tilt_deg": 0.3,
+          "contrast": -0.044269257940928064
+        },
+        {
+          "error_deg": 0,
+          "tilt_deg": -0.3,
+          "contrast": 0.041875079708099505
+        },
+        {
+          "error_deg": 0,
+          "tilt_deg": 0,
+          "contrast": 0.0
+        },
+        {
+          "error_deg": 0,
+          "tilt_deg": 0.3,
+          "contrast": -0.04187507970809945
+        },
+        {
+          "error_deg": 1,
+          "tilt_deg": -0.3,
+          "contrast": 0.039404054153321266
+        },
+        {
+          "error_deg": 1,
+          "tilt_deg": 0,
+          "contrast": -0.002435203716210088
+        },
+        {
+          "error_deg": 1,
+          "tilt_deg": 0.3,
+          "contrast": -0.04426925794092801
+        }
+      ],
+      "shots_per_branch": {
+        "1": 5801,
+        "0.8": 9064
+      }
+    },
+    "8": {
+      "derivative_per_radian": [
+        0.0,
+        -15.999999999322112
+      ],
+      "cases": [
+        {
+          "error_deg": -1,
+          "tilt_deg": -0.3,
+          "contrast": 0.07874777441694458
+        },
+        {
+          "error_deg": -1,
+          "tilt_deg": 0,
+          "contrast": -0.004870389358743676
+        },
+        {
+          "error_deg": -1,
+          "tilt_deg": 0.3,
+          "contrast": -0.0884504103455328
+        },
+        {
+          "error_deg": 0,
+          "tilt_deg": -0.3,
+          "contrast": 0.08367669629714314
+        },
+        {
+          "error_deg": 0,
+          "tilt_deg": 0,
+          "contrast": 0.0
+        },
+        {
+          "error_deg": 0,
+          "tilt_deg": 0.3,
+          "contrast": -0.0836766962971432
+        },
+        {
+          "error_deg": 1,
+          "tilt_deg": -0.3,
+          "contrast": 0.07874777441694436
+        },
+        {
+          "error_deg": 1,
+          "tilt_deg": 0,
+          "contrast": -0.00487038935874351
+        },
+        {
+          "error_deg": 1,
+          "tilt_deg": 0.3,
+          "contrast": -0.0884504103455323
+        }
+      ],
+      "shots_per_branch": {
+        "1": 1453,
+        "0.8": 2270
+      }
+    }
+  },
+  "coverage": {
+    "2014_04_17-compensatedTraining.txt": {
+      "1": [
+        [
+          2759,
+          5700
+        ],
+        null
+      ],
+      "2": [
+        null,
+        null
+      ],
+      "4": [
+        null,
+        null
+      ],
+      "8": [
+        null,
+        null
+      ]
+    },
+    "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt": {
+      "1": [
+        [
+          141,
+          280
+        ],
+        null
+      ],
+      "2": [
+        null,
+        null
+      ],
+      "4": [
+        null,
+        null
+      ],
+      "8": [
+        null,
+        null
+      ]
+    },
+    "2015_02_09-GSTCompensatedDrift_condensed.txt": {
+      "1": [
+        [
+          157,
+          300
+        ],
+        null
+      ],
+      "2": [
+        null,
+        null
+      ],
+      "4": [
+        null,
+        null
+      ],
+      "8": [
+        null,
+        null
+      ]
+    },
+    "2015_03_02-GST_condensed.txt": {
+      "1": [
+        [
+          72,
+          140
+        ],
+        null
+      ],
+      "2": [
+        null,
+        null
+      ],
+      "4": [
+        null,
+        null
+      ],
+      "8": [
+        null,
+        null
+      ]
+    },
+    "2015_03_19-GSTBest_condensed.txt": {
+      "1": [
+        [
+          12,
+          20
+        ],
+        null
+      ],
+      "2": [
+        null,
+        null
+      ],
+      "4": [
+        null,
+        null
+      ],
+      "8": [
+        null,
+        null
+      ]
+    },
+    "2015_03_30-GST_BB1_XYXY_8192_condensed.txt": {
+      "1": [
+        [
+          20,
+          50
+        ],
+        null
+      ],
+      "2": [
+        null,
+        null
+      ],
+      "4": [
+        null,
+        null
+      ],
+      "8": [
+        null,
+        null
+      ]
+    }
+  }
+}
