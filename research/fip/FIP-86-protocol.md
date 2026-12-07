@@ -1,0 +1,3 @@
+# Held-out mirrored amplitude direction
+
+Extract both marker series from König thesis Fig. 3.1(b), the experimental panel, excluding its fitted lines and legend. Order distinct commanded settings by horizontal position. Use alternating settings starting at the lowest as calibration and the remaining settings as held out. Regress the signed branch contrast on the command using calibration only. Report held-out sign accuracy, mean absolute contrast error versus constant mean training contrast, and the estimated crossing. Retain marker coordinates and verify axis calibration from ticks. Single published run, retrospective figure digitization, no independent physical angle or blind acquisition.
