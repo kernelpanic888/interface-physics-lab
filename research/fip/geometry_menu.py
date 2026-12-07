@@ -40,14 +40,14 @@ def select(directory, strict):
         p=probability(w,0,0)
         e=(probability(w,h,0)-probability(w,-h,0))/(2*h)
         d=(probability(w,0,h)-probability(w,0,-h))/(2*h)
-        groups[len(w),w.count('x') if strict else None,round(p,6),round(e,6)].append((w,round(d,6)))
-    pairs=[(-abs(a[1]-b[1]),len(a[0]),a[0],b[0],key,a[1]-b[1])
+        groups[len(w) if strict is not None else None,w.count('x') if strict else None,round(p,6),round(e,6)].append((w,round(d,6)))
+    pairs=[(-abs(a[1]-b[1]),abs(len(a[0])-len(b[0])),max(len(a[0]),len(b[0])),a[0],b[0],key,a[1]-b[1])
            for key,group in groups.items() for a,b in itertools.combinations(group,2)]
-    _,_,a,b,key,slope=min(pairs)
+    _,_,_,a,b,key,slope=min(pairs)
     return dict(words=[a,b],length=key[0],x_counts=[a.count('x'),b.count('x')],nominal=key[2],
                 common_angle_slope=key[3],contrast_tilt_slope=slope,
                 shared_words=len(menu),matched_pairs=len(pairs))
 
 
 if __name__=='__main__':
-    print(json.dumps({k:select(Path(sys.argv[1]),s) for k,s in [('strict',True),('relaxed',False)]},indent=2))
+    print(json.dumps({k:select(Path(sys.argv[1]),s) for k,s in [('strict',True),('relaxed',False),('unequal',None)]},indent=2))
