@@ -1,0 +1,9 @@
+# How far does one-pulse angle information travel?
+
+In all six ion files the marginal central 95% angle interval includes 90°. In the five files reaching 513 pulses or more, the longest-train cosine forecast spans at least −0.996 to +0.996 at 95%. April only reached nine pulses; its corresponding interval is −0.157 to +0.101. Thus a one-pulse measurement can assign very little precision to a many-pulse forecast under the FIP-80 rotation model.
+
+Plug-in calibrated-minus-nominal absolute error, averaged equally by file, is +0.17793, reproducing FIP-81. The posterior median gap is +0.27850 (central 95% interval +0.16244 to +0.37682), conditional on 18,873 of 20,000 draws having defined normalized traces throughout. The other 1,127 draws are excluded only from the joint summary. Individual row summaries use their own valid draws. All 51 individual residual intervals include zero. This last result reflects broad intervals; it cannot establish that the rotation model fits. The nonlinear posterior error summary compares two plug-in forecast rules over plausible probability tables; it is not an out-of-sample risk estimate for a posterior-averaged predictor.
+
+Assumptions: independent stationary binomial counts per distinct word, Jeffreys priors, and shared probability draws for overlapping estimates. There are no independent time-resolved trials in this calculation to separate drift from counting error. The analysis quantifies imprecision; it does not attribute the entire observed mismatch to counting noise. A discriminating next test is to fit angle and attenuation jointly on several short trains, lock the maximum training length, then forecast disjoint longer trains with uncertainty and compare against the nominal and one-pulse rules.
+
+Run odd_count_uncertainty.py with the hash-pinned ion source directory from FIP-37. The JSON reports valid draw counts and 2.5/50/97.5 percentiles per file and row. Protocol was committed before simulation.
