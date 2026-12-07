@@ -1,0 +1,3 @@
+# Hardware intervention eligibility and cancellation control
+
+For a signed angle validation require a recorded independent increase and decrease in commanded pulse scale, shared preparation/readout and separate measured responses. Inspect the authors' captions, trial axes and fit provenance. As a control for false identification, test the Fig. 5g sign-reversed pulse block in Zenodo 13808824 against a common multiplicative angle error: multiply rotation matrices at positive and negative offsets. For every repeat row report observed excited-state probability range across delays. This is a descriptive hardware contrast, without shot-level significance or identification of its cause.
