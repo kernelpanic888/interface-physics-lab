@@ -1,0 +1,9 @@
+# Does adding short calibration trains improve long-run forecasts?
+
+Trained a damped sinusoidal response on pure-X lengths 0 to 12 in each of six hash-pinned ion files and predicted the observed success fraction at all 320 remaining file-length pairs. Nuisance phase, offset, contrast and decay were fitted on the same short words for all three angle rules. FIP-81 used normalized traces; the present scores are on the probability scale, so the two sets of errors measure different targets.
+
+Mean absolute errors, equally weighted by file: nominal 90° 0.11785, several short trains 0.18944, one-step angle 0.22094. Allowing angle to vary improved over nominal in April alone. It improved over the one-step point rule in five files. Under 200 paired finite-count draws, the central 95% range for multi minus nominal was +0.01578 to +0.14143; for multi minus one-step it was −0.12044 to +0.02746. All 200 draws were defined. The intervals condition on the six files and stationary circuit probabilities. They do not measure transport to another device.
+
+Free point angles were 89.8–90.7°, inside the search range; three free decay estimates hit zero. Clipping and per-length predictions are in the receipt. At 8192 pulses even half an angle-grid step (0.05°) accumulates to over a full turn. Thus results concern the specified finite-grid forecast procedure. It would be premature to conclude a finely resolved or uncertainty-averaged angle cannot help. Next compare a continuous-angle fit and a prediction averaged over angle uncertainty, with nominal-angle and constant-response controls on the same held-out outcomes. A direct, independently imposed angle offset would be needed to validate physical interpretation.
+
+Protocol: FIP-83-protocol.md. Run short_train_forecast.py with the hash-pinned directory from FIP-37. The JSON includes every observed and predicted held-out probability in matching length order.
