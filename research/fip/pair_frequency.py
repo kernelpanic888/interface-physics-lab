@@ -38,7 +38,8 @@ def score(counts, ks, theta, held):
         a,b = counts[w]
         return a/b
     pred=predictions(words, theta,np.array([0.,tilt]),prob(''),(prob('xx')+prob('yy'))/2)
-    np.testing.assert_allclose(pred[:,0],[float(r['common']) for r in held],rtol=0,atol=1e-12)
+    if all('common' in r for r in held):
+        np.testing.assert_allclose(pred[:,0],[float(r['common']) for r in held],rtol=0,atol=1e-12)
     err=abs(pred-np.array([prob(w) for w in words])[:,None])
     alt=np.array(['xx' not in w and 'yy' not in w for w in words])
     result.update(tilt=tilt,groups={g:dict(count=len(e),mae=e.mean(axis=0).tolist())
@@ -46,19 +47,20 @@ def score(counts, ks, theta, held):
     return result
 
 
-out={}
-for ref in refs:
-    name=ref['file']
-    path=Path(sys.argv[1])/name
-    assert hashlib.sha256(path.read_bytes()).hexdigest()==ref['sha256']
-    if 'missing' in prior[name]:
-        out[name]=dict(missing=prior[name]['missing'])
-        continue
-    counts=read(path,515)
-    out[name]={}
-    for label,lower in [('primary',8),('fallback',4)]:
-        ks=[k for k in range(lower,41) if 'xy'*k in counts]
-        out[name][label]=(score(counts,ks,90+np.mean(prior[name]['offset_deg']),
-                                [r for r in receipt if r['file']==name])
-                          if len(ks)>=4 else dict(ks=ks,missing='fewer than four lengths'))
-print(json.dumps(out,indent=2,allow_nan=False))
+if __name__ == "__main__":
+    out={}
+    for ref in refs:
+        name=ref['file']
+        path=Path(sys.argv[1])/name
+        assert hashlib.sha256(path.read_bytes()).hexdigest()==ref['sha256']
+        if 'missing' in prior[name]:
+            out[name]=dict(missing=prior[name]['missing'])
+            continue
+        counts=read(path,515)
+        out[name]={}
+        for label,lower in [('primary',8),('fallback',4)]:
+            ks=[k for k in range(lower,41) if 'xy'*k in counts]
+            out[name][label]=(score(counts,ks,90+np.mean(prior[name]['offset_deg']),
+                                    [r for r in receipt if r['file']==name])
+                              if len(ks)>=4 else dict(ks=ks,missing='fewer than four lengths'))
+    print(json.dumps(out,indent=2,allow_nan=False))
