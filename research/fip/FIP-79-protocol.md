@@ -1,0 +1,3 @@
+# Independent angle validation screen and opposed-preparation design
+
+Record the evidence level for Qiskit Experiments 0.8 pulse scaling and the DRAPE transmon preprint v1. Distinguish commanded amplitudes, inferred angles and raw validation shots. With the published bare and calibrated ARE point angles only as design inputs, predict the length dependence for 1, 2, 4, 8, 16 pairs of nominal quarter-turns. Use initial opposite Y states, paired Y and Z readouts, and a common positive attenuation plus readout offsets. Compare direction from both quadratures with a single-quadrature ambiguity. Verify with independent Bloch rotation matrices, and report a failure case with unequal quadrature gains. No claims of fitting or predicting unseen hardware data.
