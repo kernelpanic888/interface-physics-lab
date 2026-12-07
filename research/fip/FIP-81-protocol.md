@@ -1,0 +1,3 @@
+# FIP-81 — Longer odd pulse trains
+
+Use the six SHA-pinned ion files in FIP-37. Enumerate every odd n >= 7 for which all pure-X words of lengths n through n+4 are recorded. These numerator words are disjoint from the n=0,1 calibration, but share the same run and a common baseline. No selection by response. Use the FIP-80 normalized trace and retain invalid determinants. Compare nominal and one-step calibrated cosine predictions by absolute error, first averaged within file and then equally across files. Report missing coverage. This is a retrospective extension; propagation of a one-step angle is a model prediction, not independent angle metrology.
