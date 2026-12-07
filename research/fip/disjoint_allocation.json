@@ -1,0 +1,107 @@
+{
+  "feasible": [
+    [
+      19,
+      0.9166666666666667
+    ],
+    [
+      10,
+      1.5
+    ],
+    [
+      7,
+      3.0000000000000004
+    ],
+    [
+      13,
+      3.5
+    ],
+    [
+      18,
+      3.5
+    ],
+    [
+      4,
+      4.0
+    ],
+    [
+      6,
+      4.0
+    ],
+    [
+      8,
+      4.0
+    ],
+    [
+      12,
+      4.0
+    ],
+    [
+      20,
+      4.0
+    ],
+    [
+      22,
+      4.0
+    ]
+  ],
+  "probes": [
+    {
+      "length": 19,
+      "l1": 0.9166666666666667,
+      "weights": {
+        "xxxxxxxxxxxxxxxxxxx": 0.05555555555555556,
+        "xxxxxxxxxxxxxxxxxxy": -0.3333333333333333,
+        "xyxyxyxyxyxyxyxyxxx": 0.2777777777777778,
+        "yxxxxxxxxxxxxxxxxxx": -0.12499999999999997,
+        "yxyxyxyxyxyxyxyxyxx": 0.05555555555555556,
+        "yyyyyyyyyyyyyyyyyxx": 0.06944444444444445
+      },
+      "shots": {
+        "xxxxxxxxxxxxxxxxxxx": 19442,
+        "xxxxxxxxxxxxxxxxxxy": 116651,
+        "xyxyxyxyxyxyxyxyxxx": 97209,
+        "yxxxxxxxxxxxxxxxxxx": 43744,
+        "yxyxyxyxyxyxyxyxyxx": 19442,
+        "yyyyyyyyyyyyyyyyyxx": 24303
+      },
+      "total": 320791,
+      "signals": [
+        -0.004132232102662376,
+        0.004241865314957439
+      ],
+      "variance_bound_factor": 2.6193932430661444e-06,
+      "threshold": 0.0023956471941628467,
+      "miss_upper": 0.09999700489766078
+    },
+    {
+      "length": 10,
+      "l1": 1.5,
+      "weights": {
+        "xxxxxxxyyy": 0.25,
+        "xxxxyxyyyy": -0.25,
+        "xyxyxyxyxx": -0.25,
+        "yxxxxxxxxx": 0.25,
+        "yxyxyxyxyy": -0.25000000000000006,
+        "yyyxxxxxxx": 0.25
+      },
+      "shots": {
+        "xxxxxxxyyy": 140442,
+        "xxxxyxyyyy": 140442,
+        "xyxyxyxyxx": 140442,
+        "yxxxxxxxxx": 140442,
+        "yxyxyxyxyy": 140442,
+        "yyyxxxxxxx": 140442
+      },
+      "total": 842652,
+      "signals": [
+        -0.004172064548846432,
+        0.0042049608251014
+      ],
+      "variance_bound_factor": 2.67014141068911e-06,
+      "threshold": 0.00241874252246755,
+      "miss_upper": 0.09999818558327493
+    }
+  ],
+  "difference_95_halfwidth": 0.003123496094607886
+}
