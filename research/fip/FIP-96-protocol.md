@@ -1,0 +1,3 @@
+# Does an independent cosine level repair the pair-period calibration?
+
+Retain FIP-95 files, search interval, nuisance model and evaluation words. Audit (XY)^3 in every archive. Compare the unanchored k=4,8,16,32 fit with adding k=0, adding k=3 if present, and adding both if present. No substitution of another positive length. Primary comparison is zero-anchored vs orthogonal and vs unanchored on the same long words. Report weighted design rank at 120°, all minima, and per-date error including alternating and other words. The empty circuit also sets the readout endpoint in every forecasting model. No claim of independent replication from reusing these known targets.
