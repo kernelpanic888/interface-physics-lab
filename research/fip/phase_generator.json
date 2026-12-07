@@ -1,0 +1,1668 @@
+{
+  "rows": {
+    "Ramsey/0+1/step_2_delay_0.1_ms.xlsx": {
+      "state": "0+1",
+      "gap": 1,
+      "used": 179,
+      "unused": 14,
+      "exploratory_selected_order": 4,
+      "pulse": 0.28451645759926325,
+      "number": 0.28451645759926325,
+      "constant": 0.2846322791164659
+    },
+    "Ramsey/0+1/step_2_delay_0.2_ms.xlsx": {
+      "state": "0+1",
+      "gap": 1,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.29926327321578455,
+      "number": 0.29926327321578455,
+      "constant": 0.2993637048192771
+    },
+    "Ramsey/0+1/step_2_delay_0.5_ms.xlsx": {
+      "state": "0+1",
+      "gap": 1,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.3027649921138718,
+      "number": 0.3027649921138718,
+      "constant": 0.3028363453815261
+    },
+    "Ramsey/0+1/step_2_delay_10_ms.xlsx": {
+      "state": "0+1",
+      "gap": 1,
+      "used": 179,
+      "unused": 1,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2652307841341379,
+      "number": 0.2652307841341379,
+      "constant": 0.2654279618473896
+    },
+    "Ramsey/0+1/step_2_delay_120_ms.xlsx": {
+      "state": "0+1",
+      "gap": 1,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.09409154498347674,
+      "number": 0.09409154498347674,
+      "constant": 0.09401480923694779
+    },
+    "Ramsey/0+1/step_2_delay_1_ms.xlsx": {
+      "state": "0+1",
+      "gap": 1,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.29996807808367176,
+      "number": 0.29996807808367176,
+      "constant": 0.29990210843373494
+    },
+    "Ramsey/0+1/step_2_delay_20_ms.xlsx": {
+      "state": "0+1",
+      "gap": 1,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2201182111792131,
+      "number": 0.2201182111792131,
+      "constant": 0.2212311746987952
+    },
+    "Ramsey/0+1/step_2_delay_2_ms.xlsx": {
+      "state": "0+1",
+      "gap": 1,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2979937699929315,
+      "number": 0.2979937699929315,
+      "constant": 0.29800828313253014
+    },
+    "Ramsey/0+1/step_2_delay_40_ms.xlsx": {
+      "state": "0+1",
+      "gap": 1,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.17875546167591733,
+      "number": 0.17875546167591733,
+      "constant": 0.17934864457831323
+    },
+    "Ramsey/0+1/step_2_delay_5_ms.xlsx": {
+      "state": "0+1",
+      "gap": 1,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2871970364218072,
+      "number": 0.2871970364218072,
+      "constant": 0.2874460341365462
+    },
+    "Ramsey/0+2/step_2_delay_0.1_ms.xlsx": {
+      "state": "0+2",
+      "gap": 2,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.27595044023308163,
+      "number": 0.2761668612036798,
+      "constant": 0.27607555220883534
+    },
+    "Ramsey/0+2/step_2_delay_0.2_ms.xlsx": {
+      "state": "0+2",
+      "gap": 2,
+      "used": 179,
+      "unused": 27,
+      "exploratory_selected_order": 4,
+      "pulse": 0.29587027481886546,
+      "number": 0.29557728487266505,
+      "constant": 0.29560240963855416
+    },
+    "Ramsey/0+2/step_2_delay_0.5_ms.xlsx": {
+      "state": "0+2",
+      "gap": 2,
+      "used": 179,
+      "unused": 9,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2903151358268398,
+      "number": 0.2902686693071487,
+      "constant": 0.29024347389558236
+    },
+    "Ramsey/0+2/step_2_delay_10_ms.xlsx": {
+      "state": "0+2",
+      "gap": 2,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.26988645318343885,
+      "number": 0.26953335177211857,
+      "constant": 0.2697841365461847
+    },
+    "Ramsey/0+2/step_2_delay_1_ms.xlsx": {
+      "state": "0+2",
+      "gap": 2,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.29198740554846037,
+      "number": 0.2921532612646207,
+      "constant": 0.29215737951807236
+    },
+    "Ramsey/0+2/step_2_delay_20_ms.xlsx": {
+      "state": "0+2",
+      "gap": 2,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.22378174774714032,
+      "number": 0.22151102620154794,
+      "constant": 0.22435240963855427
+    },
+    "Ramsey/0+2/step_2_delay_2_ms.xlsx": {
+      "state": "0+2",
+      "gap": 2,
+      "used": 179,
+      "unused": 5,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2899981094664347,
+      "number": 0.29032070729638726,
+      "constant": 0.29025225903614454
+    },
+    "Ramsey/0+2/step_2_delay_5_ms_(1).xlsx": {
+      "state": "0+2",
+      "gap": 2,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2687307921360044,
+      "number": 0.2688228128177521,
+      "constant": 0.2686182228915663
+    },
+    "Ramsey/0+2/step_2_delay_80_ms.xlsx": {
+      "state": "0+2",
+      "gap": 2,
+      "used": 179,
+      "unused": 193,
+      "exploratory_selected_order": 4,
+      "pulse": 0.07836737101558822,
+      "number": 0.0767042843932448,
+      "constant": 0.07741214859437752
+    },
+    "Ramsey/0+3/step_1_delay_0.1_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2542473762336721,
+      "number": 0.24103431744631143,
+      "constant": 0.2553854748603352
+    },
+    "Ramsey/0+3/step_1_delay_0.1_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 7,
+      "exploratory_selected_order": 3,
+      "pulse": 0.26548834299595825,
+      "number": 0.17532425261996282,
+      "constant": 0.2692402234636872
+    },
+    "Ramsey/0+3/step_1_delay_0.1_ms_repetitions_25_(2).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 0,
+      "exploratory_selected_order": 3,
+      "pulse": 0.25898440656594074,
+      "number": 0.11002649013615505,
+      "constant": 0.2602110490378647
+    },
+    "Ramsey/0+3/step_1_delay_0.1_ms_repetitions_25_(3).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 5,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2693226645603834,
+      "number": 0.23833925482234664,
+      "constant": 0.2666145251396648
+    },
+    "Ramsey/0+3/step_1_delay_0.1_ms_repetitions_25_(4).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.28299596188827375,
+      "number": 0.2875747959164939,
+      "constant": 0.2872290502793296
+    },
+    "Ramsey/0+3/step_1_delay_0.1_ms_repetitions_25_(5).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 1,
+      "exploratory_selected_order": 5,
+      "pulse": 0.25410752299216716,
+      "number": 0.2502164341314696,
+      "constant": 0.2538423339540658
+    },
+    "Ramsey/0+3/step_1_delay_0.2_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 1,
+      "exploratory_selected_order": 3,
+      "pulse": 0.2786461058834393,
+      "number": 0.1566100959832947,
+      "constant": 0.28110738671632524
+    },
+    "Ramsey/0+3/step_1_delay_0.2_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.24950674796773634,
+      "number": 0.24757810256790544,
+      "constant": 0.25647672253258846
+    },
+    "Ramsey/0+3/step_1_delay_0.2_ms_repetitions_25_(2).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 12,
+      "exploratory_selected_order": 5,
+      "pulse": 0.2649053101087911,
+      "number": 0.2705182912976739,
+      "constant": 0.264487895716946
+    },
+    "Ramsey/0+3/step_1_delay_0.5_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 5,
+      "exploratory_selected_order": 4,
+      "pulse": 0.27663175016857605,
+      "number": 0.2658833245516469,
+      "constant": 0.2769683426443203
+    },
+    "Ramsey/0+3/step_1_delay_0.5_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 2,
+      "exploratory_selected_order": 3,
+      "pulse": 0.24116407781517116,
+      "number": 0.1421580314635307,
+      "constant": 0.2422532588454376
+    },
+    "Ramsey/0+3/step_1_delay_0.5_ms_repetitions_25_(2).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2596035669642274,
+      "number": 0.2352572523693559,
+      "constant": 0.2608268156424581
+    },
+    "Ramsey/0+3/step_1_delay_0.5_ms_repetitions_25_(4).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.28496926297710157,
+      "number": 0.28117417169788894,
+      "constant": 0.28428677839851024
+    },
+    "Ramsey/0+3/step_1_delay_10_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 50,
+      "exploratory_selected_order": 6,
+      "pulse": 0.25114687522871776,
+      "number": 0.2527945939261944,
+      "constant": 0.24855617628801982
+    },
+    "Ramsey/0+3/step_1_delay_10_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 0,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2866977503239494,
+      "number": 0.2879899138687494,
+      "constant": 0.2964456859093731
+    },
+    "Ramsey/0+3/step_1_delay_15_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 30,
+      "exploratory_selected_order": 3,
+      "pulse": 0.2175921715620767,
+      "number": 0.18146704185716378,
+      "constant": 0.21701551831160765
+    },
+    "Ramsey/0+3/step_1_delay_15_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 25,
+      "exploratory_selected_order": 3,
+      "pulse": 0.23167923022179263,
+      "number": 0.20825479938733138,
+      "constant": 0.241747982619491
+    },
+    "Ramsey/0+3/step_1_delay_15_ms_repetitions_25_(2).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.20997282206626092,
+      "number": 0.18811843314742296,
+      "constant": 0.2075307262569832
+    },
+    "Ramsey/0+3/step_1_delay_15_ms_repetitions_25_(3).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 8,
+      "exploratory_selected_order": 3,
+      "pulse": 0.1828316989143641,
+      "number": 0.13063308548166616,
+      "constant": 0.19987709497206704
+    },
+    "Ramsey/0+3/step_1_delay_1_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2617452785878175,
+      "number": 0.2218017929527355,
+      "constant": 0.2588181253879578
+    },
+    "Ramsey/0+3/step_1_delay_1_ms_repetitions_25_(3).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 5,
+      "exploratory_selected_order": 5,
+      "pulse": 0.23924485665670264,
+      "number": 0.24657540844834885,
+      "constant": 0.23863438857852265
+    },
+    "Ramsey/0+3/step_1_delay_20_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 0,
+      "exploratory_selected_order": 3,
+      "pulse": 0.20182816363636255,
+      "number": 0.10176480477761504,
+      "constant": 0.2025909373060211
+    },
+    "Ramsey/0+3/step_1_delay_20_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 35,
+      "exploratory_selected_order": 5,
+      "pulse": 0.21248654748204793,
+      "number": 0.20921236220127212,
+      "constant": 0.21613780260707632
+    },
+    "Ramsey/0+3/step_1_delay_20_ms_repetitions_25_(2).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.22060219026622904,
+      "number": 0.19219308546077904,
+      "constant": 0.21926132836747367
+    },
+    "Ramsey/0+3/step_1_delay_2_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2563457733869875,
+      "number": 0.2654069922941624,
+      "constant": 0.265828677839851
+    },
+    "Ramsey/0+3/step_1_delay_2_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 26,
+      "exploratory_selected_order": 3,
+      "pulse": 0.25406204272097843,
+      "number": 0.14694320261722854,
+      "constant": 0.25284792054624455
+    },
+    "Ramsey/0+3/step_1_delay_2_ms_repetitions_25_(2).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.25311750768371744,
+      "number": 0.23223377788668517,
+      "constant": 0.2566890130353818
+    },
+    "Ramsey/0+3/step_1_delay_2_ms_repetitions_25_(3).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 7,
+      "exploratory_selected_order": 5,
+      "pulse": 0.28158581132335436,
+      "number": 0.2619410243645854,
+      "constant": 0.28012042209807575
+    },
+    "Ramsey/0+3/step_1_delay_4_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2288064027477494,
+      "number": 0.19929811309622675,
+      "constant": 0.2270701427684668
+    },
+    "Ramsey/0+3/step_1_delay_4_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 2,
+      "exploratory_selected_order": 3,
+      "pulse": 0.2373438936753706,
+      "number": 0.19471630452452826,
+      "constant": 0.2414003724394786
+    },
+    "Ramsey/0+3/step_1_delay_4_ms_repetitions_25_(2).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 12,
+      "exploratory_selected_order": 6,
+      "pulse": 0.23362873254756233,
+      "number": 0.23185189426818772,
+      "constant": 0.23182122905027935
+    },
+    "Ramsey/0+3/step_1_delay_4_ms_repetitions_25_(3).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 2,
+      "exploratory_selected_order": 3,
+      "pulse": 0.2455037383463808,
+      "number": 0.10128100442144726,
+      "constant": 0.24524643078833022
+    },
+    "Ramsey/0+3/step_1_delay_6_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 14,
+      "exploratory_selected_order": 5,
+      "pulse": 0.2640163748924908,
+      "number": 0.2536584326957132,
+      "constant": 0.27277467411545625
+    },
+    "Ramsey/0+3/step_1_delay_6_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 152,
+      "exploratory_selected_order": 3,
+      "pulse": 0.24365274607421342,
+      "number": 0.17533129799912123,
+      "constant": 0.24377032898820603
+    },
+    "Ramsey/0+3/step_1_delay_6_ms_repetitions_25_(3).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 359,
+      "unused": 1,
+      "exploratory_selected_order": 5,
+      "pulse": 0.23848407396787288,
+      "number": 0.21597020138993683,
+      "constant": 0.2384543761638733
+    },
+    "Ramsey/0+3/step_2_delay_30_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 5,
+      "pulse": 0.17640474349870694,
+      "number": 0.17469600639240251,
+      "constant": 0.1719879518072289
+    },
+    "Ramsey/0+3/step_2_delay_30_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.1816812683471769,
+      "number": 0.17267636708021422,
+      "constant": 0.1822289156626506
+    },
+    "Ramsey/0+3/step_2_delay_40_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 5,
+      "pulse": 0.17929056919434158,
+      "number": 0.18552059663672232,
+      "constant": 0.18315261044176712
+    },
+    "Ramsey/0+3/step_2_delay_40_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 179,
+      "unused": 13,
+      "exploratory_selected_order": 3,
+      "pulse": 0.14964483938536247,
+      "number": 0.12910570185889023,
+      "constant": 0.16155622489959837
+    },
+    "Ramsey/0+3/step_2_delay_60_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 3,
+      "pulse": 0.12122441859954915,
+      "number": 0.11605045629164977,
+      "constant": 0.1134036144578313
+    },
+    "Ramsey/0+3/step_2_delay_60_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 179,
+      "unused": 17,
+      "exploratory_selected_order": 2,
+      "pulse": 0.11160589797811077,
+      "number": 0.10403819470385604,
+      "constant": 0.11179718875502011
+    },
+    "Ramsey/0+3/step_2_delay_80_ms_repetitions_25_(0).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 7,
+      "pulse": 0.0900449592481763,
+      "number": 0.08760542901981663,
+      "constant": 0.08984939759036144
+    },
+    "Ramsey/0+3/step_2_delay_80_ms_repetitions_25_(1).xlsx": {
+      "state": "0+3",
+      "gap": 3,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 3,
+      "pulse": 0.09346485124268887,
+      "number": 0.09400561641188977,
+      "constant": 0.09253012048192771
+    },
+    "Ramsey/0+4/step_2_delay_0.1_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.29652673767568144,
+      "number": 0.12219745733517226,
+      "constant": 0.29293674698795186
+    },
+    "Ramsey/0+4/step_2_delay_0.1_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.24264923428114507,
+      "number": 0.11620032615330848,
+      "constant": 0.2433433734939759
+    },
+    "Ramsey/0+4/step_2_delay_0.1_ms_repetitions_25_(2).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 10,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2842612265739562,
+      "number": 0.1561884887795368,
+      "constant": 0.28487449799196785
+    },
+    "Ramsey/0+4/step_2_delay_0.2_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 47,
+      "exploratory_selected_order": 4,
+      "pulse": 0.24544869634076003,
+      "number": 0.14483268053265008,
+      "constant": 0.24719879518072288
+    },
+    "Ramsey/0+4/step_2_delay_0.2_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.25675351993362866,
+      "number": 0.09242818438345539,
+      "constant": 0.2566817269076305
+    },
+    "Ramsey/0+4/step_2_delay_0.2_ms_repetitions_25_(2).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 12,
+      "exploratory_selected_order": 4,
+      "pulse": 0.252319529150918,
+      "number": 0.10505077468375186,
+      "constant": 0.25321787148594377
+    },
+    "Ramsey/0+4/step_2_delay_0.5_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 34,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2685114050157747,
+      "number": 0.12876718302706125,
+      "constant": 0.26635542168674703
+    },
+    "Ramsey/0+4/step_2_delay_0.5_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2689916318317979,
+      "number": 0.1535198129757745,
+      "constant": 0.2694327309236948
+    },
+    "Ramsey/0+4/step_2_delay_0.5_ms_repetitions_25_(2).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 5,
+      "pulse": 0.26670134811764484,
+      "number": 0.17723180612507863,
+      "constant": 0.2691465863453815
+    },
+    "Ramsey/0+4/step_2_delay_1.5_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 6,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2497003829526269,
+      "number": 0.08384131161652457,
+      "constant": 0.2493423694779116
+    },
+    "Ramsey/0+4/step_2_delay_1.5_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 10,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2205873790237794,
+      "number": 0.12892200080885255,
+      "constant": 0.22947289156626507
+    },
+    "Ramsey/0+4/step_2_delay_1.5_ms_repetitions_25_(2).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 5,
+      "exploratory_selected_order": 4,
+      "pulse": 0.21520900142737437,
+      "number": 0.10360196829087416,
+      "constant": 0.21497991967871485
+    },
+    "Ramsey/0+4/step_2_delay_1.5_ms_repetitions_25_(3).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 15,
+      "exploratory_selected_order": 4,
+      "pulse": 0.26186278660738355,
+      "number": 0.08473351516043277,
+      "constant": 0.26133032128514055
+    },
+    "Ramsey/0+4/step_2_delay_10_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 9,
+      "exploratory_selected_order": 4,
+      "pulse": 0.20157099886056265,
+      "number": 0.09466849186906826,
+      "constant": 0.20428212851405625
+    },
+    "Ramsey/0+4/step_2_delay_10_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 146,
+      "exploratory_selected_order": 4,
+      "pulse": 0.1733332343687542,
+      "number": 0.12603490840908246,
+      "constant": 0.1713604417670683
+    },
+    "Ramsey/0+4/step_2_delay_10_ms_repetitions_25_(2).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.20216287316683204,
+      "number": 0.08507457037730833,
+      "constant": 0.19996987951807224
+    },
+    "Ramsey/0+4/step_2_delay_15_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.18167491651765946,
+      "number": 0.1321319890414098,
+      "constant": 0.19197791164658637
+    },
+    "Ramsey/0+4/step_2_delay_15_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 5,
+      "exploratory_selected_order": 4,
+      "pulse": 0.16172511132751968,
+      "number": 0.11226354065555218,
+      "constant": 0.16657128514056224
+    },
+    "Ramsey/0+4/step_2_delay_15_ms_repetitions_25_(2).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.17590924270758854,
+      "number": 0.09294573398228737,
+      "constant": 0.17710843373493976
+    },
+    "Ramsey/0+4/step_2_delay_1_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 6,
+      "exploratory_selected_order": 4,
+      "pulse": 0.25957429912050584,
+      "number": 0.10254220058524431,
+      "constant": 0.2621285140562249
+    },
+    "Ramsey/0+4/step_2_delay_1_ms_repetitions_25_(2).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 12,
+      "exploratory_selected_order": 4,
+      "pulse": 0.23455931623551918,
+      "number": 0.11406119403089406,
+      "constant": 0.23789658634538152
+    },
+    "Ramsey/0+4/step_2_delay_1_ms_repetitions_25_(3).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2629615427187946,
+      "number": 0.10287883572104665,
+      "constant": 0.26174698795180723
+    },
+    "Ramsey/0+4/step_2_delay_20_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 10,
+      "exploratory_selected_order": 4,
+      "pulse": 0.16433334315878995,
+      "number": 0.09862147273588405,
+      "constant": 0.16444277108433736
+    },
+    "Ramsey/0+4/step_2_delay_20_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 45,
+      "exploratory_selected_order": 4,
+      "pulse": 0.151854965660969,
+      "number": 0.10319922706431663,
+      "constant": 0.15428212851405623
+    },
+    "Ramsey/0+4/step_2_delay_25_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 201,
+      "exploratory_selected_order": 4,
+      "pulse": 0.13399717879271064,
+      "number": 0.11414880414376635,
+      "constant": 0.1355421686746988
+    },
+    "Ramsey/0+4/step_2_delay_2_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 6,
+      "exploratory_selected_order": 4,
+      "pulse": 0.23829700128863324,
+      "number": 0.09193244745418533,
+      "constant": 0.23998493975903615
+    },
+    "Ramsey/0+4/step_2_delay_2_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.23202282285530393,
+      "number": 0.11827308634468031,
+      "constant": 0.2289909638554217
+    },
+    "Ramsey/0+4/step_2_delay_2_ms_repetitions_25_(2).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 7,
+      "exploratory_selected_order": 4,
+      "pulse": 0.26242100531125245,
+      "number": 0.1822371380855958,
+      "constant": 0.26523092369477913
+    },
+    "Ramsey/0+4/step_2_delay_3_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.25852508821703635,
+      "number": 0.09814780917116836,
+      "constant": 0.25795180722891564
+    },
+    "Ramsey/0+4/step_2_delay_3_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 5,
+      "exploratory_selected_order": 4,
+      "pulse": 0.24141636321460455,
+      "number": 0.1550755171074718,
+      "constant": 0.24593373493975906
+    },
+    "Ramsey/0+4/step_2_delay_3_ms_repetitions_25_(2).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.23518330650130412,
+      "number": 0.09169361555855293,
+      "constant": 0.23448293172690762
+    },
+    "Ramsey/0+4/step_2_delay_4_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 213,
+      "exploratory_selected_order": 4,
+      "pulse": 0.23222438197707373,
+      "number": 0.09921031782282662,
+      "constant": 0.23079819277108438
+    },
+    "Ramsey/0+4/step_2_delay_4_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.24153427781661624,
+      "number": 0.10066675563107824,
+      "constant": 0.24009036144578316
+    },
+    "Ramsey/0+4/step_2_delay_6_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.20738648509380228,
+      "number": 0.12485551461967678,
+      "constant": 0.20709337349397594
+    },
+    "Ramsey/0+4/step_2_delay_6_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.22288900060679226,
+      "number": 0.08910643678100992,
+      "constant": 0.2248443775100401
+    },
+    "Ramsey/0+4/step_2_delay_6_ms_repetitions_25_(2).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 18,
+      "exploratory_selected_order": 4,
+      "pulse": 0.21442475131913785,
+      "number": 0.11421555118323753,
+      "constant": 0.2104819277108434
+    },
+    "Ramsey/0+4/step_2_delay_6_ms_repetitions_25_(3).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 10,
+      "exploratory_selected_order": 4,
+      "pulse": 0.236695009409765,
+      "number": 0.10736734175389266,
+      "constant": 0.236390562248996
+    },
+    "Ramsey/0+4/step_2_delay_8_ms_repetitions_25_(0).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 24,
+      "exploratory_selected_order": 4,
+      "pulse": 0.1737330841806694,
+      "number": 0.10930791423668443,
+      "constant": 0.17762048192771085
+    },
+    "Ramsey/0+4/step_2_delay_8_ms_repetitions_25_(1).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 24,
+      "exploratory_selected_order": 4,
+      "pulse": 0.21315861774469222,
+      "number": 0.10101467142516359,
+      "constant": 0.21162650602409644
+    },
+    "Ramsey/0+4/step_2_delay_8_ms_repetitions_25_(2).xlsx": {
+      "state": "0+4",
+      "gap": 4,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.21270149535562222,
+      "number": 0.10147170848822447,
+      "constant": 0.21290160642570277
+    },
+    "Ramsey/0+6/step_2_delay_0.1_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.26580675867731773,
+      "number": 0.2558408937280773,
+      "constant": 0.2652259036144578
+    },
+    "Ramsey/0+6/step_2_delay_0.1_ms_repetitions_25_(1).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.26536626535311075,
+      "number": 0.2659657328119036,
+      "constant": 0.26575803212851407
+    },
+    "Ramsey/0+6/step_2_delay_0.1_ms_repetitions_25_(2).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2630880330311606,
+      "number": 0.2649765938166673,
+      "constant": 0.26370983935742975
+    },
+    "Ramsey/0+6/step_2_delay_0.2_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 10,
+      "exploratory_selected_order": 4,
+      "pulse": 0.27165448746845106,
+      "number": 0.2692478808055881,
+      "constant": 0.27370481927710844
+    },
+    "Ramsey/0+6/step_2_delay_0.5_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.25092314563575846,
+      "number": 0.2511789409168137,
+      "constant": 0.2521234939759036
+    },
+    "Ramsey/0+6/step_2_delay_10_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.22959732110737188,
+      "number": 0.22505625425024955,
+      "constant": 0.23046686746987952
+    },
+    "Ramsey/0+6/step_2_delay_10_ms_repetitions_25_(1).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 13,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2128826426197615,
+      "number": 0.2130394530704533,
+      "constant": 0.21289658634538156
+    },
+    "Ramsey/0+6/step_2_delay_12_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.18843338363850248,
+      "number": 0.19843773359514771,
+      "constant": 0.1934638554216867
+    },
+    "Ramsey/0+6/step_2_delay_12_ms_repetitions_25_(1).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 5,
+      "exploratory_selected_order": 4,
+      "pulse": 0.20308970624986744,
+      "number": 0.20254654076516088,
+      "constant": 0.20498493975903612
+    },
+    "Ramsey/0+6/step_2_delay_15_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 46,
+      "exploratory_selected_order": 4,
+      "pulse": 0.18522330397963294,
+      "number": 0.18475993523746875,
+      "constant": 0.18512048192771083
+    },
+    "Ramsey/0+6/step_2_delay_15_ms_repetitions_25_(1).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.1968512923777285,
+      "number": 0.19359191238213583,
+      "constant": 0.19672690763052209
+    },
+    "Ramsey/0+6/step_2_delay_1_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 3,
+      "pulse": 0.2656558295770159,
+      "number": 0.27342625897073397,
+      "constant": 0.272640562248996
+    },
+    "Ramsey/0+6/step_2_delay_1_ms_repetitions_25_(1).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 7,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2852916132324563,
+      "number": 0.28303479316608693,
+      "constant": 0.28191767068273094
+    },
+    "Ramsey/0+6/step_2_delay_20_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 128,
+      "exploratory_selected_order": 4,
+      "pulse": 0.14702068216011469,
+      "number": 0.14465891381108792,
+      "constant": 0.14766566265060244
+    },
+    "Ramsey/0+6/step_2_delay_20_ms_repetitions_25_(1).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 5,
+      "exploratory_selected_order": 4,
+      "pulse": 0.12767110632870815,
+      "number": 0.13305464485469273,
+      "constant": 0.12773594377510036
+    },
+    "Ramsey/0+6/step_2_delay_2_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 26,
+      "exploratory_selected_order": 4,
+      "pulse": 0.25792081074804524,
+      "number": 0.25835443865588537,
+      "constant": 0.25856927710843375
+    },
+    "Ramsey/0+6/step_2_delay_3_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 28,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2504041296908479,
+      "number": 0.2502648176851789,
+      "constant": 0.24956325301204815
+    },
+    "Ramsey/0+6/step_2_delay_3_ms_repetitions_25_(1).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 5,
+      "pulse": 0.2239147277020053,
+      "number": 0.21891843536570715,
+      "constant": 0.22426204819277107
+    },
+    "Ramsey/0+6/step_2_delay_4_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.22250374325730202,
+      "number": 0.2185349974875162,
+      "constant": 0.22298192771084333
+    },
+    "Ramsey/0+6/step_2_delay_4_ms_repetitions_25_(1).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 12,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2614055140839065,
+      "number": 0.2553786685872213,
+      "constant": 0.2658584337349397
+    },
+    "Ramsey/0+6/step_2_delay_6_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 186,
+      "exploratory_selected_order": 3,
+      "pulse": 0.2188602648917608,
+      "number": 0.2089178321643272,
+      "constant": 0.2194277108433735
+    },
+    "Ramsey/0+6/step_2_delay_8_ms_repetitions_25_(0).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 7,
+      "exploratory_selected_order": 4,
+      "pulse": 0.23487821413562252,
+      "number": 0.23796831438142502,
+      "constant": 0.2378363453815261
+    },
+    "Ramsey/0+6/step_2_delay_8_ms_repetitions_25_(1).xlsx": {
+      "state": "0+6",
+      "gap": 6,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.19487995967277053,
+      "number": 0.19868146365838157,
+      "constant": 0.19862951807228918
+    },
+    "Ramsey/1+2/step_2_delay_0.1_ms_(0).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.27112976561364377,
+      "number": 0.27112976561364377,
+      "constant": 0.2711671686746988
+    },
+    "Ramsey/1+2/step_2_delay_0.5_ms_(0).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 25,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2829230755110294,
+      "number": 0.2829230755110294,
+      "constant": 0.2828702309236948
+    },
+    "Ramsey/1+2/step_2_delay_100_ms_(0).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 5,
+      "pulse": 0.06722955756970984,
+      "number": 0.06722955756970984,
+      "constant": 0.06710592369477908
+    },
+    "Ramsey/1+2/step_2_delay_10_ms_(0).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.22480298551831393,
+      "number": 0.22480298551831393,
+      "constant": 0.22453689759036144
+    },
+    "Ramsey/1+2/step_2_delay_15_ms_(0).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 9,
+      "exploratory_selected_order": 4,
+      "pulse": 0.20750281338787752,
+      "number": 0.20750281338787752,
+      "constant": 0.20712349397590363
+    },
+    "Ramsey/1+2/step_2_delay_1_ms_(0).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 5,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2828097406806737,
+      "number": 0.2828097406806737,
+      "constant": 0.2831300200803212
+    },
+    "Ramsey/1+2/step_2_delay_1_ms_(1).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 6,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2893735011319317,
+      "number": 0.2893735011319317,
+      "constant": 0.2892871485943775
+    },
+    "Ramsey/1+2/step_2_delay_20_ms_(0).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.18889414150071415,
+      "number": 0.18889414150071415,
+      "constant": 0.18902359437751004
+    },
+    "Ramsey/1+2/step_2_delay_2_ms_(0).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 24,
+      "exploratory_selected_order": 4,
+      "pulse": 0.24996250318067162,
+      "number": 0.24996250318067162,
+      "constant": 0.2499435240963855
+    },
+    "Ramsey/1+2/step_2_delay_30_ms_(0).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 75,
+      "exploratory_selected_order": 4,
+      "pulse": 0.1683811846734093,
+      "number": 0.1683811846734093,
+      "constant": 0.1683471385542169
+    },
+    "Ramsey/1+2/step_2_delay_40_ms_(0).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.12861666477646466,
+      "number": 0.12861666477646466,
+      "constant": 0.12876506024096385
+    },
+    "Ramsey/1+2/step_2_delay_5_ms_(0).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 6,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2608668016529806,
+      "number": 0.2608668016529806,
+      "constant": 0.2609789156626505
+    },
+    "Ramsey/1+2/step_2_delay_60_ms_(0).xlsx": {
+      "state": "1+2",
+      "gap": 1,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.11257464383276326,
+      "number": 0.11257464383276326,
+      "constant": 0.11237324297188754
+    },
+    "Ramsey/1+3/step_2_delay_0.1_ms_(0).xlsx": {
+      "state": "1+3",
+      "gap": 2,
+      "used": 179,
+      "unused": 42,
+      "exploratory_selected_order": 4,
+      "pulse": 0.24422931857108224,
+      "number": 0.24546768238478042,
+      "constant": 0.24661144578313257
+    },
+    "Ramsey/1+3/step_2_delay_0.2_ms_(0).xlsx": {
+      "state": "1+3",
+      "gap": 2,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.24491081936790907,
+      "number": 0.24510079231939896,
+      "constant": 0.2449924698795181
+    },
+    "Ramsey/1+3/step_2_delay_0.5_ms_(0).xlsx": {
+      "state": "1+3",
+      "gap": 2,
+      "used": 179,
+      "unused": 9,
+      "exploratory_selected_order": 4,
+      "pulse": 0.24666846896443326,
+      "number": 0.24694978321622849,
+      "constant": 0.24656752008032137
+    },
+    "Ramsey/1+3/step_2_delay_10_ms_(0).xlsx": {
+      "state": "1+3",
+      "gap": 2,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.18900196773079916,
+      "number": 0.18800219960227457,
+      "constant": 0.18852786144578315
+    },
+    "Ramsey/1+3/step_2_delay_15_ms_(0).xlsx": {
+      "state": "1+3",
+      "gap": 2,
+      "used": 179,
+      "unused": 6,
+      "exploratory_selected_order": 4,
+      "pulse": 0.17088330198465823,
+      "number": 0.17135269363582073,
+      "constant": 0.17126506024096388
+    },
+    "Ramsey/1+3/step_2_delay_1_ms_(0).xlsx": {
+      "state": "1+3",
+      "gap": 2,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2567305749096036,
+      "number": 0.25668950567218624,
+      "constant": 0.2566792168674699
+    },
+    "Ramsey/1+3/step_2_delay_20_ms_(0).xlsx": {
+      "state": "1+3",
+      "gap": 2,
+      "used": 179,
+      "unused": 6,
+      "exploratory_selected_order": 4,
+      "pulse": 0.15613727108262462,
+      "number": 0.15632315099780222,
+      "constant": 0.1560178212851406
+    },
+    "Ramsey/1+3/step_2_delay_30_ms_(0).xlsx": {
+      "state": "1+3",
+      "gap": 2,
+      "used": 179,
+      "unused": 5,
+      "exploratory_selected_order": 4,
+      "pulse": 0.12521746142673043,
+      "number": 0.12346859092522848,
+      "constant": 0.12546310240963854
+    },
+    "Ramsey/1+3/step_2_delay_40_ms_(0).xlsx": {
+      "state": "1+3",
+      "gap": 2,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.09137263901944666,
+      "number": 0.08901065312311623,
+      "constant": 0.09153237951807228
+    },
+    "Ramsey/1+3/step_2_delay_5_ms_(0).xlsx": {
+      "state": "1+3",
+      "gap": 2,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.22263846650493774,
+      "number": 0.22277626967766767,
+      "constant": 0.2225125502008032
+    },
+    "Ramsey/1+3/step_2_delay_60_ms_(0).xlsx": {
+      "state": "1+3",
+      "gap": 2,
+      "used": 179,
+      "unused": 33,
+      "exploratory_selected_order": 4,
+      "pulse": 0.06746678866124275,
+      "number": 0.06833399477909415,
+      "constant": 0.06737449799196787
+    },
+    "Ramsey/2+3/step_2_delay_0.1_ms_(0).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 9,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2625457546113946,
+      "number": 0.2625457546113946,
+      "constant": 0.26264558232931723
+    },
+    "Ramsey/2+3/step_2_delay_0.2_ms_(0).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 26,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2612329763180606,
+      "number": 0.2612329763180606,
+      "constant": 0.261246234939759
+    },
+    "Ramsey/2+3/step_2_delay_0.5_ms_(0).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 4,
+      "exploratory_selected_order": 4,
+      "pulse": 0.24636939647074843,
+      "number": 0.24636939647074843,
+      "constant": 0.24536144578313251
+    },
+    "Ramsey/2+3/step_2_delay_0.5_ms_(1).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 1,
+      "exploratory_selected_order": 4,
+      "pulse": 0.24907364575347718,
+      "number": 0.24907364575347718,
+      "constant": 0.24903990963855424
+    },
+    "Ramsey/2+3/step_2_delay_0.5_ms_(2).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.26790462063654663,
+      "number": 0.26790462063654663,
+      "constant": 0.2678878012048193
+    },
+    "Ramsey/2+3/step_2_delay_10_ms_(0).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2045792809279468,
+      "number": 0.2045792809279468,
+      "constant": 0.2045745481927711
+    },
+    "Ramsey/2+3/step_2_delay_10_ms_(1).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.19295850919749719,
+      "number": 0.19295850919749719,
+      "constant": 0.19300451807228916
+    },
+    "Ramsey/2+3/step_2_delay_15_ms_(0).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.19813484508001794,
+      "number": 0.19813484508001794,
+      "constant": 0.19827434738955824
+    },
+    "Ramsey/2+3/step_2_delay_15_ms_(1).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.19103156324882664,
+      "number": 0.19103156324882664,
+      "constant": 0.19080823293172688
+    },
+    "Ramsey/2+3/step_2_delay_1_ms_(0).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2517261525331743,
+      "number": 0.2517261525331743,
+      "constant": 0.25152986947791167
+    },
+    "Ramsey/2+3/step_2_delay_20_ms_(0).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.1716953160362424,
+      "number": 0.1716953160362424,
+      "constant": 0.1719427710843373
+    },
+    "Ramsey/2+3/step_2_delay_2_ms_(0).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 2,
+      "exploratory_selected_order": 4,
+      "pulse": 0.22948746674840703,
+      "number": 0.22948746674840703,
+      "constant": 0.22948795180722892
+    },
+    "Ramsey/2+3/step_2_delay_30_ms_(0).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.14406827748876344,
+      "number": 0.14406827748876344,
+      "constant": 0.14433107429718875
+    },
+    "Ramsey/2+3/step_2_delay_40_ms_(0).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.12716186479329408,
+      "number": 0.12716186479329408,
+      "constant": 0.12734814257028113
+    },
+    "Ramsey/2+3/step_2_delay_5_ms_(0).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 42,
+      "exploratory_selected_order": 4,
+      "pulse": 0.2093171897236028,
+      "number": 0.2093171897236028,
+      "constant": 0.2093561746987952
+    },
+    "Ramsey/2+3/step_2_delay_60_ms_(0).xlsx": {
+      "state": "2+3",
+      "gap": 1,
+      "used": 179,
+      "unused": 3,
+      "exploratory_selected_order": 4,
+      "pulse": 0.08662431561300822,
+      "number": 0.08662431561300822,
+      "constant": 0.08505271084337347
+    }
+  },
+  "excluded": {
+    "Ramsey/0+1/step_2_delay_80_ms.xlsx": "only 169 of 179 samples",
+    "Ramsey/0+2/step_2_delay_5_ms_(2).xlsx": "only 84 of 179 samples",
+    "Ramsey/0+3/step_1_delay_0.2_ms_repetitions_25_(3).xlsx": "only 268 of 359 samples",
+    "Ramsey/0+3/step_1_delay_0.5_ms_repetitions_25_(3).xlsx": "only 267 of 359 samples",
+    "Ramsey/0+3/step_1_delay_1_ms_repetitions_25_(1).xlsx": "only 232 of 359 samples",
+    "Ramsey/0+3/step_1_delay_1_ms_repetitions_25_(2).xlsx": "only 205 of 359 samples",
+    "Ramsey/0+3/step_1_delay_6_ms_repetitions_25_(2).xlsx": "only 357 of 359 samples",
+    "Ramsey/0+4/step_2_delay_1_ms_repetitions_25_(0).xlsx": "only 160 of 179 samples",
+    "Ramsey/0+6/step_2_delay_6_ms_repetitions_25_(1).xlsx": "only 178 of 179 samples",
+    "Ramsey/1+2/step_2_delay_0.2_ms_(0).xlsx": "only 140 of 179 samples",
+    "Ramsey/1+2/step_2_delay_1_ms_(2).xlsx": "only 154 of 179 samples",
+    "Ramsey/1+3/step_2_delay_2_ms_(0).xlsx": "only 140 of 179 samples"
+  }
+}
