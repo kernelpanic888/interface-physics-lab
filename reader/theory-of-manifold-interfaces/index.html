@@ -1,0 +1,2148 @@
+<!doctype html>
+
+<html data-lang="ru" lang="ru"
+  ><head
+    ><meta charset="utf-8" /><meta
+      content="width=device-width,initial-scale=1"
+      name="viewport" /><meta content="dark" name="color-scheme" /><meta
+      content="Independent bilingual RU/EN canonical TMI reader: interface definitions, relation composition, category proofs, invariants, semantic error bounds, API verification and limits of claims. Zenodo DOI bibliography."
+      name="description" /><title
+      >Теория Многообразия Интерфейсов · Канонический ридер / TMI Canonical
+      Reader</title
+    ><style>@charset "UTF-8";
+:root {color-scheme:dark;--bg:#07100e;--bg2:#0a1915;--panel:#0b1c18;--line:#284b3d;--ink:#e2f2e9;--muted:#91ad9f;--green:#86f4af;--gold:#e5bd78;--cyan:#77cad8;--red:#f0887c;--red-bg:#251411;--radius:18px;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse 60% 18% at 80% 0%,#163b2a 0,transparent 100%),radial-gradient(ellipse 65% 18% at 0% 55%,#0e2821 0,transparent 100%),var(--bg);color:var(--ink);font:16px/1.74 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}button{font:inherit;cursor:pointer}strong,b{font-weight:680}h1,h2,h3{line-height:1.18;letter-spacing:-.025em}h1{font-size:clamp(3rem,5.5vw,5.7rem);margin:16px 0;max-width:1000px}h2{font-size:clamp(1.65rem,2.7vw,2.45rem);font-weight:660;margin:0}h3{font-size:1.19rem;font-weight:630;margin:25px 0 12px}p{margin:11px 0 18px}small{font-size:.76em}.en{display:none!important}html[data-lang="en"] .ru{display:none!important}html[data-lang="en"] .en{display:initial!important}.top-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#67e69e,#deca76);width:0;z-index:1000}.topbar{height:72px;display:flex;align-items:center;gap:22px;justify-content:space-between;padding:12px max(28px,calc((100vw - 1480px)/2));background:#07130ff0;border-bottom:1px solid #254a3b;backdrop-filter:blur(18px);position:sticky;top:0;z-index:50}.topbar-left{display:flex;align-items:center;gap:18px}.mark{display:grid;place-items:center;height:38px;width:38px;border:1px solid var(--green);color:var(--green);font-size:22px;transform:rotate(45deg);border-radius:8px}.mark span{transform:rotate(-45deg)}.brand{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;letter-spacing:.12em;line-height:1.4;color:var(--green)}.brand small{display:block;color:var(--muted);letter-spacing:.03em}.topbar-actions{display:flex;align-items:center;gap:14px}.backlink{font-size:12px;color:#afd7bd}.lang-switch{display:flex;border:1px solid #385945;padding:3px;border-radius:100px;background:#08110f}.lang-switch button{background:transparent;border:0;border-radius:24px;color:#a1bcaf;font-size:12px;letter-spacing:.07em;font-weight:700;padding:7px 13px}.lang-switch button.active{background:var(--green);color:#052018}.app-shell{max-width:1460px;margin:auto;display:grid;grid-template-columns:255px minmax(0,1fr);gap:clamp(32px,5vw,88px);padding:0 34px}.aside-nav{padding-top:32px;position:sticky;align-self:start;top:84px;height:calc(100vh - 90px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#345748 transparent}.aside-nav h4{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#73bf95;margin:5px 0 18px}.aside-nav a{display:flex;gap:10px;color:#a1baaf;align-items:flex-start;padding:9px 9px;font-size:12px;line-height:1.4;border-left:2px solid transparent;border-radius:0 7px 7px 0}.aside-nav a:hover,.aside-nav a.current{background:#102a20;color:#ddfce7;text-decoration:none;border-left-color:var(--green)}.nav-index{font:10px ui-monospace,monospace;color:#779b88;margin-top:2px}.main{min-width:0;padding-bottom:110px}.hero{padding:95px 0 80px;position:relative;border-bottom:1px solid var(--line);overflow:hidden}.hero:after{content:"";position:absolute;right:4%;top:12%;height:240px;width:240px;border:1px solid #2c684a;border-radius:50%;box-shadow:0 0 0 60px #17472d2a,0 0 0 120px #16402b10;pointer-events:none;opacity:.6}.eyebrow,.overline{font:11px/1.6 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.19em;color:var(--green)}.hero-subtitle{font-size:clamp(18px,2vw,23px);line-height:1.52;color:#bfd7c9;max-width:850px}.hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;color:#93b4a2;font-family:ui-monospace,monospace;font-size:11px}.hero-meta span{padding:7px 11px;border:1px solid #2e4d3d;border-radius:99px;background:#10291d}.hero-rule{max-width:880px;font-family:Georgia,Times,serif;font-size:clamp(21px,3.4vw,38px);line-height:1.34;border-left:3px solid var(--green);padding:0 0 0 26px;margin:30px 0;color:#e2fadd}.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:35px}.cta{border:1px solid #67c493;color:#d6f8df;padding:11px 18px;border-radius:9px;display:inline-flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.05em;font-weight:650}.cta.primary{color:#08160f;background:var(--green)}.cta:hover{text-decoration:none;background:#234534}.cta.primary:hover{background:#b5ffcb}.chapter{padding:75px 0 76px;border-bottom:1px solid #264238;scroll-margin-top:83px;max-width:1020px}.chapter-heading{margin-bottom:20px}.status{display:inline-flex;align-items:center;font:10px/1 ui-monospace,monospace;letter-spacing:.13em;padding:7px 10px;margin-bottom:14px;border:1px solid #397354;background:#103524;color:#99fbc0;border-radius:4px}.status.model{border-color:#887047;background:#30281a;color:#f2cf8b}.status.interpret{border-color:#977948;background:#2b2418;color:#edc17b}.status.example{border-color:#386c79;background:#11303b;color:#a0e7f5}.status.open{border-color:#af5c52;background:#2b1715;color:#ff9a8b}.section-num{font:14px/1.4 ui-monospace,monospace;color:#73bb93;margin-right:20px;vertical-align:middle}.chapter>p{max-width:870px;font-size:16px;color:#c9ddd0}.lead-question{font-size:clamp(24px,3.6vw,37px);font-family:Georgia,serif;line-height:1.42;letter-spacing:-.012em;color:#ebfce9;max-width:940px;padding:21px 0}.path-map{display:flex;align-items:center;gap:6px;justify-content:space-between;background:linear-gradient(90deg,#102d20aa,#0b231e);border:1px solid var(--line);padding:20px 24px;border-radius:15px;margin:26px 0 26px}.path-map>div{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:12%}.path-map b{font:10px ui-monospace,monospace;color:#6e9b80}.path-map span{font:34px ui-monospace,monospace;color:var(--green)}.path-map small{font-size:10px;color:#a3b8ac;text-align:center;line-height:1.3;overflow-wrap:anywhere}.path-map i{font-style:normal;color:var(--gold)}.triple,.extension-grid,.proof-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}.pillar,.extension-grid>div,.proof-grid>div{border:1px solid #335a43;border-radius:12px;background:#0c2118;padding:20px}.pillar.gold{border-color:#695439;background:#231f16}.pillar.cyan{border-color:#356570;background:#0d242a}.pillar-code{font:10px ui-monospace,monospace;color:var(--green);letter-spacing:.13em;display:block;margin-bottom:15px}.pillar strong{font-size:17px}.pillar p,.extension-grid p,.proof-grid p{font-size:13px;line-height:1.65;color:#b4cbbd;margin-bottom:0}.claim-boundary{background:linear-gradient(120deg,#291915,#170f0e);border-left:3px solid var(--red);padding:18px 23px;border-radius:0 10px 10px 0;margin:27px 0;color:#efc9c2;max-width:950px}.boundary-kicker{color:#ff9b91;font:10px ui-monospace,monospace;letter-spacing:.16em}.claim-boundary p{margin:9px 0 0;font-size:14px;line-height:1.65}.equation{background:#0c211a;border:1px solid #2d5440;border-radius:10px;margin:18px 0;padding:22px 54px 22px 24px;position:relative;max-width:950px;overflow:auto;scrollbar-width:thin}.eq-symbols{color:#b9f6cd;font:clamp(14px,2vw,19px)/1.7 "SFMono-Regular",Consolas,"DejaVu Sans Mono",monospace;letter-spacing:-.04em;white-space:pre}.copy{position:absolute;right:12px;top:14px;width:33px;height:33px;background:#173726;color:#9bd6b3;border:1px solid #396449;border-radius:8px}.copy:hover{background:#254f38}.source-ref{display:block;margin-top:23px;font:11px ui-monospace,monospace;color:#6da68e;letter-spacing:.02em}.panel{border:1px solid #2f5040;background:#0b1f19;border-radius:14px;padding:23px;margin:18px 0;min-width:0}.panel h3{margin:0 0 12px}.panel p{color:#bdcfc4;font-size:14px;margin:0}.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.two-col>.panel{margin:0}.diagram{padding:13px}.diagram svg{display:block;width:100%;height:auto}.svg-system{fill:#123224;stroke:#40875e;stroke-width:2}.svg-boundary{fill:#17332299;stroke:#e3b970;stroke-width:2;stroke-dasharray:9 7}.svg-large{font-size:38px;fill:#daffe5;font-family:ui-monospace,monospace}.svg-medium{font-size:29px;fill:#f0c97e;font-family:ui-monospace,monospace}.svg-caption{font-size:17px;fill:#a9c7b4;font-family:ui-monospace,monospace}.steps-diagram{display:flex;align-items:center;justify-content:space-around;margin:26px 0;background:#0c1c17;border:1px solid #2a4c3c;border-radius:12px;padding:28px 18px}.step-node{display:flex;align-items:center;justify-content:center;flex-direction:column;width:80px;height:80px;border-radius:50%;border:1px solid #579e71;color:#a7ffc5;font:30px ui-monospace,monospace;background:#0c3020}.step-node small{font-size:11px;color:#9cbeaa}.step-arrow{color:var(--green);display:flex;flex-direction:column;align-items:center;min-width:80px;font-size:24px}.step-arrow span{font:12px ui-monospace,monospace;color:var(--gold)}.counterexample{border:1px solid #774b3f;background:#221a16;padding:20px;border-radius:11px;color:#e7cbb8}.counterexample>div{display:flex;justify-content:space-around;align-items:center}.counterexample>div>span{font:26px ui-monospace,monospace;color:#fff1dc}.counter-arrows{display:grid;gap:9px;font:14px ui-monospace,monospace}.counter-arrows .ok{color:#b5e7b4}.counter-arrows .fail{color:#f09b8e}.counterexample p{font-size:13px;margin:15px 0 0}.proof-grid>div>b{color:var(--green);display:block;font:12px ui-monospace,monospace;margin-bottom:9px}.proof-grid strong{font-size:16px}.proof-detail{border:1px solid #496650;border-radius:9px;background:#0c2018;margin:24px 0}.proof-detail summary{cursor:pointer;padding:14px 19px;color:#c0efd1;font-size:14px}.proof-detail>div{padding:2px 18px 17px;font-size:14px;color:#b7caba}.collapse-demo{display:flex;gap:19px;align-items:center;justify-content:space-between;border:1px solid #375647;border-radius:12px;padding:25px;background:#0c2019}.collapse-demo svg{flex:1;max-width:420px}.collapse-set{display:flex;flex-direction:column;gap:20px}.collapse-set span{border:1px solid #508c68;border-radius:9px;display:grid;place-items:center;width:70px;height:54px;color:#c8ffdc;font:22px ui-monospace,monospace;background:#183525}.collapse-set.single span{border-color:#d4a259;color:#f1d39c}.flow-rows{display:grid;gap:10px;margin:25px 0}.flow-rows>div{display:grid;grid-template-columns:12px 70px 1fr 1fr;align-items:center;gap:20px;border:1px solid #2e4c3d;background:#0c1d17;padding:13px 17px;border-radius:9px}.flow-rows b{color:var(--green);font-size:23px}.flow-rows small{color:#94baa7}.flow-dot{background:var(--green);width:10px;height:10px;border-radius:50%;box-shadow:0 0 12px #91f6aa88}.gold-dot{background:var(--gold);box-shadow:0 0 12px #cfab6488}.blue-dot{background:var(--cyan);box-shadow:0 0 12px #64c5ed88}.live-chamber{padding:25px;margin:25px 0;background:radial-gradient(circle at 100% 0,#173b2b,transparent 55%),#0a1b15;border:1px solid #44815b;border-radius:16px;box-shadow:0 6px 35px #0003}.chamber-top{font:11px ui-monospace,monospace;color:#95eec0;letter-spacing:.12em;margin-bottom:25px}.live-bullet{display:inline-block;width:8px;height:8px;background:#a8fcbe;border-radius:50%;margin-right:8px;box-shadow:0 0 14px #7df3a2}.slider-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.slider-grid label{display:flex;flex-direction:column;gap:12px;font-size:13px;color:#bed3c2}.slider-grid label strong{color:#e5ffd9;font:24px ui-monospace,monospace}.slider-grid input{width:100%;accent-color:#8aecaf;cursor:pointer}.metric-triplet{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:25px 0}.metric-triplet>div{border:1px solid #315943;background:#102b1d;padding:16px;border-radius:9px}.metric-triplet small{display:block;font:11px ui-monospace,monospace;color:#b1c4b4}.metric-triplet strong{display:block;color:#d0ffe1;font:30px ui-monospace,monospace;margin-top:7px}.metric-bar{height:10px;background:#132c20;border:1px solid #325c44;border-radius:99px;overflow:hidden}.metric-bar>div{background:linear-gradient(90deg,#79f5af,#e3b16d);height:100%;transition:width .25s}.fine{font-size:12px!important;color:#9ab6a5!important;margin:17px 0 0!important}.scenario-tabs{display:flex;gap:8px;flex-wrap:wrap}.scenario{border:1px solid #436d55;background:#153322;color:#a7d7b8;border-radius:8px;padding:9px 12px;font-size:12px}.scenario.active{background:#b0f5c3;color:#14341e;border-color:#befad0;font-weight:700}.api-pipeline{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:28px 0}.api-node{background:#163524;border:1px solid #4b805b;border-radius:12px;min-width:0;flex:1;padding:16px 10px;text-align:center}.api-node small{display:block;font:10px ui-monospace,monospace;color:#a4c9b3;letter-spacing:.11em}.api-node strong{font:33px ui-monospace,monospace;color:#e2fae5}.api-connector{color:#7fe5ac;font-size:32px}.api-connector.bad{color:#f08b7a}.api-results{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.api-results>div{border:1px solid #325340;border-radius:9px;padding:13px}.api-results small,.api-results .micro{font:10px ui-monospace,monospace;color:#9ebdaa;display:block}.api-results strong{display:block;font:21px ui-monospace,monospace;color:#bcfbc9}.api-results strong.bad{color:#f69e91}.api-results .micro{min-height:20px}.trace-log{border:1px solid #2e4d3a;background:#08120e;color:#a3e8b6;padding:15px 17px;border-radius:8px;margin:18px 0;white-space:pre-wrap;word-break:break-word;font:12px/1.8 ui-monospace,monospace}.api-explainer{color:#cfe7d5!important;font-size:14px!important}.cost-graph{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font:14px ui-monospace,monospace}.cost-graph>div{padding:9px 13px;border:1px solid #498a5c;border-radius:7px;color:#bbefd0}.cost-graph>b{color:#dbb56d}.cost-graph>strong{color:#a7ffc2}.extension-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.extension-grid strong{display:block;color:#beeaca;font:18px ui-monospace,monospace}.extension-grid small{display:block;color:#d3b06a;margin-top:9px}.method-timeline{display:grid;gap:10px;grid-template-columns:repeat(5,minmax(0,1fr));margin:25px 0}.method-timeline>div{border-top:2px solid #57aa72;background:#10281c;padding:14px 12px;border-radius:0 0 8px 8px}.method-timeline span{font:11px ui-monospace,monospace;color:#7ac695}.method-timeline b{display:block;color:#c3f9d5;font:17px ui-monospace,monospace;margin:8px 0}.method-timeline p{color:#acc5b4;font-size:12px;margin:0;line-height:1.5}.passport{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:22px 0}.passport>div{padding:15px 10px;background:#10271d;border:1px solid #456f51;border-radius:9px}.passport span{color:#8ccb9b;font:10px ui-monospace,monospace}.passport b{display:block;font-size:13px;line-height:1.3;margin:10px 0}.passport small{color:#c0e3c9;font:12px ui-monospace,monospace}.source-cards{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:26px 0}.source-cards a{display:flex;flex-direction:column;padding:24px;border:1px solid #4a815d;border-radius:11px;background:#10261b;gap:4px}.source-cards a:hover{text-decoration:none;background:#173724}.source-cards span{color:#87d8aa;font:10px ui-monospace,monospace;letter-spacing:.12em;margin-bottom:11px}.source-cards strong{font-size:18px;color:#e0fae8}.source-cards em{color:#a5c6b1;font-style:normal;font-size:13px}.source-cards small{font:11px ui-monospace,monospace;color:#80ad92;margin-top:13px}.coverage-table{border:1px solid #355943;border-radius:9px;overflow:hidden}.coverage-table>div{display:grid;grid-template-columns:1fr 2fr;border-bottom:1px solid #2f4e3a}.coverage-table>div:last-child{border:0}.coverage-table b,.coverage-table span{padding:14px;font-size:13px}.coverage-table b{background:#112a1d;color:#bbecce}.coverage-table span{color:#b6cdbd}.references{display:grid;gap:9px;margin:20px 0}.references a{font-size:13px;color:#9be8b6;padding:10px 13px;border-left:2px solid #4b9c69;background:#10251b}.philosophy-quote{margin:28px 0;border-left:3px solid var(--gold);color:#f3dab2;padding:14px 26px;font:clamp(20px,2.5vw,29px)/1.45 Georgia,serif;background:#242014}.final-thesis{font:clamp(21px,2.9vw,32px)/1.48 Georgia,serif;color:#d2ffe3;border-top:1px solid #4f9a66;border-bottom:1px solid #4f9a66;padding:30px 12px;margin:26px 0}.signature{color:#81af8e!important;font:12px ui-monospace,monospace!important;margin-top:35px!important}.footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid #244c34;padding-top:24px;color:#789b85;font:11px ui-monospace,monospace}.print-link{display:inline-flex;gap:7px;align-items:center;color:#8ddab0;background:transparent;border:1px solid #3a5e45;border-radius:8px;padding:6px 10px}.mobile-toc{display:none}.toast{position:fixed;bottom:25px;right:25px;border:1px solid #75d6a3;background:#122e20;color:#c5ffd7;padding:10px 16px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:100}.toast.show{opacity:1}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid #e6c67c;outline-offset:3px}
+@media(max-width:1090px){.app-shell{grid-template-columns:205px minmax(0,1fr);gap:25px;padding:0 25px}.aside-nav a{font-size:11px}.triple{grid-template-columns:1fr}.method-timeline{grid-template-columns:repeat(3,1fr)}.passport{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.topbar{padding:8px 15px;height:66px}.topbar-actions{gap:6px}.brand{font-size:10px}.brand small{display:none}.backlink{display:none}.aside-nav{display:none}.mobile-toc{display:block;position:sticky;top:66px;background:#091a12e8;backdrop-filter:blur(10px);z-index:40;padding:10px 16px;border-bottom:1px solid #254433}.mobile-toc select{width:100%;padding:9px;background:#10241a;color:#c4f2d1;border:1px solid #386b4c;border-radius:7px}.app-shell{display:block;padding:0 18px}.hero{padding:55px 0 58px}.hero:after{opacity:.2;right:-130px}.hero-meta{gap:6px}.hero-meta span{font-size:10px}.chapter{padding:52px 0}.path-map{padding:14px 6px;gap:2px;overflow:hidden}.path-map>div{flex:1;min-width:0}.path-map span{font-size:23px}.path-map small{font-size:9px}.path-map i{font-size:12px}.two-col,.source-cards,.slider-grid,.extension-grid{grid-template-columns:1fr}.proof-grid{grid-template-columns:1fr}.steps-diagram{padding:19px 6px}.step-node{height:63px;width:63px;font-size:22px}.step-arrow{min-width:52px;font-size:16px}.step-arrow span{font-size:9px}.flow-rows>div{grid-template-columns:10px 45px 1fr}.flow-rows>div small{grid-column:3}.metric-triplet{grid-template-columns:1fr 1fr}.metric-triplet>div:last-child{grid-column:span 2}.api-results{grid-template-columns:1fr 1fr}.api-results>div:last-child{grid-column:span 2}.method-timeline,.passport{grid-template-columns:repeat(2,minmax(0,1fr))}.coverage-table>div{grid-template-columns:1fr}.collapse-demo{padding:12px}.collapse-set span{width:54px;height:44px}.chapter>p{font-size:15px}.equation{padding:17px 48px 17px 14px}.eq-symbols{font-size:13px}.chapter h2{font-size:1.8rem}.source-cards a{padding:18px}}
+
+/* Reader audit: compact layouts preserve the five-step map without vertical word fragmentation. */
+@media (max-width:760px) {
+  .path-map {display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding:10px 16px;overflow:visible}
+  .path-map>div {display:grid;grid-template-columns:24px 32px minmax(0,1fr);gap:12px;align-items:center;min-width:0;padding:9px 0}
+  .path-map>div:not(:first-child) {border-top:1px solid #234a39}
+  .path-map>div b {font-size:11px;text-align:center;margin:0}
+  .path-map>div span {font-size:26px;line-height:1.2}
+  .path-map>div small {font-size:14px;line-height:1.35;text-align:left;overflow-wrap:normal;word-break:normal}
+  .path-map i {display:none}
+  .chapter {scroll-margin-top:125px}
+}
+@media (min-width:761px) and (max-width:850px) {
+  .source-cards {grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:420px) {
+  h1 {font-size:clamp(2rem,10.2vw,2.55rem);overflow-wrap:normal}
+}
+@media (prefers-reduced-motion: reduce) {
+  html {scroll-behavior:auto}
+  *, *::before, *::after {animation-duration:0.01ms!important;transition-duration:0.01ms!important}
+}
+@media print{html{color-scheme:light}body{background:white;color:#101f19;font:11pt Georgia,serif}.topbar,.aside-nav,.mobile-toc,.top-progress,.cta,.copy,.toast,.print-link{display:none!important}.app-shell{display:block;padding:0}.hero{padding:10px 0 35px}.hero:after{display:none}.chapter{break-inside:avoid-page;border-color:#ccc;padding:24px 0}.panel,.equation,.claim-boundary,.live-chamber,.pillar,.source-cards a{background:white!important;box-shadow:none!important;color:#15241c!important;border-color:#999!important}.chapter p,.claim-boundary p,.eq-symbols,.hero-subtitle{color:#19231a!important}.status{border-color:#666;color:#333;background:white}.en{display:none!important}html[data-lang="en"] .ru{display:none!important}html[data-lang="en"] .en{display:initial!important}a{color:#225d41}.svg-system,.svg-boundary{fill:white}.live-chamber{break-inside:avoid-page}}
+
+/* Journal typography, keyboard access and narrow screens. */
+h1,h2{font-family:Georgia,"Times New Roman",serif}
+.brand,.backlink,.lang-switch button,.aside-nav a,.cta,.scenario{font-size:14px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.source-cards a,.source-cards small{min-width:0;overflow-wrap:anywhere}
+.eq-symbols{white-space:pre-wrap;overflow-wrap:anywhere;letter-spacing:0}
+@media(max-width:420px){.topbar{height:auto;min-height:72px;gap:8px;padding:10px 12px}.topbar-left{gap:8px}.brand{font-size:10px}.topbar-actions{gap:6px}.backlink{font-size:11px}.lang-switch button{padding:7px 10px}.mark{width:26px;height:26px;flex-shrink:0}.path-map{padding:16px 8px}.path-map small{font-size:11px}.path-map>div{min-width:0;flex:1}.hero h1{font-size:clamp(2rem,9vw,3rem)}}
+</style
+    ><link
+      rel="canonical"
+      href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/theory-of-manifold-interfaces/" /></head
+  ><body
+    ><div class="top-progress" id="readProgress"></div
+    ><header class="topbar"
+      ><div class="topbar-left"
+        ><div aria-hidden="true" class="mark"><span>◇</span></div
+        ><div class="brand"
+          >TMI · CHAMBERS OF REASON
+          <small>IF / CANONICAL READER · CR-01</small></div
+        ></div
+      ><div class="topbar-actions"
+        ><a
+          class="backlink"
+          href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/"
+          >← <span class="ru">К исследовательской карте</span
+          ><span class="en">Research map</span></a
+        ><div aria-label="Language" class="lang-switch" role="group"
+          ><button aria-pressed="true" class="active" data-set-lang="ru"
+            >RU</button
+          ><button aria-pressed="false" data-set-lang="en">EN</button></div
+        ></div
+      ></header
+    ><nav aria-label="Reader sections" class="mobile-toc"
+      ><select
+        id="mobileJump"
+        aria-label="Навигация по главам / Chapter navigation"
+        ><option
+          data-en="Where does TMI begin?"
+          data-ru="С чего начинается ТМИ?"
+          value="question"
+          >С чего начинается ТМИ?</option
+        ><option
+          data-en="Three levels of one corpus"
+          data-ru="Три уровня одного корпуса"
+          value="layers"
+          >Три уровня одного корпуса</option
+        ><option
+          data-en="System, state and boundary"
+          data-ru="Система, состояние и граница"
+          value="systems"
+          >Система, состояние и граница</option
+        ><option
+          data-en="The canonical interface definition"
+          data-ru="Каноническое определение интерфейса"
+          value="interface"
+          >Каноническое определение интерфейса</option
+        ><option
+          data-en="Composition: from local steps to a path"
+          data-ru="Композиция: из локальных переходов возникает путь"
+          value="composition"
+          >Композиция: из локальных переходов возникает путь</option
+        ><option
+          data-en="Theorem: the category of interfaces"
+          data-ru="Теорема: категория интерфейсов"
+          value="category"
+          >Теорема: категория интерфейсов</option
+        ><option
+          data-en="Order, wholeness and lost distinctions"
+          data-ru="Порядок, целостность и потеря различий"
+          value="invariants"
+          >Порядок, целостность и потеря различий</option
+        ><option
+          data-en="Three flows: data, order and meaning"
+          data-ru="Три потока: данные, порядок, смысл"
+          value="flows"
+          >Три потока: данные, порядок, смысл</option
+        ><option
+          data-en="Why small losses accumulate"
+          data-ru="Почему маленькие потери складываются"
+          value="semantics"
+          >Почему маленькие потери складываются</option
+        ><option
+          data-en="Experiment: an API returns the wrong ID"
+          data-ru="Эксперимент: API возвращает чужой ID"
+          value="api"
+          >Эксперимент: API возвращает чужой ID</option
+        ><option
+          data-en="Transition costs and weighted extension"
+          data-ru="Стоимость перехода и расширение модели"
+          value="weighted"
+          >Стоимость перехода и расширение модели</option
+        ><option
+          data-en="Extension: recovering patterns"
+          data-ru="Приложение: восстановление паттернов"
+          value="patterns"
+          >Приложение: восстановление паттернов</option
+        ><option
+          data-en="Mathematics as an interface to the Universe"
+          data-ru="Математика как интерфейс Вселенной"
+          value="interpretation"
+          >Математика как интерфейс Вселенной</option
+        ><option
+          data-en="Consciousness, harmony, field and manifold"
+          data-ru="Сознание, гармония, поле и многообразие"
+          value="extensions"
+          >Сознание, гармония, поле и многообразие</option
+        ><option
+          data-en="A practical method: Map → Trace → Measure → Diagnose → Transform"
+          data-ru="Практический метод: Map → Trace → Measure → Diagnose → Transform"
+          value="method"
+          >Практический метод: Map → Trace → Measure → Diagnose →
+          Transform</option
+        ><option
+          data-en="What would force us to revise TMI?"
+          data-ru="Что заставит пересмотреть ТМИ?"
+          value="testability"
+          >Что заставит пересмотреть ТМИ?</option
+        ><option
+          data-en="Canonical record and sources"
+          data-ru="Канонический паспорт и источники"
+          value="archive"
+          >Канонический паспорт и источники</option
+        ><option
+          data-en="Return to the original question"
+          data-ru="Возврат к исходному вопросу"
+          value="return"
+          >Возврат к исходному вопросу</option
+        ></select
+      ></nav
+    ><div class="app-shell"
+      ><aside class="aside-nav"
+        ><h4
+          ><span class="ru">Карта чтения</span
+          ><span class="en">Reading map</span></h4
+        ><a data-nav="question" href="#question"
+          ><span class="nav-index">00</span
+          ><span
+            ><span class="ru">С чего начинается ТМИ?</span
+            ><span class="en">Where does TMI begin?</span></span
+          ></a
+        ><a data-nav="layers" href="#layers"
+          ><span class="nav-index">01</span
+          ><span
+            ><span class="ru">Три уровня одного корпуса</span
+            ><span class="en">Three levels of one corpus</span></span
+          ></a
+        ><a data-nav="systems" href="#systems"
+          ><span class="nav-index">02</span
+          ><span
+            ><span class="ru">Система, состояние и граница</span
+            ><span class="en">System, state and boundary</span></span
+          ></a
+        ><a data-nav="interface" href="#interface"
+          ><span class="nav-index">03</span
+          ><span
+            ><span class="ru">Каноническое определение интерфейса</span
+            ><span class="en">The canonical interface definition</span></span
+          ></a
+        ><a data-nav="composition" href="#composition"
+          ><span class="nav-index">04</span
+          ><span
+            ><span class="ru"
+              >Композиция: из локальных переходов возникает путь</span
+            ><span class="en"
+              >Composition: from local steps to a path</span
+            ></span
+          ></a
+        ><a data-nav="category" href="#category"
+          ><span class="nav-index">05</span
+          ><span
+            ><span class="ru">Теорема: категория интерфейсов</span
+            ><span class="en">Theorem: the category of interfaces</span></span
+          ></a
+        ><a data-nav="invariants" href="#invariants"
+          ><span class="nav-index">06</span
+          ><span
+            ><span class="ru">Порядок, целостность и потеря различий</span
+            ><span class="en"
+              >Order, wholeness and lost distinctions</span
+            ></span
+          ></a
+        ><a data-nav="flows" href="#flows"
+          ><span class="nav-index">07</span
+          ><span
+            ><span class="ru">Три потока: данные, порядок, смысл</span
+            ><span class="en">Three flows: data, order and meaning</span></span
+          ></a
+        ><a data-nav="semantics" href="#semantics"
+          ><span class="nav-index">08</span
+          ><span
+            ><span class="ru">Почему маленькие потери складываются</span
+            ><span class="en">Why small losses accumulate</span></span
+          ></a
+        ><a data-nav="api" href="#api"
+          ><span class="nav-index">09</span
+          ><span
+            ><span class="ru">Эксперимент: API возвращает чужой ID</span
+            ><span class="en"
+              >Experiment: an API returns the wrong ID</span
+            ></span
+          ></a
+        ><a data-nav="weighted" href="#weighted"
+          ><span class="nav-index">10</span
+          ><span
+            ><span class="ru">Стоимость перехода и расширение модели</span
+            ><span class="en"
+              >Transition costs and weighted extension</span
+            ></span
+          ></a
+        ><a data-nav="patterns" href="#patterns"
+          ><span class="nav-index">11</span
+          ><span
+            ><span class="ru">Приложение: восстановление паттернов</span
+            ><span class="en">Extension: recovering patterns</span></span
+          ></a
+        ><a data-nav="interpretation" href="#interpretation"
+          ><span class="nav-index">12</span
+          ><span
+            ><span class="ru">Математика как интерфейс Вселенной</span
+            ><span class="en"
+              >Mathematics as an interface to the Universe</span
+            ></span
+          ></a
+        ><a data-nav="extensions" href="#extensions"
+          ><span class="nav-index">13</span
+          ><span
+            ><span class="ru">Сознание, гармония, поле и многообразие</span
+            ><span class="en"
+              >Consciousness, harmony, field and manifold</span
+            ></span
+          ></a
+        ><a data-nav="method" href="#method"
+          ><span class="nav-index">14</span
+          ><span
+            ><span class="ru"
+              >Практический метод: Map → Trace → Measure → Diagnose →
+              Transform</span
+            ><span class="en"
+              >A practical method: Map → Trace → Measure → Diagnose →
+              Transform</span
+            ></span
+          ></a
+        ><a data-nav="testability" href="#testability"
+          ><span class="nav-index">15</span
+          ><span
+            ><span class="ru">Что заставит пересмотреть ТМИ?</span
+            ><span class="en">What would force us to revise TMI?</span></span
+          ></a
+        ><a data-nav="archive" href="#archive"
+          ><span class="nav-index">16</span
+          ><span
+            ><span class="ru">Канонический паспорт и источники</span
+            ><span class="en">Canonical record and sources</span></span
+          ></a
+        ><a data-nav="return" href="#return"
+          ><span class="nav-index">Ω</span
+          ><span
+            ><span class="ru">Возврат к исходному вопросу</span
+            ><span class="en">Return to the original question</span></span
+          ></a
+        ></aside
+      ><main class="main"
+        ><section class="hero"
+          ><div class="eyebrow"
+            >CR-01 / TMI · <span class="ru">ЕДИНЫЙ КАНОНИЧЕСКИЙ РИДЕР</span
+            ><span class="en">UNIFIED CANONICAL READER</span></div
+          ><h1
+            ><span class="ru">Теория<br />Многообразия<br />Интерфейсов</span
+            ><span class="en">Theory of<br />Manifold<br />Interfaces</span></h1
+          ><p><a href="#three-reader-bridge"><span class="ru">Связанные исследования →</span><span class="en">Connected research →</span></a></p><p class="hero-subtitle"
+            ><span class="ru"
+              >От первого различия — к допустимому переходу, композиции и
+              проверяемому инварианту. Полный самостоятельный исследовательский
+              ридер.</span
+            ><span class="en"
+              >From the first distinction to admissible transitions,
+              composition, and testable invariants. A complete standalone
+              research reader.</span
+            ></p
+          ><div class="hero-rule"
+            ><span class="ru"
+              >Различие даёт границу. Интерфейс даёт переход. Доказательство
+              указывает, что сохраняется.</span
+            ><span class="en"
+              >Difference yields a boundary. An interface yields a transition. A
+              proof states what is preserved.</span
+            ></div
+          ><div class="hero-meta"
+            ><span>AUTHOR · A. A. SALKUTSAN</span><span>FULL · v0.4</span
+            ><span>MATH · v1.2</span><span>23 NOV 2026</span
+            ><span
+              ><span class="ru">ОПУБЛИКОВАННЫЙ ЧЕРНОВИК</span
+              ><span class="en">PUBLISHED DRAFT</span></span
+            ></div
+          ><div class="hero-buttons"
+            ><a class="cta primary" href="#question"
+              ><span class="ru">Войти в ридер ↓</span
+              ><span class="en">Enter the reader ↓</span></a
+            ><a class="cta" href="#api"
+              ><span class="ru">К живой проверке →</span
+              ><span class="en">Go to live experiment →</span></a
+            ><a class="cta" href="#archive"
+              ><span class="ru">Библиография ↗</span
+              ><span class="en">Bibliography ↗</span></a
+            ></div
+          ></section
+        ><section class="chapter" id="question"
+          ><header class="chapter-heading"
+            ><span class="status interpret"
+              ><span class="ru">ИНТЕРПРЕТАЦИЯ</span
+              ><span class="en">INTERPRETATION</span></span
+            ><h2
+              ><span class="section-num">00</span
+              ><span class="ru">С чего начинается ТМИ?</span
+              ><span class="en">Where does TMI begin?</span></h2
+            ></header
+          ><div class="lead-question"
+            ><span class="ru"
+              >Как одно различимое состояние становится доступным другому — и
+              какие условия позволяют при этом сохранить структуру?</span
+            ><span class="en"
+              >How does a distinguishable state become accessible to another
+              system — and what conditions let structure survive the
+              transfer?</span
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >ТМИ начинается не с утверждения «всё — интерфейс», а с более
+              точного вопроса: что требуется, чтобы разница между системами
+              стала наблюдаемым, допустимым и проверяемым переходом?</span
+            ><span class="en"
+              >TMI does not begin with “everything is an interface”. It begins
+              with a narrower question: what turns a difference between systems
+              into an observable, admissible, testable transition?</span
+            ></p
+          ><div class="path-map"
+            ><div
+              ><b>01</b><span>Δ</span
+              ><small
+                ><span class="ru">различие</span
+                ><span class="en">distinction</span></small
+              ></div
+            ><i>→</i
+            ><div
+              ><b>02</b><span>B</span
+              ><small
+                ><span class="ru">допустимость</span
+                ><span class="en">admissibility</span></small
+              ></div
+            ><i>→</i
+            ><div
+              ><b>03</b><span>τ</span
+              ><small
+                ><span class="ru">переход</span
+                ><span class="en">transition</span></small
+              ></div
+            ><i>→</i
+            ><div
+              ><b>04</b><span>Φ</span
+              ><small
+                ><span class="ru">поток</span
+                ><span class="en">flow</span></small
+              ></div
+            ><i>→</i
+            ><div
+              ><b>05</b><span>R</span
+              ><small
+                ><span class="ru">инвариант</span
+                ><span class="en">invariant</span></small
+              ></div
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Исходный вопрос: как различие между состояниями становится
+              доступным другой системе? Интерфейс описывается не метафорой, а
+              состояниями, ограничениями и возможными переходами. Такой подход
+              позволяет отдельно проверять формальные следствия и философские
+              интерпретации.</span
+            ><span class="en"
+              >The opening question is how a difference between states becomes
+              accessible to another system. An interface is described not just
+              metaphorically but by states, constraints, and possible
+              transitions. This approach lets us examine formal consequences
+              separately from philosophical interpretations.</span
+            ></p
+          ></section
+        ><section class="chapter" id="layers"
+          ><header class="chapter-heading"
+            ><span class="status model"
+              ><span class="ru">МОДЕЛЬ</span><span class="en">MODEL</span></span
+            ><h2
+              ><span class="section-num">01</span
+              ><span class="ru">Три уровня одного корпуса</span
+              ><span class="en">Three levels of one corpus</span></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >Чтобы не путать доказательство с предположением, весь ридер
+              разделяет три уровня: математический аппарат с явно заданными
+              объектами, интерпретативные гипотезы о смысле и познании и
+              проверяемые инженерные приложения. Каждый вывод читается внутри
+              своего уровня.</span
+            ><span class="en"
+              >To avoid confusing proof with conjecture, the reader
+              distinguishes three layers: a mathematical apparatus with
+              explicitly defined objects, interpretive hypotheses concerning
+              meaning and cognition, and testable engineering applications. Each
+              conclusion is evaluated within its own layer.</span
+            ></p
+          ><div class="triple"
+            ><div class="pillar"
+              ><span class="pillar-code">F / 01</span
+              ><strong
+                ><span class="ru">Формальное ядро</span
+                ><span class="en">Formal core</span></strong
+              ><p
+                ><span class="ru"
+                  >Множества состояний, отношения, допустимость, композиция,
+                  доказательства при явных посылках.</span
+                ><span class="en"
+                  >State sets, relations, admissibility, composition, proofs
+                  under explicit hypotheses.</span
+                ></p
+              ></div
+            ><div class="pillar gold"
+              ><span class="pillar-code">I / 02</span
+              ><strong
+                ><span class="ru">Интерпретация</span
+                ><span class="en">Interpretation</span></strong
+              ><p
+                ><span class="ru"
+                  >Математика как доступ к реальности, смысл, когниция,
+                  гармония, сознание.</span
+                ><span class="en"
+                  >Mathematics as access to reality, meaning, cognition,
+                  harmony, consciousness.</span
+                ></p
+              ></div
+            ><div class="pillar cyan"
+              ><span class="pillar-code">E / 03</span
+              ><strong
+                ><span class="ru">Эксперимент и применение</span
+                ><span class="en">Experiment &amp; application</span></strong
+              ><p
+                ><span class="ru"
+                  >Контракты API, трассы, метрики ошибок, сравнение с базовыми
+                  методами.</span
+                ><span class="en"
+                  >API contracts, traces, error metrics and comparisons with
+                  baseline methods.</span
+                ></p
+              ></div
+            ></div
+          ><aside class="claim-boundary"
+            ><div class="boundary-kicker"
+              ><span class="ru">КРАСНАЯ ГРАНИЦА УТВЕРЖДЕНИЯ</span
+              ><span class="en">RED CLAIM BOUNDARY</span></div
+            ><p class=""
+              ><span class="ru"
+                >Доказательство свойства формального объекта не устанавливает
+                автоматически физический закон, теорию сознания или истинность
+                метафизического тезиса.</span
+              ><span class="en"
+                >A proof about a formal object does not automatically establish
+                a physical law, a theory of consciousness, or a metaphysical
+                thesis.</span
+              ></p
+            ></aside
+          ></section
+        ><section class="chapter" id="systems"
+          ><header class="chapter-heading"
+            ><span class="status formal"
+              ><span class="ru">ФОРМАЛЬНО</span
+              ><span class="en">FORMAL</span></span
+            ><h2
+              ><span class="section-num">02</span
+              ><span class="ru">Система, состояние и граница</span
+              ><span class="en">System, state and boundary</span></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >Система описывается набором состояний Xₛ, выбранным структурным
+              отношением Rₛ, допустимыми внутренними преобразованиями Tₛ и
+              дескриптором границы ∂S. Состояние — элемент выбранной модели, а
+              не скрытая универсальная «сущность» всего существующего.</span
+            ><span class="en"
+              >A system is specified by a state set Xₛ, a selected structural
+              relation Rₛ, admissible internal transformations Tₛ, and a
+              boundary descriptor ∂S. A state is an element of a chosen model,
+              not a claim about a universal hidden essence of all things.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols">S = (Xₛ, Rₛ, Tₛ, ∂S), Rₛ ⊆ Xₛ × Xₛ</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="S = (Xₛ, Rₛ, Tₛ, ∂S),     Rₛ ⊆ Xₛ × Xₛ"
+              type="button"
+              >⧉</button
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Для перехода из A в B отдельно задаются права доступа Accₐᵦ и
+              ограничения Conₐᵦ. Допустимыми считаются только пары, одновременно
+              удовлетворяющие обоим условиям.</span
+            ><span class="en"
+              >For a transition from A to B, access Accₐᵦ and constraints Conₐᵦ
+              are specified separately. Only pairs satisfying both conditions
+              are admissible.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols">Bₐᵦ = Accₐᵦ ∩ Conₐᵦ ⊆ Xₐ × Xᵦ</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="Bₐᵦ = Accₐᵦ ∩ Conₐᵦ ⊆ Xₐ × Xᵦ"
+              type="button"
+              >⧉</button
+            ></div
+          ><div class="two-col"
+            ><div class="panel"
+              ><h3
+                ><span class="ru">Различие не равно расстоянию</span
+                ><span class="en"
+                  >Difference is not automatically distance</span
+                ></h3
+              ><p class=""
+                ><span class="ru"
+                  >Функция Δₐᵦ может оценивать стоимость или несходство, но без
+                  дополнительных условий это ещё не метрика в строгом
+                  смысле.</span
+                ><span class="en"
+                  >A function Δₐᵦ may encode cost or discrepancy; without
+                  additional axioms it is not necessarily a mathematical
+                  metric.</span
+                ></p
+              ></div
+            ><div class="panel"
+              ><h3
+                ><span class="ru">Граница не обязана быть геометрической</span
+                ><span class="en">A boundary need not be geometric</span></h3
+              ><p class=""
+                ><span class="ru"
+                  >Здесь ∂(A,B) — описание правил допустимости, а не обязательно
+                  топологическая поверхность.</span
+                ><span class="en"
+                  >Here ∂(A,B) records admissibility rules; it need not be a
+                  topological surface.</span
+                ></p
+              ></div
+            ></div
+          ></section
+        ><section class="chapter" id="interface"
+          ><header class="chapter-heading"
+            ><span class="status formal"
+              ><span class="ru">ФОРМАЛЬНО</span
+              ><span class="en">FORMAL</span></span
+            ><h2
+              ><span class="section-num">03</span
+              ><span class="ru">Каноническое определение интерфейса</span
+              ><span class="en">The canonical interface definition</span></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >В минимальной математической версии интерфейс — типизированная
+              четвёрка: исходная система, целевая система, разрешённые пары
+              состояний и отношение поддерживаемых переходов.</span
+            ><span class="en"
+              >In the minimal mathematical version, an interface is a typed
+              quadruple: source system, target system, permitted state pairs,
+              and the transition relation the interface supports.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols"
+              >I : A → B = (A, B, Bᵢ, τᵢ), τᵢ ⊆ Bᵢ ⊆ Xₐ × Xᵦ</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="I : A → B = (A, B, Bᵢ, τᵢ),       τᵢ ⊆ Bᵢ ⊆ Xₐ × Xᵦ"
+              type="button"
+              >⧉</button
+            ></div
+          ><div class="diagram panel"
+            ><svg
+              aria-label="Interface model A to B with admissible boundary and actual transition"
+              role="img"
+              viewbox="0 0 960 265"
+            >
+              <defs>
+                <lineargradient id="beam" x1="0" x2="1">
+                  <stop stop-color="#73ebb0"></stop>
+                  <stop offset="1" stop-color="#61c9ec"></stop>
+                </lineargradient>
+              </defs>
+              <rect
+                class="svg-system"
+                height="150"
+                rx="17"
+                width="235"
+                x="33"
+                y="56"
+              ></rect>
+              <rect
+                class="svg-system"
+                height="150"
+                rx="17"
+                width="235"
+                x="688"
+                y="56"
+              ></rect>
+              <rect
+                class="svg-boundary"
+                height="189"
+                rx="18"
+                width="238"
+                x="360"
+                y="38"
+              ></rect>
+              <text class="svg-large" text-anchor="middle" x="151" y="102">
+                A
+              </text>
+              <text class="svg-caption" text-anchor="middle" x="151" y="134">
+                Xₐ
+              </text>
+              <text class="svg-large" text-anchor="middle" x="803" y="102">
+                B
+              </text>
+              <text class="svg-caption" text-anchor="middle" x="803" y="134">
+                Xᵦ
+              </text>
+              <text class="svg-medium" text-anchor="middle" x="479" y="75">
+                Bᵢ
+              </text>
+              <text class="svg-caption" text-anchor="middle" x="479" y="104">
+                τᵢ ⊆ Bᵢ
+              </text>
+              <path
+                d="M268 150 L685 150"
+                stroke="#68dca4"
+                stroke-linecap="round"
+                stroke-width="5"
+              ></path>
+              <path
+                d="M661 138 L685 150 L661 162"
+                fill="none"
+                stroke="#61c9ec"
+                stroke-linejoin="round"
+                stroke-width="5"
+              ></path>
+              <path
+                d="M266 184 Q480 250 689 184"
+                fill="none"
+                stroke="#c18b4c"
+                stroke-dasharray="7 10"
+                stroke-width="2"
+              ></path>
+              <text class="svg-caption" text-anchor="middle" x="479" y="200">
+                <tspan class="ru">допустимый переход</tspan>
+                <tspan class="en">admissible transition</tspan>
+              </text>
+            </svg></div
+          ><p class=""
+            ><span class="ru"
+              >Bᵢ отвечает на вопрос «что разрешено?». τᵢ — «что этот интерфейс
+              способен осуществить?». Наблюдённая трасса представляет ещё один
+              объект: фактическое событие, которое может оказаться вне Bᵢ и
+              тогда свидетельствовать о нарушении контракта.</span
+            ><span class="en"
+              >Bᵢ answers “what is permitted?”; τᵢ answers “what can this
+              interface perform?”. An observed trace is a further object: an
+              actual event that may fall outside Bᵢ and thereby witness a
+              contract violation.</span
+            ></p
+          ><p class=""
+            ><span class="ru"
+              >Пустое τᵢ формально допустимо, но не означает состоявшегося
+              взаимодействия. Двунаправленный символ ↔ следует читать как два
+              направления или связанную пару процессов, а не как гарантированно
+              обратимую функцию.</span
+            ><span class="en"
+              >An empty τᵢ is formally admissible but does not mean an
+              interaction occurred. The bidirectional sign ↔ denotes two
+              directions or a coupled process, not an automatically invertible
+              map.</span
+            ></p
+          ><aside class="claim-boundary"
+            ><div class="boundary-kicker"
+              ><span class="ru">КРАСНАЯ ГРАНИЦА УТВЕРЖДЕНИЯ</span
+              ><span class="en">RED CLAIM BOUNDARY</span></div
+            ><p class=""
+              ><span class="ru"
+                >Старая запись I = ∂ ∘ T сохраняется как интуитивный образ
+                «перевода через границу». Как строгое равенство композиции
+                разных типов объектов она больше не используется.</span
+              ><span class="en"
+                >The legacy I = ∂ ∘ T survives as an intuition of “translation
+                through a boundary”. It is no longer used as an equality
+                composing differently typed objects.</span
+              ></p
+            ></aside
+          ></section
+        ><section class="chapter" id="composition"
+          ><header class="chapter-heading"
+            ><span class="status formal"
+              ><span class="ru">ФОРМАЛЬНО</span
+              ><span class="en">FORMAL</span></span
+            ><h2
+              ><span class="section-num">04</span
+              ><span class="ru"
+                >Композиция: из локальных переходов возникает путь</span
+              ><span class="en"
+                >Composition: from local steps to a path</span
+              ></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >Пусть I ведёт из A в B, а J — из B в C. Композиция должна
+              соединять переходы через одно и то же промежуточное состояние.
+              Поэтому разрешение и поведение композиционируются как бинарные
+              отношения.</span
+            ><span class="en"
+              >Let I run from A to B and J from B to C. Composition must join
+              transitions through the same intermediate state. This is why
+              admissibility and behavior are composed as binary relations.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols">J ∘ I = (A, C, Bⱼ ∘ Bᵢ, τⱼ ∘ τᵢ)</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="J ∘ I = (A, C, Bⱼ ∘ Bᵢ, τⱼ ∘ τᵢ)"
+              type="button"
+              >⧉</button
+            ></div
+          ><div class="equation"
+            ><div class="eq-symbols"
+              >(x,z) ∈ τⱼ ∘ τᵢ ⇔ ∃y : (x,y) ∈ τᵢ ∧ (y,z) ∈ τⱼ</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="(x,z) ∈ τⱼ ∘ τᵢ  ⇔  ∃y : (x,y) ∈ τᵢ ∧ (y,z) ∈ τⱼ"
+              type="button"
+              >⧉</button
+            ></div
+          ><div class="steps-diagram"
+            ><div class="step-node">A <small>x</small></div
+            ><div class="step-arrow"><span>τᵢ ⊆ Bᵢ</span>⟶</div
+            ><div class="step-node">B <small>y</small></div
+            ><div class="step-arrow"><span>τⱼ ⊆ Bⱼ</span>⟶</div
+            ><div class="step-node">C <small>z</small></div></div
+          ><h3
+            ><span class="ru"
+              >Почему нельзя независимо компоновать разрешения и
+              ограничения?</span
+            ><span class="en"
+              >Why not compose access and constraints independently?</span
+            ></h3
+          ><p class=""
+            ><span class="ru"
+              >Рассмотрим конечный контрпример. Один маршрут проходит проверку
+              доступа через b₁, другой — проверку ограничения через b₂. Ни один
+              из маршрутов не проходит оба теста одновременно. Но независимая
+              композиция Acc и Con ошибочно допускает (a,c). Безопасно сначала
+              пересечь ограничения на каждом участке, а уже затем компоновать
+              полученные отношения.</span
+            ><span class="en"
+              >Consider a finite counterexample. One route passes the access
+              check through b₁; a different route passes the constraint check
+              through b₂. Neither route passes both checks at once. Yet
+              composing Acc and Con independently falsely admits (a,c). The safe
+              construction first intersects the constraints at each edge and
+              only then composes the resulting relations.</span
+            ></p
+          ><div class="counterexample"
+            ><div
+              ><span>a</span
+              ><div class="counter-arrows"
+                ><span class="ok">Acc → b₁</span
+                ><span class="fail">Con → b₂</span></div
+              ><span>c</span></div
+            ><p
+              ><span class="ru"
+                >Общего промежуточного свидетеля нет. Итоговая допустимость
+                пуста: Bᵦ꜀ ∘ Bₐᵦ = ∅.</span
+              ><span class="en"
+                >No shared intermediate witness exists. The composed
+                admissibility is empty: Bᵦ꜀ ∘ Bₐᵦ = ∅.</span
+              ></p
+            ></div
+          ></section
+        ><section class="chapter" id="category"
+          ><header class="chapter-heading"
+            ><span class="status formal"
+              ><span class="ru">ФОРМАЛЬНО</span
+              ><span class="en">FORMAL</span></span
+            ><h2
+              ><span class="section-num">05</span
+              ><span class="ru">Теорема: категория интерфейсов</span
+              ><span class="en">Theorem: the category of interfaces</span></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >В минимальном формальном аппарате возникает категория Int⊆. Её
+              объекты — структурированные системы, а стрелки — вложенные пары
+              отношений (B,τ) с τ⊆B. Ниже её свойства доказываются
+              непосредственно из композиции отношений.</span
+            ><span class="en"
+              >The minimal formal apparatus yields the category Int⊆. Its
+              objects are structured systems, and its arrows are nested pairs of
+              relations (B,τ) with τ⊆B. The properties below are proved directly
+              from relational composition.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols"
+              >Hom₍Int⊆₎(A,B) = {(B,τ) | τ ⊆ B ⊆ Xₐ × Xᵦ}</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="Hom₍Int⊆₎(A,B) = {(B,τ) | τ ⊆ B ⊆ Xₐ × Xᵦ}"
+              type="button"
+              >⧉</button
+            ></div
+          ><div class="equation"
+            ><div class="eq-symbols">idₐ = (diag₍Xₐ₎, diag₍Xₐ₎)</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="idₐ = (diag₍Xₐ₎, diag₍Xₐ₎)"
+              type="button"
+              >⧉</button
+            ></div
+          ><div class="proof-grid"
+            ><div
+              ><b>01</b
+              ><strong
+                ><span class="ru">Замкнутость</span
+                ><span class="en">Closure</span></strong
+              ><p
+                ><span class="ru"
+                  >Если τᵢ⊆Bᵢ и τⱼ⊆Bⱼ, то τⱼ∘τᵢ⊆Bⱼ∘Bᵢ по монотонности композиции
+                  отношений.</span
+                ><span class="en"
+                  >If τᵢ⊆Bᵢ and τⱼ⊆Bⱼ, monotonicity of relational composition
+                  gives τⱼ∘τᵢ⊆Bⱼ∘Bᵢ.</span
+                ></p
+              ></div
+            ><div
+              ><b>02</b
+              ><strong
+                ><span class="ru">Ассоциативность</span
+                ><span class="en">Associativity</span></strong
+              ><p
+                ><span class="ru"
+                  >Для B и τ действует обычная ассоциативность композиции
+                  отношений.</span
+                ><span class="en"
+                  >Ordinary relational composition is associative in both B and
+                  τ.</span
+                ></p
+              ></div
+            ><div
+              ><b>03</b
+              ><strong
+                ><span class="ru">Тождество</span
+                ><span class="en">Identity</span></strong
+              ><p
+                ><span class="ru"
+                  >Диагональное отношение является левым и правым тождеством для
+                  обоих компонентов.</span
+                ><span class="en"
+                  >The diagonal relation is a left and right identity for both
+                  components.</span
+                ></p
+              ></div
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Таким образом, аксиомы категории выполнены в этой конкретной
+              конструкции. Отдельно постулировать их не требуется. Обычное
+              отношение R вкладывается как (R,R).</span
+            ><span class="en"
+              >Thus the category laws follow for this concrete construction;
+              they need not be postulated separately. An ordinary relation R
+              embeds as (R,R).</span
+            ></p
+          ><details class="proof-detail"
+            ><summary
+              ><span class="ru">Развернуть строгое доказательство</span
+              ><span class="en">Expand the rigorous proof</span></summary
+            ><div
+              ><p class=""
+                ><span class="ru"
+                  >Пусть I=(B,τ):A→B и J=(D,σ):B→C. Если (x,z)∈σ∘τ, существует y
+                  с (x,y)∈τ и (y,z)∈σ. Из вложений τ⊆B и σ⊆D следует (x,y)∈B и
+                  (y,z)∈D, поэтому (x,z)∈D∘B. Значит, составная стрелка снова
+                  допустима. Для трёх стрелок обе расстановки скобок дают те же
+                  пары концов, соединённые двумя промежуточными свидетелями.
+                  Диагональ diagₓ выбирает неизменённое состояние, и поэтому
+                  R∘diagₓ=R=diagᵧ∘R. Все законы категории выполнены.</span
+                ><span class="en"
+                  >Let I=(B,τ):A→B and J=(D,σ):B→C. If (x,z)∈σ∘τ, some y
+                  witnesses (x,y)∈τ and (y,z)∈σ. Since τ⊆B and σ⊆D, we also have
+                  (x,y)∈B and (y,z)∈D, so (x,z)∈D∘B. The composite is again an
+                  admissible arrow. For three arrows both bracketings use the
+                  same two intermediate witnesses. The diagonal diagₓ selects an
+                  unchanged state, hence R∘diagₓ=R=diagᵧ∘R. All category laws
+                  follow.</span
+                ></p
+              ></div
+            ></details
+          ><aside class="claim-boundary"
+            ><div class="boundary-kicker"
+              ><span class="ru">КРАСНАЯ ГРАНИЦА УТВЕРЖДЕНИЯ</span
+              ><span class="en">RED CLAIM BOUNDARY</span></div
+            ><p class=""
+              ><span class="ru"
+                >Категория Int⊆ — корректная математическая конструкция, но её
+                существование само по себе не доказывает, что обнаружен новый
+                математический примитив. Она родственна стандартной категории
+                Rel и подкатегориям Rel × Rel.</span
+              ><span class="en"
+                >Int⊆ is a valid mathematical construction, but its existence
+                does not establish a newly discovered primitive. It is closely
+                related to the established category Rel and subcategories of Rel
+                × Rel.</span
+              ></p
+            ></aside
+          ></section
+        ><section id="three-reader-bridge" style="border:1px solid currentColor;padding:1rem;margin:1.5rem 0;border-radius:4px"><h2><span class="ru">Связанные исследования</span><span class="en">Connected research</span></h2><p><span class="ru">Три связанные, но самостоятельные ветки: формальное определение, экспериментальная различимость и условный прогноз. Сохранение отношения не гарантирует сохранения различимости.</span><span class="en">Three connected but independent branches: formal definition, experimental distinguishability and conditional prediction. Preserving a relation does not guarantee preserving distinguishability.</span></p><ol style="margin:0;padding-left:1.6rem"><li style="margin:.65rem 0"><strong><span class="ru">ТМИ — математическая основа</span><span class="en">TMI — mathematical foundation</span> · <span class="ru">Вы здесь</span><span class="en">You are here</span></strong><br><span class="ru">Какие переходы допустимы и что они сохраняют?</span><span class="en">Which transitions are admissible and what do they preserve?</span></li><li style="margin:.65rem 0"><strong><a href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-physics-lab/#ipd190-checkpoint"><span class="ru">Физика интерфейса — наблюдаемость</span><span class="en">Interface Physics Lab — observability</span></a></strong><br><span class="ru">Можно ли распознать известные физические связи по измерениям?</span><span class="en">Can known physical connections be recognised from measurements?</span></li><li style="margin:.65rem 0"><strong><a href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-principle/"><span class="ru">Принцип интерфейса — предсказуемость</span><span class="en">The Interface Principle — predictability</span></a></strong><br><span class="ru">Что можно предсказать при повторении взаимодействия?</span><span class="en">What can be predicted when an interaction is repeated?</span></li></ol><p style="border-left:3px solid #ff8186;padding-left:1rem"><span class="ru">Граница: это стыковка исследовательских вопросов и формальных конструкций, а не доказательство ТМИ экспериментом или нового универсального физического закона.</span><span class="en">Boundary: this connects research questions and formal constructions; it is not experimental proof of TMI or a new universal physical law.</span></p><p><a href="https://github.com/kernelpanic888/interface-physics-lab/blob/main/research/THREE-READER-BRIDGE.md"><span class="ru">Карта стыковок и проверяемые границы · Git</span><span class="en">Bridge map and testable boundaries · Git</span></a> · <a href="https://doi.org/10.5281/zenodo.24764727"><span class="ru">Архив всех версий · Zenodo</span><span class="en">All-version archive · Zenodo</span></a></p></section><section class="chapter" id="invariants"
+          ><header class="chapter-heading"
+            ><span class="status formal"
+              ><span class="ru">ФОРМАЛЬНО</span
+              ><span class="en">FORMAL</span></span
+            ><h2
+              ><span class="section-num">06</span
+              ><span class="ru">Порядок, целостность и потеря различий</span
+              ><span class="en"
+                >Order, wholeness and lost distinctions</span
+              ></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >ТМИ использует слово «порядок» не только как расположение
+              элементов, но как сохранение заранее выбранного отношения R при
+              переходе. Для недетерминированного интерфейса используется сильная
+              версия: любой допустимый выбор двух выходов обязан сохранить
+              соответствующее отношение.</span
+            ><span class="en"
+              >TMI uses “order” not only for arrangement but for preservation of
+              a selected relation R. A nondeterministic interface uses a strong
+              version: every pair of outputs corresponding to related inputs
+              must remain related.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols">x Rₐ x′ ∧ x τ y ∧ x′ τ y′ ⇒ y Rᵦ y′</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="x Rₐ x′ ∧ x τ y ∧ x′ τ y′  ⇒  y Rᵦ y′"
+              type="button"
+              >⧉</button
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Если все звенья пути удовлетворяют этому условию, составное
+              отношение тоже его удовлетворяет. Это — настоящая теорема о
+              композиции. Но она не гарантирует, что разные входы остаются
+              различными.</span
+            ><span class="en"
+              >If every edge in a path satisfies this predicate, the composite
+              relation satisfies it too. This is a genuine compositional
+              theorem. But it does not guarantee that distinct inputs remain
+              distinct.</span
+            ></p
+          ><div class="collapse-demo"
+            ><div class="collapse-set"><span>a</span><span>b</span></div
+            ><svg
+              aria-label="Two different inputs map to the same output"
+              role="img"
+              viewbox="0 0 300 100"
+            >
+              <path
+                d="M5 16 Q150 50 292 50 M5 84 Q150 50 292 50"
+                fill="none"
+                stroke="#d7aa5b"
+                stroke-width="3"
+              ></path>
+              <path
+                d="M278 39 L295 50 L278 61"
+                fill="none"
+                stroke="#d7aa5b"
+                stroke-width="3"
+              ></path></svg
+            ><div class="collapse-set single"><span>c</span></div></div
+          ><p class=""
+            ><span class="ru"
+              >Контрпример: f(a)=f(b)=c при универсальном отношении R. Отношение
+              сохраняется, но различие a и b исчезает. Для требования
+              различимости и восстановимости нужно отдельно задать
+              инъективность, отражение отношения или критерий обратного
+              восстановления.</span
+            ><span class="en"
+              >Counterexample: f(a)=f(b)=c under the universal relation R. The
+              relation is preserved while the distinction between a and b
+              disappears. If distinctions must be recoverable, injectivity,
+              relation reflection or an explicit recovery criterion is
+              needed.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols"
+              >Whole₍R,cov₎(I)=1 ⇔ Presᵣ(I) ∧ Dom(τᵢ)=Xₐ</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="Whole₍R,cov₎(I)=1  ⇔  Presᵣ(I) ∧ Dom(τᵢ)=Xₐ"
+              type="button"
+              >⧉</button
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Покрытая целостность дополнительно требует существования выхода
+              для каждого входа. Она сохраняется при композиции двух таких
+              интерфейсов — но не означает сохранения всей информации или
+              смысла.</span
+            ><span class="en"
+              >Covered wholeness additionally requires an output for every
+              input. It composes for two such interfaces — but it is not
+              equivalent to preservation of all information or meaning.</span
+            ></p
+          ></section
+        ><section class="chapter" id="flows"
+          ><header class="chapter-heading"
+            ><span class="status model"
+              ><span class="ru">МОДЕЛЬ</span><span class="en">MODEL</span></span
+            ><h2
+              ><span class="section-num">07</span
+              ><span class="ru">Три потока: данные, порядок, смысл</span
+              ><span class="en">Three flows: data, order and meaning</span></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >Над одной и той же трассой могут существовать разные критерии
+              успеха. Данные прошли, но структура ответа нарушена; синтаксис
+              корректен, но адресат понял фразу иначе; отношение сохранилось, но
+              состояние было схлопнуто. Эти различия нужны для диагностики, а не
+              для объявления универсальной физики потоков.</span
+            ><span class="en"
+              >The same trace can pass one success criterion and fail another.
+              Data arrive while the returned structure is wrong; syntax is valid
+              while a listener interprets the utterance differently; a relation
+              survives while states collapse. These distinctions are diagnostic,
+              not universal physics of flows.</span
+            ></p
+          ><div class="flow-rows"
+            ><div
+              ><span class="flow-dot"></span><b>Φᴅ</b
+              ><strong
+                ><span class="ru">Поток данных</span
+                ><span class="en">Data flow</span></strong
+              ><small
+                ><span class="ru">переходы и трассы</span
+                ><span class="en">transitions and traces</span></small
+              ></div
+            ><div
+              ><span class="flow-dot gold-dot"></span><b>Φᴏ</b
+              ><strong
+                ><span class="ru">Поток порядка</span
+                ><span class="en">Order flow</span></strong
+              ><small
+                ><span class="ru">сохранение выбранного R</span
+                ><span class="en">preservation of selected R</span></small
+              ></div
+            ><div
+              ><span class="flow-dot blue-dot"></span><b>Φѕ</b
+              ><strong
+                ><span class="ru">Поток смысла</span
+                ><span class="en">Meaning flow</span></strong
+              ><small
+                ><span class="ru">интерпретация и метрика Σ</span
+                ><span class="en">interpretation and metric Σ</span></small
+              ></div
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Для последовательности интерфейсов p=(I₁,…,Iₙ) поток возможных
+              концов задаётся композицией. Фактическая трасса также содержит
+              промежуточные состояния, которые помогают локализовать
+              ошибку.</span
+            ><span class="en"
+              >For an interface path p=(I₁,…,Iₙ), possible endpoints are
+              determined by composition. An actual trace also records
+              intermediate states, which can help localize a fault.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols">Φₚ = τₙ ∘ τₙ₋₁ ∘ … ∘ τ₁</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="Φₚ = τₙ ∘ τₙ₋₁ ∘ … ∘ τ₁"
+              type="button"
+              >⧉</button
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Для значения «информация» полная ТМИ предлагает тройку
+              Q=(D,Oᵩ,σ*). Это полезный язык коммуникативной структуры, но не
+              тождество из теории Шеннона. Смысл в контексте X описывается
+              отдельным интерпретатором Jₓ(Q,Cₓ).</span
+            ><span class="en"
+              >For “information,” Full TMI proposes Q=(D,Oᵩ,σ*). This is useful
+              vocabulary for communicative structure, not an identity in Shannon
+              information theory. Meaning in context X is represented by a
+              separate interpreter Jₓ(Q,Cₓ).</span
+            ></p
+          ></section
+        ><section class="chapter" id="semantics"
+          ><header class="chapter-heading"
+            ><span class="status model"
+              ><span class="ru">МОДЕЛЬ</span><span class="en">MODEL</span></span
+            ><h2
+              ><span class="section-num">08</span
+              ><span class="ru">Почему маленькие потери складываются</span
+              ><span class="en">Why small losses accumulate</span></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >Для смысловых состояний σ₀,…,σₙ сначала надо выбрать общее
+              пространство Σ и метрику dΣ. Только после этого можно оценить
+              сохранение смысла по пути.</span
+            ><span class="en"
+              >For semantic states σ₀,…,σₙ, one first chooses a common space Σ
+              and a metric dΣ. Only then can end-to-end semantic preservation be
+              evaluated.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols"
+              >dΣ(σ₀,σₙ) ≤ Σₖ₌₁ⁿ dΣ(σₖ₋₁,σₖ) ≤ Σₖ₌₁ⁿ εₖ</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="dΣ(σ₀,σₙ) ≤ Σₖ₌₁ⁿ dΣ(σₖ₋₁,σₖ) ≤ Σₖ₌₁ⁿ εₖ"
+              type="button"
+              >⧉</button
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Если на каждом из n переходов отклонение не больше ε, верхняя
+              граница полной ошибки — nε, а не ε. Ниже — интерактивная
+              иллюстрация этой оценки, а не измерение реального человеческого
+              понимания.</span
+            ><span class="en"
+              >If each of n transitions has distortion at most ε, the endpoint
+              bound is nε, not ε. The live control below illustrates that
+              mathematical bound; it is not a measurement of actual human
+              understanding.</span
+            ></p
+          ><div class="live-chamber" id="loss-chamber"
+            ><div class="chamber-top"
+              ><span class="live-bullet"></span
+              ><span class="ru">ЖИВАЯ КАМЕРА · НАКОПЛЕНИЕ ОШИБКИ</span
+              ><span class="en">LIVE CHAMBER · ERROR ACCUMULATION</span></div
+            ><div class="slider-grid"
+              ><label
+                ><span
+                  ><span class="ru">Число переходов n</span
+                  ><span class="en">Number of hops n</span></span
+                ><strong id="hopsOut">5</strong
+                ><input
+                  id="hops"
+                  max="20"
+                  min="1"
+                  step="1"
+                  type="range"
+                  value="5" /></label
+              ><label
+                ><span
+                  ><span class="ru">Максимум ошибки ε на переход</span
+                  ><span class="en">Maximum per-hop error ε</span></span
+                ><strong id="epsOut">0.08</strong
+                ><input
+                  id="epsilon"
+                  max="30"
+                  min="0"
+                  step="1"
+                  type="range"
+                  value="8" /></label></div
+            ><div class="metric-triplet"
+              ><div><small>D ≤ nε</small><strong id="distOut">0.40</strong></div
+              ><div
+                ><small>Loss ≤ D/(1+D)</small
+                ><strong id="lossOut">28.6%</strong></div
+              ><div
+                ><small>Cond ≥ 1−Loss</small
+                ><strong id="condOut">71.4%</strong></div
+              ></div
+            ><div class="metric-bar"
+              ><div id="lossBar" style="width:28.6%"></div></div
+            ><p class="fine"
+              ><span class="ru"
+                >Верхняя оценка может быть грубой; реальные ошибки могут
+                частично компенсироваться. Для разных смысловых пространств
+                нужны дополнительные отображения совместимости.</span
+              ><span class="en"
+                >The upper bound may be loose; errors can partly cancel.
+                Distinct semantic spaces require compatible transfer maps.</span
+              ></p
+            ></div
+          ><aside class="claim-boundary"
+            ><div class="boundary-kicker"
+              ><span class="ru">КРАСНАЯ ГРАНИЦА УТВЕРЖДЕНИЯ</span
+              ><span class="en">RED CLAIM BOUNDARY</span></div
+            ><p class=""
+              ><span class="ru"
+                >Низкая локальная потеря смысла не гарантирует низкую суммарную
+                потерю на сколь угодно длинном пути. Метрика семантики не
+                вытекает из одних только аксиом ТМИ.</span
+              ><span class="en"
+                >Low local semantic loss does not guarantee low end-to-end loss
+                on arbitrarily long paths. A semantic metric does not follow
+                from TMI’s relational axioms alone.</span
+              ></p
+            ></aside
+          ></section
+        ><section class="chapter" id="api"
+          ><header class="chapter-heading"
+            ><span class="status example"
+              ><span class="ru">ПРОВЕРКА</span
+              ><span class="en">TEST CHAMBER</span></span
+            ><h2
+              ><span class="section-num">09</span
+              ><span class="ru">Эксперимент: API возвращает чужой ID</span
+              ><span class="en"
+                >Experiment: an API returns the wrong ID</span
+              ></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >Возьмём воспроизводимый пример: запрос объекта 42 получает HTTP
+              200, но в теле ответа указан объект 17. Передача данных технически
+              успешна, а требуемое соответствие идентификаторов нарушено.</span
+            ><span class="en"
+              >Consider a reproducible example: a request for object 42 returns
+              HTTP 200, but the response body identifies object 17. Transport
+              succeeds technically while the required identifier correspondence
+              fails.</span
+            ></p
+          ><div class="live-chamber api-chamber"
+            ><div class="chamber-top"
+              ><span class="live-bullet"></span
+              ><span class="ru">ЖИВАЯ КАМЕРА · КОНТРАКТ И ТРАССА</span
+              ><span class="en">LIVE CHAMBER · CONTRACT AND TRACE</span></div
+            ><div aria-label="API scenario" class="scenario-tabs" role="group"
+              ><button class="scenario active" data-scenario="ok"
+                ><span class="ru">01 · Норма</span
+                ><span class="en">01 · Valid</span></button
+              ><button class="scenario" data-scenario="local"
+                ><span class="ru">02 · Локальный сбой</span
+                ><span class="en">02 · Local fault</span></button
+              ><button class="scenario" data-scenario="global"
+                ><span class="ru">03 · Строгий глобальный контракт</span
+                ><span class="en">03 · Stricter global rule</span></button
+              ></div
+            ><div class="api-pipeline"
+              ><div class="api-node"
+                ><small>CLIENT</small><strong>42</strong></div
+              ><span class="api-connector" id="edgeOne">→</span
+              ><div class="api-node"
+                ><small>SERVICE</small><strong id="serviceVal">42</strong></div
+              ><span class="api-connector" id="edgeTwo">→</span
+              ><div class="api-node"
+                ><small>DATABASE</small><strong id="dbVal">42</strong></div
+              ></div
+            ><div class="api-results"
+              ><div
+                ><small>HTTP</small><strong>200</strong
+                ><span class="micro"
+                  ><span class="ru">технический статус</span
+                  ><span class="en">transport status</span></span
+                ></div
+              ><div
+                ><small>LOCAL BOUNDARY</small
+                ><strong id="localStatus">PASS</strong
+                ><span class="micro" id="localCaption"></span></div
+              ><div
+                ><small>END-TO-END</small><strong id="globalStatus">PASS</strong
+                ><span class="micro" id="globalCaption"></span></div></div
+            ><div class="trace-log" id="traceLog"
+              >[client] request user=42 [service] query user=42 [database]
+              response user=42</div
+            ><p class="api-explainer" id="apiExplain"></p></div
+          ><div class="equation"
+            ><div class="eq-symbols">Bad(Obs, B) = Obs ∖ B</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="Bad(Obs, B) = Obs ∖ B"
+              type="button"
+              >⧉</button
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Если глобальная спецификация в точности совпадает с
+              композиционной оболочкой Bₚ, то наблюдаемое нарушение конца пути
+              означает хотя бы одно нарушенное локальное условие. Но одна
+              конечная пара не указывает, какое именно звено неисправно: нужна
+              внутренняя трасса.</span
+            ><span class="en"
+              >If the global specification is exactly the composed envelope Bₚ,
+              an observed endpoint violation entails at least one local
+              violation. But an endpoint pair alone cannot identify which edge
+              failed: intermediate tracing is needed.</span
+            ></p
+          ><aside class="claim-boundary"
+            ><div class="boundary-kicker"
+              ><span class="ru">КРАСНАЯ ГРАНИЦА УТВЕРЖДЕНИЯ</span
+              ><span class="en">RED CLAIM BOUNDARY</span></div
+            ><p class=""
+              ><span class="ru"
+                >Если внешний контракт строже Bₚ, он может нарушиться даже при
+                соблюдении всех локальных ограничений. Этот случай отдельно
+                показан в сценарии 03. Инженерная демонстрация не доказывает
+                преимущества ТМИ над обычной распределённой трассировкой.</span
+              ><span class="en"
+                >If an external contract is stricter than Bₚ, it may fail even
+                when every local restriction is satisfied. Scenario 03
+                illustrates this. An engineering demonstration does not
+                establish superiority over ordinary distributed tracing.</span
+              ></p
+            ></aside
+          ></section
+        ><section class="chapter" id="weighted"
+          ><header class="chapter-heading"
+            ><span class="status formal"
+              ><span class="ru">ФОРМАЛЬНО</span
+              ><span class="en">FORMAL</span></span
+            ><h2
+              ><span class="section-num">10</span
+              ><span class="ru">Стоимость перехода и расширение модели</span
+              ><span class="en"
+                >Transition costs and weighted extension</span
+              ></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >В абстракции v1.2 числовая характеристика Δ отделена от простого
+              разрешения перехода. Дополнительная модель приписывает паре
+              состояний стоимость w(x,y)≥0 или ∞ для невозможного
+              перехода.</span
+            ><span class="en"
+              >In v1.2 a numerical discrepancy Δ is separated from mere
+              permission. An optional extension assigns each pair a cost
+              w(x,y)≥0 or ∞ for an impossible transition.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols"
+              >(v ⋆ w)(x,z) = infᵧ [ w(x,y) + v(y,z) ]</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="(v ⋆ w)(x,z) = infᵧ [ w(x,y) + v(y,z) ]"
+              type="button"
+              >⧉</button
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Операция вычисляет инфимум суммарной стоимости по допустимым
+              промежуточным путям. Он не обязан достигаться и сам по себе не
+              учитывает, какие переходы фактически реализуются через τ.
+              Диагональ с нулевой стоимостью и бесконечной стоимостью вне
+              диагонали служит тождеством. При заданных предпосылках получаем
+              категорию взвешенных интерфейсов.</span
+            ><span class="en"
+              >The operation computes the infimum of total costs over
+              boundary-admissible intermediate paths. The infimum need not be
+              attained and does not automatically restrict paths to actually
+              supported transitions τ. A zero-cost diagonal, with infinite cost
+              off the diagonal, serves as identity. Under the stated assumptions
+              this yields a category of weighted interfaces.</span
+            ></p
+          ><p
+            ><span class="ru"
+              >Точно: w: Xₐ×Xᵦ → [0,∞], B_w = {(x,y) | w(x,y)&lt;∞}, τ⊆B_w. Для
+              пустого множества путей inf ∅=∞. Тождество eₓ(x,x′) равно 0 при
+              x=x′ и ∞ иначе. Составной интерфейс — (v⋆w, σ∘τ), тождественный —
+              (eₓ,diagₓ).</span
+            ><span class="en"
+              >Precisely: w: Xₐ×Xᵦ → [0,∞], B_w = {(x,y) | w(x,y)&lt;∞}, τ⊆B_w.
+              For no paths, inf ∅=∞. The identity eₓ(x,x′) is 0 when x=x′ and ∞
+              otherwise. The composite interface is (v⋆w, σ∘τ); the identity is
+              (eₓ,diagₓ).</span
+            ></p
+          ><p
+            ><span class="ru"
+              >Замкнутость: свидетель поддерживаемой композиции имеет конечную
+              сумму стоимостей, поэтому инфимум конечен. Ассоциативность: обе
+              расстановки скобок дают inf по одной и той же сумме трёх
+              неотрицательных расширенных стоимостей. Закон тождества оставляет
+              единственное конечное слагаемое на диагонали.</span
+            ><span class="en"
+              >Closure: a supported composite has a witness of finite total
+              cost, hence a finite infimum. Associativity: both bracketings take
+              the infimum of the same sum of three nonnegative extended costs.
+              The identity law leaves only the finite diagonal term.</span
+            ></p
+          ><div class="panel"
+            ><h3
+              ><span class="ru">Пример с задержкой</span
+              ><span class="en">Example with latency</span></h3
+            ><div class="cost-graph"
+              ><div>Client</div><b>2 ms</b><div>Service</div><b>5 ms</b
+              ><div>DB</div><strong>7 ms</strong></div
+            ><p class=""
+              ><span class="ru"
+                >Это иллюстративные, а не эмпирически измеренные значения.
+                Сложение задержек допустимо лишь в выбранной модели
+                стоимости.</span
+              ><span class="en"
+                >These values are illustrative, not empirical measurements.
+                Adding latencies is valid only in the chosen cost model.</span
+              ></p
+            ></div
+          ><aside class="claim-boundary"
+            ><div class="boundary-kicker"
+              ><span class="ru">КРАСНАЯ ГРАНИЦА УТВЕРЖДЕНИЯ</span
+              ><span class="en">RED CLAIM BOUNDARY</span></div
+            ><p class=""
+              ><span class="ru"
+                >Стоимость w сама по себе не является энергией, временем или
+                семантической потерей. Такую интерпретацию необходимо
+                калибровать и проверять для каждой предметной области.</span
+              ><span class="en"
+                >A cost w is not automatically energy, physical time, or
+                semantic loss. The chosen interpretation needs domain-specific
+                calibration and validation.</span
+              ></p
+            ></aside
+          ></section
+        ><section class="chapter" id="patterns"
+          ><header class="chapter-heading"
+            ><span class="status formal"
+              ><span class="ru">ФОРМАЛЬНО</span
+              ><span class="en">FORMAL</span></span
+            ><h2
+              ><span class="section-num">11</span
+              ><span class="ru">Приложение: восстановление паттернов</span
+              ><span class="en">Extension: recovering patterns</span></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >Этот необязательный модуль не входит в минимальное ядро ТМИ. Для
+              конечного множества V он рассматривает разбиения на классы и
+              семейства признаков, по которым можно восстановить заданное
+              разбиение Π.</span
+            ><span class="en"
+              >This optional module is not part of the minimal TMI core. For a
+              finite set V, it studies partitions into classes and families of
+              features from which a target partition Π can be recovered.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols">s(F) = Sep(Πꜰ, Π), s(F)=1 ⇔ Πꜰ=Π</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="s(F) = Sep(Πꜰ, Π),      s(F)=1 ⇔ Πꜰ=Π"
+              type="button"
+              >⧉</button
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Жадный алгоритм по одному добавляет признак, максимизирующий
+              близость разбиений. При единственном минимальном наборе F* и
+              строгом разрыве γ между лучшими правильными и посторонними
+              признаками он восстанавливает F*.</span
+            ><span class="en"
+              >A greedy procedure adds one feature at a time, maximizing
+              partition similarity. With a unique minimum support F* and a
+              strict score gap γ separating relevant from irrelevant candidates,
+              the procedure recovers F*.</span
+            ></p
+          ><p
+            ><span class="ru"
+              >Пусть J — множество m≥1 признаков, F⊆J, Π_F — индуцированное
+              разбиение; Sep: Part(V)²→[0,1] достигает 1 ровно при равенстве
+              разбиений. F* — единственная опора наименьшей мощности, s(F*)=1.
+              Для каждого F⊊F* требуется разрыв ниже; при отсутствии посторонних
+              кандидатов условие пусто.</span
+            ><span class="en"
+              >Let J contain m≥1 features, F⊆J, and Π_F be its induced
+              partition. Sep: Part(V)²→[0,1] equals 1 exactly for equal
+              partitions. F* is the unique minimum-cardinality support, s(F*)=1.
+              The following gap is required for every F⊊F*; it is vacuous if
+              there are no outside candidates.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols"
+              >maxⱼ∈F*∖F s(F∪{j}) ≥ maxⱼ∈J∖(F∪F*) s(F∪{j}) + γ, γ&gt;0</div
+            ><button
+              type="button"
+              class="copy"
+              aria-label="Copy formula"
+              data-copy="maxⱼ∈F*∖F s(F∪{j}) ≥ maxⱼ∈J∖(F∪F*) s(F∪{j}) + γ,  γ&gt;0"
+              >⧉</button
+            ></div
+          ><p
+            ><span class="ru"
+              >Начав с ∅, точный алгоритм добавляет максимизатор s(F∪{j}) до
+              s(F)=1. Индукция по шагам: разрыв исключает посторонний признак;
+              собственное подмножество F* не является опорой по минимальности.
+              Значит, остановка происходит ровно на F*.</span
+            ><span class="en"
+              >Starting at ∅, the exact algorithm adds a maximizer of s(F∪{j})
+              until s(F)=1. Inductively, the gap excludes outside features; no
+              proper subset of F* is a support by minimality. It therefore stops
+              exactly at F*.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols"
+              >∀F⊆J, η&gt;0: P(|ŝₙ(F)−s(F)| ≥ η) ≤ 2 exp(−2nη²)</div
+            ><button
+              type="button"
+              class="copy"
+              aria-label="Copy formula"
+              data-copy="∀F⊆J, η&gt;0:  P(|ŝₙ(F)−s(F)| ≥ η) ≤ 2 exp(−2nη²)"
+              >⧉</button
+            ></div
+          ><p
+            ><span class="ru"
+              >Это отдельное предположение о конкретном оценщике, а не следствие
+              определения Sep. n — объём выборки. Эмпирический алгоритм выбирает
+              ровно k=|F*| признаков. При η=γ/4 и не более m·2ᵐ⁻¹ сравнений
+              объединение исключительных событий даёт оценку ниже; вне них
+              ошибка каждой оценки меньше γ/4 и правильный выбор сохраняется.
+              Независимость между оценками для этого объединения не нужна.
+              Остановка по ŝₙ(F)=1 при неизвестном k требует отдельного
+              обоснования.</span
+            ><span class="en"
+              >This is a separate assumption about the chosen estimator, not a
+              consequence of defining Sep. Here n is sample size. The empirical
+              algorithm selects exactly k=|F*| features. Taking η=γ/4 and at
+              most m·2ᵐ⁻¹ indexed comparisons, a union bound gives the estimate
+              below; outside the exceptional events each error is less than γ/4
+              and correct selection is preserved. Independence between scores is
+              not needed for this union bound. Stopping at ŝₙ(F)=1 with unknown
+              k requires a separate justification.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols"
+              >P(F̂ₙ ≠ F*) ≤ min{1, 2m·2ᵐ⁻¹·exp(−nγ²/8)}</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="P(F̂ₙ ≠ F*) ≤ min{1, 2m·2ᵐ⁻¹·exp(−nγ²/8)}"
+              type="button"
+              >⧉</button
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Вероятностная оценка требует отдельного двухстороннего
+              концентрационного предположения для эмпирических оценок и
+              фиксированного числа выбранных признаков k=|F*|. Без этих условий
+              формула не применяется.</span
+            ><span class="en"
+              >The probability bound requires a separate two-sided concentration
+              assumption for empirical scores and a fixed selection budget
+              k=|F*|. The formula does not apply without these conditions.</span
+            ></p
+          ><aside class="claim-boundary"
+            ><div class="boundary-kicker"
+              ><span class="ru">КРАСНАЯ ГРАНИЦА УТВЕРЖДЕНИЯ</span
+              ><span class="en">RED CLAIM BOUNDARY</span></div
+            ><p class=""
+              ><span class="ru"
+                >Этот блок — дополнительная статистическая задача, а не
+                следствие одной только идеи интерфейса. Он не доказывает
+                способность ТМИ автоматически «открывать» паттерны во внешних
+                данных.</span
+              ><span class="en"
+                >This is an additional statistical problem, not a consequence of
+                the interface concept alone. It does not show that TMI
+                automatically discovers patterns in external data.</span
+              ></p
+            ></aside
+          ></section
+        ><section class="chapter" id="interpretation"
+          ><header class="chapter-heading"
+            ><span class="status interpret"
+              ><span class="ru">ИНТЕРПРЕТАЦИЯ</span
+              ><span class="en">INTERPRETATION</span></span
+            ><h2
+              ><span class="section-num">12</span
+              ><span class="ru">Математика как интерфейс Вселенной</span
+              ><span class="en"
+                >Mathematics as an interface to the Universe</span
+              ></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >Сердце первоначальной концепции сохранено. Если X — познающая
+              система, а U — область реальности, математический язык X можно
+              рассматривать как интерфейс, через который выбранные структуры U
+              становятся читаемыми.</span
+            ><span class="en"
+              >The original conceptual heart remains. If X is a knowing system
+              and U a domain of reality, the mathematics available to X may be
+              understood as an interface through which selected structures of U
+              become readable.</span
+            ></p
+          ><div class="equation"
+            ><div class="eq-symbols">Mₓ ≡ I₍X↔U₎</div
+            ><button
+              aria-label="Copy formula"
+              class="copy"
+              data-copy="Mₓ ≡ I₍X↔U₎"
+              type="button"
+              >⧉</button
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >В ранней версии это тождество получалось по транзитивности двух
+              постулированных равенств: Mₓ≡Lₓ(U) и Lₓ(U)≡I₍X↔U₎. Это корректное
+              внутреннее следствие постулатов, но не независимая проверка их
+              истинности в природе.</span
+            ><span class="en"
+              >In the early version the identity followed by transitivity from
+              two stipulated equalities: Mₓ≡Lₓ(U) and Lₓ(U)≡I₍X↔U₎. That is a
+              valid internal consequence of the postulates, not independent
+              verification of their truth in nature.</span
+            ></p
+          ><blockquote class="philosophy-quote"
+            ><span class="ru"
+              >Математика не только описывает мир; она может выступать
+              формальной границей его читаемости для познающей системы.</span
+            ><span class="en"
+              >Mathematics does not merely describe the world; it can be
+              understood as a formal boundary of its readability to a knowing
+              system.</span
+            ></blockquote
+          ><p class=""
+            ><span class="ru"
+              >Чтобы превратить этот тезис в конкретную математическую модель,
+              нужно определить состояния X и U, правила допуска, преобразование
+              и наблюдаемые инварианты. Чтобы получить физическую теорию,
+              дополнительно нужны измеримые отличительные предсказания.</span
+            ><span class="en"
+              >Turning this thesis into a concrete mathematical instance
+              requires specifying states of X and U, admissibility rules,
+              transitions, and observables. Making a physical theory
+              additionally requires distinctive measurable predictions.</span
+            ></p
+          ><aside class="claim-boundary"
+            ><div class="boundary-kicker"
+              ><span class="ru">КРАСНАЯ ГРАНИЦА УТВЕРЖДЕНИЯ</span
+              ><span class="en">RED CLAIM BOUNDARY</span></div
+            ><p class=""
+              ><span class="ru"
+                >Формальная категория Int⊆ не доказывает, что «Вселенная говорит
+                на математике», что все математические структуры физически
+                существуют или что сознание подчиняется одному интерфейсному
+                механизму.</span
+              ><span class="en"
+                >The formal category Int⊆ does not prove that “the Universe
+                speaks mathematics”, that all mathematical structures exist
+                physically, or that consciousness has one universal interface
+                mechanism.</span
+              ></p
+            ></aside
+          ></section
+        ><section class="chapter" id="extensions"
+          ><header class="chapter-heading"
+            ><span class="status interpret"
+              ><span class="ru">ИНТЕРПРЕТАЦИЯ</span
+              ><span class="en">INTERPRETATION</span></span
+            ><h2
+              ><span class="section-num">13</span
+              ><span class="ru">Сознание, гармония, поле и многообразие</span
+              ><span class="en"
+                >Consciousness, harmony, field and manifold</span
+              ></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >Исторический проект ТМИ шире математического ядра: он
+              рассматривает самонаблюдаемый поток смысла, эстетическую гармонию
+              структур, «поле интерфейсности» и динамику изменения интерфейсов.
+              Эти идеи можно сохранять как исследовательские направления — но с
+              честно указанным статусом.</span
+            ><span class="en"
+              >The historical TMI project extends beyond the mathematical core:
+              self-observing meaning flow, aesthetic harmony, a “field of
+              interfaciality,” and interface dynamics. These remain possible
+              research directions, provided their status is stated
+              explicitly.</span
+            ></p
+          ><div class="extension-grid"
+            ><div
+              ><strong>SelfObserve(Φˢₓ)</strong
+              ><small
+                ><span class="ru">Сознание</span
+                ><span class="en">Consciousness</span></small
+              ><p
+                ><span class="ru"
+                  >Концептуальная гипотеза о рефлексивной интерпретации. Не
+                  определена как достаточный тест сознания.</span
+                ><span class="en"
+                  >A conceptual conjecture about reflexive interpretation. Not a
+                  sufficient test for consciousness.</span
+                ></p
+              ></div
+            ><div
+              ><strong>B := H</strong
+              ><small
+                ><span class="ru">Красота и гармония</span
+                ><span class="en">Beauty and harmony</span></small
+              ><p
+                ><span class="ru"
+                  >Эстетический принцип внутри выбранной модели оценки, не
+                  теорема о физической красоте Вселенной.</span
+                ><span class="en"
+                  >An aesthetic principle within a chosen evaluation model, not
+                  a theorem of cosmic beauty.</span
+                ></p
+              ></div
+            ><div
+              ><strong>Fᵢ(U)</strong
+              ><small
+                ><span class="ru">Поле интерфейсности</span
+                ><span class="en">Field of interfaciality</span></small
+              ><p
+                ><span class="ru"
+                  >Методологическая карта ролей, не физическое поле с
+                  измеренными возбуждениями.</span
+                ><span class="en"
+                  >A methodological catalogue of roles, not a physical field
+                  with measured excitations.</span
+                ></p
+              ></div
+            ><div
+              ><strong>Mᵢ = (V,E,s,t,ℓ,F)</strong
+              ><small
+                ><span class="ru">Многообразие интерфейсов</span
+                ><span class="en">Interface manifold</span></small
+              ><p
+                ><span class="ru"
+                  >На данном уровне — размеченный граф или диаграмма категории;
+                  геометрический атлас не введён.</span
+                ><span class="en"
+                  >At this level a labelled graph or category diagram; a
+                  geometric atlas is not supplied.</span
+                ></p
+              ></div
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Динамика интерфейса допускает изменение B(t) и τ(t); расширение
+              множества разрешённых пар не гарантирует улучшения фактической
+              пропускной способности. Любой следующий физический или когнитивный
+              слой требует своих наблюдаемых величин.</span
+            ><span class="en"
+              >Interface dynamics can vary B(t) and τ(t); expanding allowed
+              pairs does not guarantee better actual throughput. Any subsequent
+              physical or cognitive layer requires its own observables.</span
+            ></p
+          ></section
+        ><section class="chapter" id="method"
+          ><header class="chapter-heading"
+            ><span class="status example"
+              ><span class="ru">ПРОВЕРКА</span
+              ><span class="en">TEST CHAMBER</span></span
+            ><h2
+              ><span class="section-num">14</span
+              ><span class="ru"
+                >Практический метод: Map → Trace → Measure → Diagnose →
+                Transform</span
+              ><span class="en"
+                >A practical method: Map → Trace → Measure → Diagnose →
+                Transform</span
+              ></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >Пятишаговый метод из ранней ТМИ сохранён, но его применение
+              теперь требует явных контрактов, метрик и воспроизводимой трассы.
+              Это методологический цикл, а не арифметическая сумма
+              операций.</span
+            ><span class="en"
+              >The five-step procedure from early TMI survives, but its use now
+              requires explicit contracts, metrics, and replayable traces. It is
+              a methodological workflow, not an arithmetic sum.</span
+            ></p
+          ><div class="method-timeline"
+            ><div
+              ><span>01</span><b>Map</b
+              ><p
+                ><span class="ru">Определить системы, состояния и границы.</span
+                ><span class="en"
+                  >Specify systems, states and boundaries.</span
+                ></p
+              ></div
+            ><div
+              ><span>02</span><b>Trace</b
+              ><p
+                ><span class="ru"
+                  >Зафиксировать возможные пути и реальные переходы.</span
+                ><span class="en"
+                  >Record feasible paths and observed transitions.</span
+                ></p
+              ></div
+            ><div
+              ><span>03</span><b>Measure</b
+              ><p
+                ><span class="ru"
+                  >Выбрать измеримые ошибки, покрытия и инварианты.</span
+                ><span class="en"
+                  >Choose measurable losses, coverage and invariants.</span
+                ></p
+              ></div
+            ><div
+              ><span>04</span><b>Diagnose</b
+              ><p
+                ><span class="ru">Найти кандидатов на нарушение контракта.</span
+                ><span class="en"
+                  >Identify candidate contract violations.</span
+                ></p
+              ></div
+            ><div
+              ><span>05</span><b>Transform</b
+              ><p
+                ><span class="ru">Изменить интерфейс и повторить проверку.</span
+                ><span class="en"
+                  >Modify the interface and repeat the test.</span
+                ></p
+              ></div
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Для инженерного сравнения следует взять общий набор трасс API,
+              одинаковые ошибки и метрики времени до выявления причины. Сравнить
+              ТМИ-подход с обычной distributed tracing, property-based testing и
+              interface/contract automata.</span
+            ><span class="en"
+              >For an engineering benchmark, use the same API trace corpus,
+              injected faults, and time-to-root-cause metrics. Compare the TMI
+              workflow with standard distributed tracing, property-based
+              testing, and interface/contract automata.</span
+            ></p
+          ></section
+        ><section class="chapter" id="testability"
+          ><header class="chapter-heading"
+            ><span class="status open"
+              ><span class="ru">ОТКРЫТО</span><span class="en">OPEN</span></span
+            ><h2
+              ><span class="section-num">15</span
+              ><span class="ru">Что заставит пересмотреть ТМИ?</span
+              ><span class="en">What would force us to revise TMI?</span></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >Полезная теория должна не только объяснять найденные случаи, но и
+              различать случаи, где она работает и где нет. Для каждой области
+              задаётся минимальный паспорт проверки.</span
+            ><span class="en"
+              >A useful theory should not only describe successful examples; it
+              should distinguish cases where the model works from those where it
+              fails. Each application therefore needs a minimal test
+              record.</span
+            ></p
+          ><div class="passport"
+            ><div
+              ><span>INPUT</span
+              ><b
+                ><span class="ru">Состояния</span
+                ><span class="en">States</span></b
+              ><small>Xₐ, Xᵦ</small></div
+            ><div
+              ><span>RULE</span
+              ><b
+                ><span class="ru">Контракт</span
+                ><span class="en">Contract</span></b
+              ><small>B, Cₑ₂ₑ</small></div
+            ><div
+              ><span>OBSERVE</span
+              ><b><span class="ru">Трасса</span><span class="en">Trace</span></b
+              ><small>Obs, Φ</small></div
+            ><div
+              ><span>BASELINE</span
+              ><b
+                ><span class="ru">Сравнение</span
+                ><span class="en">Comparison</span></b
+              ><small>Rel / tracing</small></div
+            ><div
+              ><span>FAIL</span
+              ><b
+                ><span class="ru">Условие неудачи</span
+                ><span class="en">Failure criterion</span></b
+              ><small>Δ metric ≤ 0</small></div
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Если после корректной настройки ТМИ не даёт лучшей локализации,
+              прогноза, ясности инвариантов или другой заранее выбранной метрики
+              по сравнению с более простой моделью, заявленное практическое
+              преимущество для этой области не подтверждается.</span
+            ><span class="en"
+              >If a properly specified TMI approach provides no improvement in
+              localization, prediction, invariant clarity, or another
+              preregistered metric over a simpler baseline, the claimed
+              practical advantage in that domain is not supported.</span
+            ></p
+          ><p class=""
+            ><span class="ru"
+              >Математические теоремы проверяются отдельно: логически через
+              доказательство и механически через Lean 4. Экспериментальное
+              сравнение не заменяет формальную проверку, и наоборот.</span
+            ><span class="en"
+              >Mathematical statements are checked separately by proofs and,
+              where useful, Lean 4. An experimental benchmark cannot replace
+              formal verification, nor vice versa.</span
+            ></p
+          ><aside class="claim-boundary"
+            ><div class="boundary-kicker"
+              ><span class="ru">КРАСНАЯ ГРАНИЦА УТВЕРЖДЕНИЯ</span
+              ><span class="en">RED CLAIM BOUNDARY</span></div
+            ><p class=""
+              ><span class="ru"
+                >Формальная конструкция задаёт композицию и проверяемые
+                инженерные задачи, но сама по себе не даёт независимого
+                эмпирического подтверждения универсальной ТМИ.</span
+              ><span class="en"
+                >The formal construction supplies composition and testable
+                engineering tasks, but by itself does not provide independent
+                empirical validation of universal TMI.</span
+              ></p
+            ></aside
+          ></section
+        ><section class="chapter" id="archive"
+          ><header class="chapter-heading"
+            ><span class="status"
+              ><span class="ru">ИСТОЧНИКИ</span
+              ><span class="en">SOURCES</span></span
+            ><h2
+              ><span class="section-num">16</span
+              ><span class="ru">Канонический паспорт и источники</span
+              ><span class="en">Canonical record and sources</span></h2
+            ></header
+          ><p class=""
+            ><span class="ru"
+              >Этот ридер — самостоятельное изложение ТМИ: все необходимые
+              определения, формулы, условия теорем, доказательства и
+              демонстрационные проверки приведены на самой странице. Внешние
+              публикации указаны только для библиографической
+              прослеживаемости.</span
+            ><span class="en"
+              >This reader is a self-contained presentation of TMI: all
+              necessary definitions, formulas, theorem assumptions, proofs, and
+              demonstration checks appear on this page. External publications
+              are cited solely for bibliographic traceability.</span
+            ></p
+          ><div class="source-cards"
+            ><a
+              href="https://doi.org/10.5281/zenodo.24454162"
+              rel="noopener noreferrer"
+              target="_blank"
+              ><span>ZENODO / DOI</span
+              ><strong>Theory of Manifold Interfaces</strong
+              ><em>Complete Consolidated Edition · v0.4</em
+              ><small>doi.org/10.5281/zenodo.24454162 ↗</small></a
+            ><a
+              href="https://doi.org/10.5281/zenodo.24453736"
+              rel="noopener noreferrer"
+              target="_blank"
+              ><span>ZENODO / DOI</span><strong>Mathematical Abstraction</strong
+              ><em>Revised Formal Edition · v1.2</em
+              ><small>doi.org/10.5281/zenodo.24453736 ↗</small></a
+            ></div
+          ><h3
+            ><span class="ru">Внешние математические ориентиры</span
+            ><span class="en">Related mathematical foundations</span></h3
+          ><div class="references"
+            ><a
+              href="https://doi.org/10.1007/978-1-4757-4721-8"
+              rel="noopener"
+              target="_blank"
+              >Mac Lane · Categories for the Working Mathematician ↗</a
+            ><a
+              href="https://www.emis.de/journals/TAC/reprints/articles/1/tr1.pdf"
+              rel="noopener"
+              target="_blank"
+              >Lawvere · Metric Spaces, Generalized Logic, and Closed Categories
+              ↗</a
+            ><a
+              href="https://dblp.org/rec/conf/sigsoft/AlfaroH01.html"
+              rel="noopener"
+              target="_blank"
+              >de Alfaro &amp; Henzinger · Interface Automata ↗</a
+            ><a
+              href="https://github.com/kernelpanic888/TMI-Lean-Formal-Library"
+              rel="noopener"
+              target="_blank"
+              >TLFL · Lean 4 formalization project ↗</a
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Это библиографические ориентиры и связанная работа, а не
+              доказательство новизны ТМИ. Формализацию Lean следует проверять по
+              конкретным модулям и версиям; наличие репозитория не означает
+              автоматическую механическую проверку всех утверждений
+              ридера.</span
+            ><span class="en"
+              >These are bibliographic directions and related work, not evidence
+              of TMI novelty. Lean formalization must be audited against
+              specific modules and revisions; a repository link does not mean
+              all reader claims have been machine-checked.</span
+            ></p
+          ></section
+        ><section class="chapter closing" id="return"
+          ><header class="chapter-heading"
+            ><span class="status interpret"
+              ><span class="ru">ИНТЕРПРЕТАЦИЯ</span
+              ><span class="en">INTERPRETATION</span></span
+            ><h2
+              ><span class="section-num">Ω</span
+              ><span class="ru">Возврат к исходному вопросу</span
+              ><span class="en">Return to the original question</span></h2
+            ></header
+          ><div class="final-thesis"
+            ><span class="ru"
+              >Различие делает два состояния различимыми. Граница определяет
+              допустимость перехода. Интерфейс задаёт поддерживаемые переходы.
+              Композиция строит путь. Инвариант говорит, что удалось сохранить.
+              Трасса позволяет проверить, что произошло.</span
+            ><span class="en"
+              >Difference makes states distinguishable. A boundary determines
+              which transitions are admissible. An interface specifies supported
+              transitions. Composition builds a path. An invariant states what
+              survives. A trace lets us check what happened.</span
+            ></div
+          ><p class=""
+            ><span class="ru"
+              >Именно здесь ТМИ становится исследованием, а не только метафорой:
+              она обязана указать состояния, правила, переходы, наблюдения и
+              границы собственных выводов. Всё, что дальше — о математике
+              Вселенной, сознании, гармонии или физике, — остаётся открытым и
+              требует отдельной работы.</span
+            ><span class="en"
+              >This is where TMI becomes a research program rather than a
+              metaphor: it must specify states, rules, transitions, observations
+              and its own claim boundaries. What follows — about cosmic
+              mathematics, consciousness, harmony or physics — remains open and
+              requires separate work.</span
+            ></p
+          ><aside class="claim-boundary"
+            ><div class="boundary-kicker"
+              ><span class="ru">КРАСНАЯ ГРАНИЦА УТВЕРЖДЕНИЯ</span
+              ><span class="en">RED CLAIM BOUNDARY</span></div
+            ><p class=""
+              ><span class="ru"
+                >Формальная модель показывает, какие выводы следуют из выбранных
+                определений. Она не доказывает, что весь мир обязан быть устроен
+                именно так.</span
+              ><span class="en"
+                >The formal model shows what follows from chosen definitions. It
+                does not prove that reality as a whole must be structured that
+                way.</span
+              ></p
+            ></aside
+          ><p class="signature"
+            >Alexey Anatolyevich Salkutsan · TMI ·
+            <span class="ru"
+              >Канонический ридер · черновик для авторской вычитки</span
+            ><span class="en"
+              >Canonical reader · draft for author review</span
+            ></p
+          ></section
+        ><footer class="footer"
+          ><span
+            >CR-01 · TMI · Full 0.4 × Mathematical 1.2 ·
+            <span class="ru">Опубликованный черновик · 25.11.2026</span
+            ><span class="en">Published draft · 25 Nov 2026</span></span
+          ><button class="print-link" id="print" type="button"
+            >⎙ <span class="ru">Печать / сохранить PDF</span
+            ><span class="en">Print / save PDF</span></button
+          ></footer
+        ></main
+      ></div
+    ><div aria-live="polite" class="toast" id="toast"></div
+    ><script>(() => {
+const root=document.documentElement;
+function text(ru,en){return root.dataset.lang==='en'?en:ru}
+function setLang(lang){root.dataset.lang=lang;root.lang=lang;document.querySelectorAll('.lang-switch button').forEach(x=>{const active=x.dataset.setLang===lang;x.classList.toggle('active',active);x.setAttribute('aria-pressed',String(active))});renderApi();const select=document.querySelector('#mobileJump'); if(select){select.querySelectorAll('option').forEach(opt=>{opt.textContent=opt.dataset[lang]})}}
+document.querySelectorAll('[data-set-lang]').forEach(x=>x.addEventListener('click',()=>setLang(x.dataset.setLang)));
+function updateProgress(){const range=document.documentElement.scrollHeight-window.innerHeight;document.querySelector('#readProgress').style.width=(range>0?Math.max(0,Math.min(100,100*scrollY/range)):100)+'%';}
+window.addEventListener('scroll',updateProgress,{passive:true}); window.addEventListener('resize',updateProgress);updateProgress();
+const navs=[...document.querySelectorAll('.aside-nav a')];const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){navs.forEach(a=>a.classList.toggle('current',a.dataset.nav===entry.target.id));const select=document.querySelector('#mobileJump');if(select)select.value=entry.target.id;}})},{rootMargin:'-12% 0px -72% 0px',threshold:0});document.querySelectorAll('.chapter').forEach(el=>observer.observe(el));
+const mob=document.querySelector('#mobileJump'); if(mob)mob.addEventListener('change',()=>document.getElementById(mob.value)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+let toastTimeout;function toast(msg){const el=document.querySelector('#toast');el.textContent=msg;el.classList.add('show');clearTimeout(toastTimeout);toastTimeout=setTimeout(()=>el.classList.remove('show'),1800)}
+document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('click',async()=>{const value=btn.dataset.copy;try{if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(value);else{const t=document.createElement('textarea');t.value=value;document.body.appendChild(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw new Error('copy failed')}toast(text('Формула скопирована','Formula copied'))}catch(e){toast(text('Выделите формулу для копирования','Select the formula to copy'))}}));
+const hops=document.querySelector('#hops'),epsilon=document.querySelector('#epsilon');function updateLoss(){const n=+hops.value,e=+epsilon.value/100,d=n*e,L=d/(1+d);document.querySelector('#hopsOut').textContent=n;document.querySelector('#epsOut').textContent=e.toFixed(2);document.querySelector('#distOut').textContent=d.toFixed(2);document.querySelector('#lossOut').textContent=(L*100).toFixed(1)+'%';document.querySelector('#condOut').textContent=((1-L)*100).toFixed(1)+'%';document.querySelector('#lossBar').style.width=(L*100)+'%'}hops.addEventListener('input',updateLoss);epsilon.addEventListener('input',updateLoss);updateLoss();
+let scenario='ok';const scen={
+  ok:{db:'42',edge:'PASS',global:'PASS',log:'[client]  request user=42\n[service] query   user=42\n[database] result user=42',ru:'Оба локальных перехода удовлетворяют ограничениям; конечное условие requestedId=responseId соблюдено.',en:'Both local transitions satisfy their boundaries; requestedId=responseId holds at the endpoint.'},
+  local:{db:'17',edge:'FAIL',global:'FAIL',log:'[client]  request user=42\n[service] query   user=42\n[database] result user=17    ← violating pair (42,17)',ru:'Второй переход (42→17) нарушает локальный контракт B_service,db. Промежуточная трасса локализует первое нарушение.',en:'The second step (42→17) violates local B_service,db. An intermediate trace locates the first violated contract.'},
+  global:{db:'17',edge:'PASS',global:'FAIL',log:'[client]  request user=42\n[service] query   user=42\n[database] mapping 42→17 is locally permitted\n[e2e]      requestedId=responseId fails',ru:'Здесь локальный контракт допускает переназначение 42→17, но более строгая внешняя спецификация требует совпадения ID. Локального нарушения нет; глобальное есть.',en:'Here the local contract permits remapping 42→17, but the stricter external specification requires identical IDs. No local boundary is violated; the global rule is.'}
+};
+function renderApi(){const s=scen[scenario],bad=s.global==='FAIL';document.querySelector('#dbVal').textContent=s.db;document.querySelector('#localStatus').textContent=s.edge;document.querySelector('#globalStatus').textContent=s.global;document.querySelector('#localStatus').classList.toggle('bad',s.edge==='FAIL');document.querySelector('#globalStatus').classList.toggle('bad',bad);document.querySelector('#edgeTwo').classList.toggle('bad',scenario==='local');document.querySelector('#localCaption').textContent=text(s.edge==='PASS'?'допустимые переходы':'нарушена граница',s.edge==='PASS'?'allowed transitions':'boundary violated');document.querySelector('#globalCaption').textContent=text(bad?'неверный ID':'ID совпадает',bad?'wrong ID':'ID matches');document.querySelector('#traceLog').textContent=s.log;document.querySelector('#apiExplain').textContent=text(s.ru,s.en);document.querySelectorAll('.scenario').forEach(b=>{const active=b.dataset.scenario===scenario;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});}
+document.querySelectorAll('.scenario').forEach(b=>b.addEventListener('click',()=>{scenario=b.dataset.scenario;renderApi()}));
+const printBtn=document.querySelector('#print');printBtn?.addEventListener('click',()=>window.print());setLang('ru');
+})();</script></body
+  ></html
+>

@@ -1,15 +1,15 @@
 {
-  "title": "Interface Physics Lab: Predicting approximate invariants under repeated interactions",
+  "title": "Interface Physics Lab: TMI, observability and prediction \u2014 three-reader bridge",
   "upload_type": "software",
-  "description": "<p>Cumulative oscillator research and FIP-01–15 reports on symmetry, operational invariants, repeated qubit measurements and local exchange. Includes positive and negative controls and bilingual readers.</p>",
+  "description": "<p>Three-reader bridge connecting Theory of Manifold Interfaces, Interface Physics Lab (IPD-01\u2013190), and The Interface Principle (FIP-01\u2013118). Includes explicit formal/empirical correspondences, negative independent transfer, conditional predictions, protocols, bilingual readers and provenance. No new universal physical law is claimed.</p>",
   "creators": [
     {
       "name": "Salkutsan, Aleksey",
       "orcid": "0009-0006-8717-0492"
     }
   ],
-  "version": "0.15.0",
-  "publication_date": "2026-12-06",
+  "version": "0.16.0",
+  "publication_date": "2026-12-07",
   "access_right": "open",
   "license": "cc-by-4.0",
   "keywords": [
@@ -34,6 +34,26 @@
     },
     {
       "identifier": "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-principle/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24454162",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24453736",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.14146078",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/theory-of-manifold-interfaces/",
       "relation": "isDocumentedBy",
       "scheme": "url"
     }

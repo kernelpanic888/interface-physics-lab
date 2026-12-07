@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "See the linked Zenodo record for version-specific citations. Cite Vera-Avila et al. separately for the original data."
-title: "Interface Physics Lab: Predicting approximate invariants under repeated interactions"
+title: "Interface Physics Lab: TMI, observability and prediction — three-reader bridge"
 authors:
   - family-names: Salkutsan
     given-names: Aleksey
     orcid: "https://orcid.org/0009-0006-8717-0492"
-version: 0.15.0
-date-released: 2026-12-06
+version: 0.16.0
+date-released: 2026-12-07
 url: "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-physics-lab/"
 repository-code: "https://github.com/kernelpanic888/interface-physics-lab"
 license: CC-BY-4.0
-doi: "10.5281/zenodo.24907952"
+doi: "10.5281/zenodo.24764727"

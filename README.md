@@ -1,11 +1,20 @@
 # Interface Physics Lab
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24851738.svg)](https://doi.org/10.5281/zenodo.24851738)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24764727.svg)](https://doi.org/10.5281/zenodo.24764727)
 
 Archived v0.13.0 (IPD-10): **[10.5281/zenodo.24787525](https://doi.org/10.5281/zenodo.24787525)**. Previous v0.12.0: **[10.5281/zenodo.24764728](https://doi.org/10.5281/zenodo.24764728)**. All versions: [10.5281/zenodo.24764727](https://doi.org/10.5281/zenodo.24764727).
 TMI · Experimental Interface Physics Laboratory
 
 **Public research repository. IPD-08 audited; IPD-09 completed with model-dependent results; IPD-10 diagnostic controls completed. See current state below.**
+
+## Three-reader research programme · v0.16.0
+
+- [Theory of Manifold Interfaces](https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/theory-of-manifold-interfaces/#invariants): formal foundation.
+- [Interface Physics Lab](https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-physics-lab/#ipd190-checkpoint): observability, IPD through 190.
+- [The Interface Principle](https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-principle/): conditional prediction, FIP through 118.
+- [Explicit bilingual research bridge and evidence boundaries](research/THREE-READER-BRIDGE.md).
+
+Latest cumulative archive: [concept DOI 10.5281/zenodo.24764727](https://doi.org/10.5281/zenodo.24764727).
 
 ## Research status · Paused pending new experimental data
 
