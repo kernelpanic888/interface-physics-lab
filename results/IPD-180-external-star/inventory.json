@@ -1,0 +1,4272 @@
+[
+  {
+    "name": "R_55/",
+    "offset": 0,
+    "compressed": 0,
+    "size": 0,
+    "crc": 0
+  },
+  {
+    "name": "R_55/Exp_1/",
+    "offset": 67,
+    "compressed": 0,
+    "size": 0,
+    "crc": 0
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_1.dat",
+    "offset": 140,
+    "compressed": 2425390,
+    "size": 5801573,
+    "crc": 3719853106
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_10.dat",
+    "offset": 2425632,
+    "compressed": 2425006,
+    "size": 5801662,
+    "crc": 905835309
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_100.dat",
+    "offset": 4850741,
+    "compressed": 2445103,
+    "size": 5799883,
+    "crc": 34380483
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_101.dat",
+    "offset": 7295948,
+    "compressed": 2444343,
+    "size": 5799877,
+    "crc": 2893298685
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_102.dat",
+    "offset": 9740395,
+    "compressed": 2443904,
+    "size": 5799874,
+    "crc": 3164000547
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_103.dat",
+    "offset": 12184403,
+    "compressed": 2443332,
+    "size": 5799861,
+    "crc": 1988845168
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_104.dat",
+    "offset": 14627839,
+    "compressed": 2444604,
+    "size": 5799873,
+    "crc": 1195995335
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_105.dat",
+    "offset": 17072547,
+    "compressed": 2444705,
+    "size": 5799924,
+    "crc": 2224059447
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_106.dat",
+    "offset": 19517356,
+    "compressed": 2444525,
+    "size": 5799809,
+    "crc": 2852486127
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_107.dat",
+    "offset": 21961985,
+    "compressed": 2445821,
+    "size": 5799985,
+    "crc": 813529071
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_108.dat",
+    "offset": 24407910,
+    "compressed": 2445505,
+    "size": 5799893,
+    "crc": 2960212225
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_109.dat",
+    "offset": 26853519,
+    "compressed": 2444666,
+    "size": 5799908,
+    "crc": 39348573
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_11.dat",
+    "offset": 29298289,
+    "compressed": 2424275,
+    "size": 5801859,
+    "crc": 105328883
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_110.dat",
+    "offset": 31722667,
+    "compressed": 2445981,
+    "size": 5799942,
+    "crc": 1247784862
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_111.dat",
+    "offset": 34168752,
+    "compressed": 2445007,
+    "size": 5799759,
+    "crc": 3292400187
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_112.dat",
+    "offset": 36613863,
+    "compressed": 2445512,
+    "size": 5800023,
+    "crc": 45246377
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_113.dat",
+    "offset": 39059479,
+    "compressed": 2445048,
+    "size": 5799933,
+    "crc": 2719660513
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_114.dat",
+    "offset": 41504631,
+    "compressed": 2445151,
+    "size": 5799918,
+    "crc": 645359682
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_115.dat",
+    "offset": 43949886,
+    "compressed": 2445284,
+    "size": 5799969,
+    "crc": 2516473939
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_116.dat",
+    "offset": 46395274,
+    "compressed": 2444891,
+    "size": 5799984,
+    "crc": 157294723
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_117.dat",
+    "offset": 48840269,
+    "compressed": 2443804,
+    "size": 5800042,
+    "crc": 2215893804
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_118.dat",
+    "offset": 51284177,
+    "compressed": 2444698,
+    "size": 5799931,
+    "crc": 1583048737
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_119.dat",
+    "offset": 53728979,
+    "compressed": 2444022,
+    "size": 5800011,
+    "crc": 510785964
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_12.dat",
+    "offset": 56173105,
+    "compressed": 2425624,
+    "size": 5801677,
+    "crc": 4128356473
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_120.dat",
+    "offset": 58598832,
+    "compressed": 2444467,
+    "size": 5800026,
+    "crc": 938108224
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_121.dat",
+    "offset": 61043403,
+    "compressed": 2443495,
+    "size": 5800048,
+    "crc": 374616851
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_122.dat",
+    "offset": 63487002,
+    "compressed": 2444337,
+    "size": 5800027,
+    "crc": 2020876019
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_123.dat",
+    "offset": 65931443,
+    "compressed": 2444584,
+    "size": 5800113,
+    "crc": 378053674
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_124.dat",
+    "offset": 68376131,
+    "compressed": 2444684,
+    "size": 5800100,
+    "crc": 1684544310
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_125.dat",
+    "offset": 70820919,
+    "compressed": 2444869,
+    "size": 5800047,
+    "crc": 3805864461
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_126.dat",
+    "offset": 73265892,
+    "compressed": 2444860,
+    "size": 5800061,
+    "crc": 2814973103
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_127.dat",
+    "offset": 75710856,
+    "compressed": 2444765,
+    "size": 5800057,
+    "crc": 2676719366
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_128.dat",
+    "offset": 78155725,
+    "compressed": 2444696,
+    "size": 5800110,
+    "crc": 2608145964
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_129.dat",
+    "offset": 80600525,
+    "compressed": 2444815,
+    "size": 5800126,
+    "crc": 4155192295
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_13.dat",
+    "offset": 83045444,
+    "compressed": 2425466,
+    "size": 5801852,
+    "crc": 4127845514
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_130.dat",
+    "offset": 85471013,
+    "compressed": 2445759,
+    "size": 5800235,
+    "crc": 1019879470
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_131.dat",
+    "offset": 87916876,
+    "compressed": 2445212,
+    "size": 5800315,
+    "crc": 2451905487
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_132.dat",
+    "offset": 90362192,
+    "compressed": 2444802,
+    "size": 5800208,
+    "crc": 287003325
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_133.dat",
+    "offset": 92807098,
+    "compressed": 2444236,
+    "size": 5800285,
+    "crc": 198073249
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_134.dat",
+    "offset": 95251438,
+    "compressed": 2445047,
+    "size": 5800308,
+    "crc": 2301454717
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_135.dat",
+    "offset": 97696589,
+    "compressed": 2445187,
+    "size": 5800157,
+    "crc": 2913154358
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_136.dat",
+    "offset": 100141880,
+    "compressed": 2444741,
+    "size": 5800278,
+    "crc": 2783919600
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_137.dat",
+    "offset": 102586725,
+    "compressed": 2444489,
+    "size": 5800261,
+    "crc": 801465386
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_138.dat",
+    "offset": 105031318,
+    "compressed": 2444886,
+    "size": 5800297,
+    "crc": 511500113
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_139.dat",
+    "offset": 107476308,
+    "compressed": 2445018,
+    "size": 5800320,
+    "crc": 3506904078
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_14.dat",
+    "offset": 109921430,
+    "compressed": 2423366,
+    "size": 5802082,
+    "crc": 2508627856
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_140.dat",
+    "offset": 112344899,
+    "compressed": 2445483,
+    "size": 5800351,
+    "crc": 1067069475
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_141.dat",
+    "offset": 114790486,
+    "compressed": 2445625,
+    "size": 5800259,
+    "crc": 406661822
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_142.dat",
+    "offset": 117236215,
+    "compressed": 2445112,
+    "size": 5800303,
+    "crc": 185013935
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_143.dat",
+    "offset": 119681431,
+    "compressed": 2446448,
+    "size": 5800335,
+    "crc": 352508151
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_144.dat",
+    "offset": 122127983,
+    "compressed": 2445768,
+    "size": 5800346,
+    "crc": 2417098958
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_145.dat",
+    "offset": 124573855,
+    "compressed": 2446064,
+    "size": 5800320,
+    "crc": 2674749630
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_146.dat",
+    "offset": 127020023,
+    "compressed": 2446417,
+    "size": 5800394,
+    "crc": 781509321
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_147.dat",
+    "offset": 129466544,
+    "compressed": 2446744,
+    "size": 5800397,
+    "crc": 2026529136
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_148.dat",
+    "offset": 131913392,
+    "compressed": 2448061,
+    "size": 5800409,
+    "crc": 3224563651
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_149.dat",
+    "offset": 134361557,
+    "compressed": 2446914,
+    "size": 5800562,
+    "crc": 2675000608
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_15.dat",
+    "offset": 136808575,
+    "compressed": 2425769,
+    "size": 5801807,
+    "crc": 3991974676
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_150.dat",
+    "offset": 139234447,
+    "compressed": 2447552,
+    "size": 5800501,
+    "crc": 1081389390
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_151.dat",
+    "offset": 141682103,
+    "compressed": 2447153,
+    "size": 5800524,
+    "crc": 4190074672
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_152.dat",
+    "offset": 144129360,
+    "compressed": 2446394,
+    "size": 5800687,
+    "crc": 391166672
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_153.dat",
+    "offset": 146575858,
+    "compressed": 2445945,
+    "size": 5800711,
+    "crc": 4114227874
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_154.dat",
+    "offset": 149021907,
+    "compressed": 2446232,
+    "size": 5800630,
+    "crc": 1926962482
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_155.dat",
+    "offset": 151468243,
+    "compressed": 2444474,
+    "size": 5800695,
+    "crc": 2709891519
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_156.dat",
+    "offset": 153912821,
+    "compressed": 2442488,
+    "size": 5800855,
+    "crc": 1955565575
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_157.dat",
+    "offset": 156355413,
+    "compressed": 2442292,
+    "size": 5800920,
+    "crc": 3831232518
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_158.dat",
+    "offset": 158797809,
+    "compressed": 2441508,
+    "size": 5800833,
+    "crc": 1621363774
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_159.dat",
+    "offset": 161239421,
+    "compressed": 2441060,
+    "size": 5800856,
+    "crc": 3124442778
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_16.dat",
+    "offset": 163680585,
+    "compressed": 2426150,
+    "size": 5801530,
+    "crc": 1988877656
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_160.dat",
+    "offset": 166106838,
+    "compressed": 2438633,
+    "size": 5801087,
+    "crc": 881599965
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_161.dat",
+    "offset": 168545575,
+    "compressed": 2439815,
+    "size": 5801038,
+    "crc": 524573183
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_162.dat",
+    "offset": 170985494,
+    "compressed": 2437709,
+    "size": 5801010,
+    "crc": 20058406
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_163.dat",
+    "offset": 173423307,
+    "compressed": 2438821,
+    "size": 5800997,
+    "crc": 3756134992
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_164.dat",
+    "offset": 175862232,
+    "compressed": 2438397,
+    "size": 5801171,
+    "crc": 2101333428
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_165.dat",
+    "offset": 178300733,
+    "compressed": 2433786,
+    "size": 5801276,
+    "crc": 3929769609
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_166.dat",
+    "offset": 180734623,
+    "compressed": 2433362,
+    "size": 5801449,
+    "crc": 723336187
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_167.dat",
+    "offset": 183168089,
+    "compressed": 2434221,
+    "size": 5801296,
+    "crc": 3060166521
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_168.dat",
+    "offset": 185602414,
+    "compressed": 2430905,
+    "size": 5801380,
+    "crc": 474564212
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_169.dat",
+    "offset": 188033423,
+    "compressed": 2428719,
+    "size": 5801544,
+    "crc": 4037117432
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_17.dat",
+    "offset": 190462246,
+    "compressed": 2426162,
+    "size": 5801546,
+    "crc": 522089124
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_170.dat",
+    "offset": 192888511,
+    "compressed": 2431611,
+    "size": 5801389,
+    "crc": 1345821909
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_171.dat",
+    "offset": 195320226,
+    "compressed": 2429195,
+    "size": 5801630,
+    "crc": 1514074277
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_172.dat",
+    "offset": 197749525,
+    "compressed": 2433638,
+    "size": 5801269,
+    "crc": 3004215144
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_173.dat",
+    "offset": 200183267,
+    "compressed": 2426971,
+    "size": 5801938,
+    "crc": 739115457
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_174.dat",
+    "offset": 202610342,
+    "compressed": 2426222,
+    "size": 5801933,
+    "crc": 723586563
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_175.dat",
+    "offset": 205036668,
+    "compressed": 2424990,
+    "size": 5801895,
+    "crc": 3869243170
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_176.dat",
+    "offset": 207461762,
+    "compressed": 2432507,
+    "size": 5801219,
+    "crc": 3475155703
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_177.dat",
+    "offset": 209894373,
+    "compressed": 2425834,
+    "size": 5801808,
+    "crc": 1857987877
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_178.dat",
+    "offset": 212320311,
+    "compressed": 2430602,
+    "size": 5801402,
+    "crc": 464412295
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_179.dat",
+    "offset": 214751017,
+    "compressed": 2425614,
+    "size": 5801817,
+    "crc": 1635155158
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_18.dat",
+    "offset": 217176735,
+    "compressed": 2425847,
+    "size": 5801650,
+    "crc": 424352694
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_180.dat",
+    "offset": 219602685,
+    "compressed": 2424693,
+    "size": 5801901,
+    "crc": 4134938760
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_181.dat",
+    "offset": 222027482,
+    "compressed": 2426030,
+    "size": 5801837,
+    "crc": 2402249542
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_182.dat",
+    "offset": 224453616,
+    "compressed": 2422496,
+    "size": 5801917,
+    "crc": 2192105177
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_183.dat",
+    "offset": 226876216,
+    "compressed": 2425986,
+    "size": 5801629,
+    "crc": 3232656439
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_184.dat",
+    "offset": 229302306,
+    "compressed": 2422627,
+    "size": 5802015,
+    "crc": 3568618241
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_185.dat",
+    "offset": 231725037,
+    "compressed": 2424216,
+    "size": 5802012,
+    "crc": 2290137977
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_186.dat",
+    "offset": 234149357,
+    "compressed": 2424739,
+    "size": 5801816,
+    "crc": 2105178213
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_187.dat",
+    "offset": 236574200,
+    "compressed": 2423243,
+    "size": 5801816,
+    "crc": 3803249115
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_188.dat",
+    "offset": 238997547,
+    "compressed": 2426395,
+    "size": 5801647,
+    "crc": 2880752247
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_189.dat",
+    "offset": 241424046,
+    "compressed": 2424549,
+    "size": 5801862,
+    "crc": 86163172
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_19.dat",
+    "offset": 243848699,
+    "compressed": 2423061,
+    "size": 5802066,
+    "crc": 1608271058
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_190.dat",
+    "offset": 246271863,
+    "compressed": 2425679,
+    "size": 5801433,
+    "crc": 539428925
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_191.dat",
+    "offset": 248697646,
+    "compressed": 2426260,
+    "size": 5801340,
+    "crc": 1320967391
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_192.dat",
+    "offset": 251124010,
+    "compressed": 2426674,
+    "size": 5801793,
+    "crc": 4064324997
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_193.dat",
+    "offset": 253550788,
+    "compressed": 2424691,
+    "size": 5801612,
+    "crc": 258123138
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_194.dat",
+    "offset": 255975583,
+    "compressed": 2423408,
+    "size": 5802151,
+    "crc": 1974987902
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_195.dat",
+    "offset": 258399095,
+    "compressed": 2427126,
+    "size": 5801763,
+    "crc": 2320382006
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_196.dat",
+    "offset": 260826325,
+    "compressed": 2424315,
+    "size": 5801715,
+    "crc": 1524213091
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_197.dat",
+    "offset": 263250744,
+    "compressed": 2424809,
+    "size": 5801674,
+    "crc": 3664514531
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_198.dat",
+    "offset": 265675657,
+    "compressed": 2426417,
+    "size": 5801781,
+    "crc": 3971993282
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_199.dat",
+    "offset": 268102178,
+    "compressed": 2426145,
+    "size": 5801557,
+    "crc": 2113200387
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_2.dat",
+    "offset": 270528427,
+    "compressed": 2425769,
+    "size": 5801620,
+    "crc": 4198803838
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_20.dat",
+    "offset": 272954298,
+    "compressed": 2424106,
+    "size": 5801892,
+    "crc": 2688099440
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_200.dat",
+    "offset": 275378507,
+    "compressed": 2426097,
+    "size": 5801603,
+    "crc": 1756984705
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_201.dat",
+    "offset": 277804708,
+    "compressed": 2425331,
+    "size": 5801784,
+    "crc": 4263759
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_202.dat",
+    "offset": 280230143,
+    "compressed": 2422812,
+    "size": 5801398,
+    "crc": 863704251
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_21.dat",
+    "offset": 282653059,
+    "compressed": 2425069,
+    "size": 5801794,
+    "crc": 3454738242
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_22.dat",
+    "offset": 285078231,
+    "compressed": 2427683,
+    "size": 5801415,
+    "crc": 3798708470
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_23.dat",
+    "offset": 287506017,
+    "compressed": 2429534,
+    "size": 5801450,
+    "crc": 2240995961
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_24.dat",
+    "offset": 289935654,
+    "compressed": 2428299,
+    "size": 5801656,
+    "crc": 4193605606
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_25.dat",
+    "offset": 292364056,
+    "compressed": 2426967,
+    "size": 5801777,
+    "crc": 2896405141
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_26.dat",
+    "offset": 294791126,
+    "compressed": 2426736,
+    "size": 5801673,
+    "crc": 2600992122
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_27.dat",
+    "offset": 297217965,
+    "compressed": 2428371,
+    "size": 5801654,
+    "crc": 1335826891
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_28.dat",
+    "offset": 299646439,
+    "compressed": 2431899,
+    "size": 5801425,
+    "crc": 4117300981
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_29.dat",
+    "offset": 302078441,
+    "compressed": 2431682,
+    "size": 5801367,
+    "crc": 2335489093
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_3.dat",
+    "offset": 304510226,
+    "compressed": 2425617,
+    "size": 5801760,
+    "crc": 882940298
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_30.dat",
+    "offset": 306935945,
+    "compressed": 2430553,
+    "size": 5801516,
+    "crc": 3078558725
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_31.dat",
+    "offset": 309366601,
+    "compressed": 2430294,
+    "size": 5801547,
+    "crc": 2330373737
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_32.dat",
+    "offset": 311796998,
+    "compressed": 2431921,
+    "size": 5801337,
+    "crc": 704823912
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_33.dat",
+    "offset": 314229022,
+    "compressed": 2436131,
+    "size": 5801102,
+    "crc": 2425148330
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_34.dat",
+    "offset": 316665256,
+    "compressed": 2431793,
+    "size": 5801410,
+    "crc": 2430141703
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_35.dat",
+    "offset": 319097152,
+    "compressed": 2431443,
+    "size": 5801449,
+    "crc": 2827315540
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_36.dat",
+    "offset": 321528698,
+    "compressed": 2433281,
+    "size": 5801367,
+    "crc": 1511489640
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_37.dat",
+    "offset": 323962082,
+    "compressed": 2432915,
+    "size": 5801260,
+    "crc": 708527855
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_38.dat",
+    "offset": 326395100,
+    "compressed": 2438129,
+    "size": 5801091,
+    "crc": 4237938523
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_39.dat",
+    "offset": 328833332,
+    "compressed": 2436796,
+    "size": 5801265,
+    "crc": 1137565570
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_4.dat",
+    "offset": 331270231,
+    "compressed": 2424482,
+    "size": 5801647,
+    "crc": 3973461426
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_40.dat",
+    "offset": 333694815,
+    "compressed": 2440429,
+    "size": 5800982,
+    "crc": 574294741
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_41.dat",
+    "offset": 336135347,
+    "compressed": 2437339,
+    "size": 5801175,
+    "crc": 1943184368
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_42.dat",
+    "offset": 338572789,
+    "compressed": 2442634,
+    "size": 5800865,
+    "crc": 2773260421
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_43.dat",
+    "offset": 341015526,
+    "compressed": 2440205,
+    "size": 5800976,
+    "crc": 3204727118
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_44.dat",
+    "offset": 343455834,
+    "compressed": 2438954,
+    "size": 5801098,
+    "crc": 2384175567
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_45.dat",
+    "offset": 345894891,
+    "compressed": 2442742,
+    "size": 5800921,
+    "crc": 2396585380
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_46.dat",
+    "offset": 348337736,
+    "compressed": 2441871,
+    "size": 5800936,
+    "crc": 2888023430
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_47.dat",
+    "offset": 350779710,
+    "compressed": 2444639,
+    "size": 5800747,
+    "crc": 1482376893
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_48.dat",
+    "offset": 353224452,
+    "compressed": 2443568,
+    "size": 5800814,
+    "crc": 980701138
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_49.dat",
+    "offset": 355668123,
+    "compressed": 2445481,
+    "size": 5800672,
+    "crc": 96799498
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_5.dat",
+    "offset": 358113707,
+    "compressed": 2423623,
+    "size": 5801974,
+    "crc": 1677784889
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_50.dat",
+    "offset": 360537432,
+    "compressed": 2446100,
+    "size": 5800697,
+    "crc": 1884541973
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_51.dat",
+    "offset": 362983635,
+    "compressed": 2447505,
+    "size": 5800596,
+    "crc": 950780772
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_52.dat",
+    "offset": 365431243,
+    "compressed": 2447050,
+    "size": 5800485,
+    "crc": 3687991150
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_53.dat",
+    "offset": 367878396,
+    "compressed": 2447714,
+    "size": 5800446,
+    "crc": 3006521155
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_54.dat",
+    "offset": 370326213,
+    "compressed": 2447863,
+    "size": 5800520,
+    "crc": 1181343193
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_55.dat",
+    "offset": 372774179,
+    "compressed": 2448017,
+    "size": 5800436,
+    "crc": 900062228
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_56.dat",
+    "offset": 375222299,
+    "compressed": 2447354,
+    "size": 5800393,
+    "crc": 1004432029
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_57.dat",
+    "offset": 377669756,
+    "compressed": 2446580,
+    "size": 5800441,
+    "crc": 1332924110
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_58.dat",
+    "offset": 380116439,
+    "compressed": 2446014,
+    "size": 5800314,
+    "crc": 3811812
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_59.dat",
+    "offset": 382562556,
+    "compressed": 2445576,
+    "size": 5800392,
+    "crc": 3649235646
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_6.dat",
+    "offset": 385008235,
+    "compressed": 2424597,
+    "size": 5801610,
+    "crc": 3649870872
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_60.dat",
+    "offset": 387432934,
+    "compressed": 2445834,
+    "size": 5800252,
+    "crc": 1411233107
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_61.dat",
+    "offset": 389878871,
+    "compressed": 2445198,
+    "size": 5800394,
+    "crc": 2578197414
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_62.dat",
+    "offset": 392324172,
+    "compressed": 2445100,
+    "size": 5800303,
+    "crc": 3565682759
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_63.dat",
+    "offset": 394769375,
+    "compressed": 2445184,
+    "size": 5800271,
+    "crc": 4204202286
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_64.dat",
+    "offset": 397214662,
+    "compressed": 2444944,
+    "size": 5800460,
+    "crc": 3200326214
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_65.dat",
+    "offset": 399659709,
+    "compressed": 2445271,
+    "size": 5800317,
+    "crc": 1462588012
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_66.dat",
+    "offset": 402105083,
+    "compressed": 2445233,
+    "size": 5800242,
+    "crc": 2437060367
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_67.dat",
+    "offset": 404550419,
+    "compressed": 2445115,
+    "size": 5800209,
+    "crc": 1730572307
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_68.dat",
+    "offset": 406995637,
+    "compressed": 2444967,
+    "size": 5800305,
+    "crc": 3451000821
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_69.dat",
+    "offset": 409440707,
+    "compressed": 2444436,
+    "size": 5800280,
+    "crc": 885343613
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_7.dat",
+    "offset": 411885246,
+    "compressed": 2425739,
+    "size": 5801601,
+    "crc": 259528387
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_70.dat",
+    "offset": 414311087,
+    "compressed": 2444775,
+    "size": 5800234,
+    "crc": 2662410945
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_71.dat",
+    "offset": 416755965,
+    "compressed": 2445790,
+    "size": 5800260,
+    "crc": 1277763461
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_72.dat",
+    "offset": 419201858,
+    "compressed": 2444607,
+    "size": 5800177,
+    "crc": 3715822615
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_73.dat",
+    "offset": 421646568,
+    "compressed": 2445640,
+    "size": 5800170,
+    "crc": 873794993
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_74.dat",
+    "offset": 424092311,
+    "compressed": 2444979,
+    "size": 5800154,
+    "crc": 1329522569
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_75.dat",
+    "offset": 426537393,
+    "compressed": 2444525,
+    "size": 5800142,
+    "crc": 1572555177
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_76.dat",
+    "offset": 428982021,
+    "compressed": 2444779,
+    "size": 5800136,
+    "crc": 1602174803
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_77.dat",
+    "offset": 431426903,
+    "compressed": 2445168,
+    "size": 5800057,
+    "crc": 1068283166
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_78.dat",
+    "offset": 433872174,
+    "compressed": 2444788,
+    "size": 5800054,
+    "crc": 1720140675
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_79.dat",
+    "offset": 436317065,
+    "compressed": 2445058,
+    "size": 5800061,
+    "crc": 228221182
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_8.dat",
+    "offset": 438762226,
+    "compressed": 2424443,
+    "size": 5801739,
+    "crc": 3840118340
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_80.dat",
+    "offset": 441186771,
+    "compressed": 2443218,
+    "size": 5799995,
+    "crc": 4114835824
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_81.dat",
+    "offset": 443630092,
+    "compressed": 2444166,
+    "size": 5800005,
+    "crc": 3949827454
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_82.dat",
+    "offset": 446074361,
+    "compressed": 2443961,
+    "size": 5799999,
+    "crc": 2423232829
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_83.dat",
+    "offset": 448518425,
+    "compressed": 2444113,
+    "size": 5799994,
+    "crc": 2237254887
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_84.dat",
+    "offset": 450962641,
+    "compressed": 2445408,
+    "size": 5800022,
+    "crc": 2510243864
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_85.dat",
+    "offset": 453408152,
+    "compressed": 2444530,
+    "size": 5799924,
+    "crc": 1880978591
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_86.dat",
+    "offset": 455852785,
+    "compressed": 2443945,
+    "size": 5800016,
+    "crc": 2369781524
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_87.dat",
+    "offset": 458296833,
+    "compressed": 2444804,
+    "size": 5799858,
+    "crc": 617323245
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_88.dat",
+    "offset": 460741740,
+    "compressed": 2445343,
+    "size": 5799899,
+    "crc": 228577374
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_89.dat",
+    "offset": 463187186,
+    "compressed": 2445631,
+    "size": 5799897,
+    "crc": 504316124
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_9.dat",
+    "offset": 465632920,
+    "compressed": 2424422,
+    "size": 5801785,
+    "crc": 3685565740
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_90.dat",
+    "offset": 468057444,
+    "compressed": 2445802,
+    "size": 5799858,
+    "crc": 2513044033
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_91.dat",
+    "offset": 470503349,
+    "compressed": 2444986,
+    "size": 5799848,
+    "crc": 4173986002
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_92.dat",
+    "offset": 472948438,
+    "compressed": 2444667,
+    "size": 5799896,
+    "crc": 732148956
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_93.dat",
+    "offset": 475393208,
+    "compressed": 2445658,
+    "size": 5799979,
+    "crc": 863657202
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_94.dat",
+    "offset": 477838969,
+    "compressed": 2445914,
+    "size": 5799800,
+    "crc": 1405835850
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_95.dat",
+    "offset": 480284986,
+    "compressed": 2445753,
+    "size": 5799902,
+    "crc": 1987982887
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_96.dat",
+    "offset": 482730842,
+    "compressed": 2444553,
+    "size": 5799838,
+    "crc": 3817598656
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_97.dat",
+    "offset": 485175498,
+    "compressed": 2445074,
+    "size": 5799886,
+    "crc": 3780830854
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_98.dat",
+    "offset": 487620675,
+    "compressed": 2444799,
+    "size": 5799911,
+    "crc": 281884805
+  },
+  {
+    "name": "R_55/Exp_1/Muestra_99.dat",
+    "offset": 490065577,
+    "compressed": 2444574,
+    "size": 5799910,
+    "crc": 2807090640
+  },
+  {
+    "name": "R_55/Exp_2/",
+    "offset": 492510254,
+    "compressed": 0,
+    "size": 0,
+    "crc": 0
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_1.dat",
+    "offset": 492510327,
+    "compressed": 2424507,
+    "size": 5801767,
+    "crc": 4077065687
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_10.dat",
+    "offset": 494934936,
+    "compressed": 2425387,
+    "size": 5801672,
+    "crc": 3236571921
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_100.dat",
+    "offset": 497360426,
+    "compressed": 2444970,
+    "size": 5799929,
+    "crc": 794140316
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_101.dat",
+    "offset": 499805500,
+    "compressed": 2444485,
+    "size": 5799860,
+    "crc": 2936410994
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_102.dat",
+    "offset": 502250089,
+    "compressed": 2444828,
+    "size": 5799838,
+    "crc": 762358134
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_103.dat",
+    "offset": 504695021,
+    "compressed": 2443697,
+    "size": 5799929,
+    "crc": 2382223321
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_104.dat",
+    "offset": 507138822,
+    "compressed": 2444723,
+    "size": 5799818,
+    "crc": 2623909715
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_105.dat",
+    "offset": 509583649,
+    "compressed": 2444858,
+    "size": 5799879,
+    "crc": 2501733773
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_106.dat",
+    "offset": 512028611,
+    "compressed": 2445061,
+    "size": 5799819,
+    "crc": 3391075885
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_107.dat",
+    "offset": 514473776,
+    "compressed": 2445519,
+    "size": 5799889,
+    "crc": 2837798749
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_108.dat",
+    "offset": 516919399,
+    "compressed": 2445115,
+    "size": 5799852,
+    "crc": 2267341536
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_109.dat",
+    "offset": 519364618,
+    "compressed": 2444742,
+    "size": 5799824,
+    "crc": 2384716673
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_11.dat",
+    "offset": 521809464,
+    "compressed": 2423062,
+    "size": 5801832,
+    "crc": 4082487138
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_110.dat",
+    "offset": 524232629,
+    "compressed": 2445046,
+    "size": 5799950,
+    "crc": 2686111702
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_111.dat",
+    "offset": 526677779,
+    "compressed": 2444645,
+    "size": 5799924,
+    "crc": 3575048835
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_112.dat",
+    "offset": 529122528,
+    "compressed": 2444629,
+    "size": 5799980,
+    "crc": 2703875266
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_113.dat",
+    "offset": 531567261,
+    "compressed": 2444500,
+    "size": 5799950,
+    "crc": 1205136809
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_114.dat",
+    "offset": 534011865,
+    "compressed": 2444312,
+    "size": 5799897,
+    "crc": 3223212419
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_115.dat",
+    "offset": 536456281,
+    "compressed": 2444957,
+    "size": 5799984,
+    "crc": 1315082124
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_116.dat",
+    "offset": 538901342,
+    "compressed": 2444149,
+    "size": 5800044,
+    "crc": 1954077402
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_117.dat",
+    "offset": 541345595,
+    "compressed": 2444237,
+    "size": 5800003,
+    "crc": 1436606015
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_118.dat",
+    "offset": 543789936,
+    "compressed": 2444478,
+    "size": 5799946,
+    "crc": 2166622985
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_119.dat",
+    "offset": 546234518,
+    "compressed": 2443735,
+    "size": 5800021,
+    "crc": 1007780780
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_12.dat",
+    "offset": 548678357,
+    "compressed": 2423908,
+    "size": 5801839,
+    "crc": 682450769
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_120.dat",
+    "offset": 551102368,
+    "compressed": 2444389,
+    "size": 5800042,
+    "crc": 98712060
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_121.dat",
+    "offset": 553546861,
+    "compressed": 2443602,
+    "size": 5799906,
+    "crc": 728112342
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_122.dat",
+    "offset": 555990567,
+    "compressed": 2443414,
+    "size": 5800023,
+    "crc": 2149530343
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_123.dat",
+    "offset": 558434085,
+    "compressed": 2443877,
+    "size": 5799952,
+    "crc": 4107278843
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_124.dat",
+    "offset": 560878066,
+    "compressed": 2444016,
+    "size": 5799991,
+    "crc": 2389145193
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_125.dat",
+    "offset": 563322186,
+    "compressed": 2444666,
+    "size": 5800027,
+    "crc": 4067628026
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_126.dat",
+    "offset": 565766956,
+    "compressed": 2445036,
+    "size": 5800027,
+    "crc": 3533578817
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_127.dat",
+    "offset": 568212096,
+    "compressed": 2444156,
+    "size": 5800025,
+    "crc": 3436492740
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_128.dat",
+    "offset": 570656356,
+    "compressed": 2445149,
+    "size": 5800148,
+    "crc": 294545299
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_129.dat",
+    "offset": 573101609,
+    "compressed": 2444746,
+    "size": 5800086,
+    "crc": 271527349
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_13.dat",
+    "offset": 575546459,
+    "compressed": 2424116,
+    "size": 5801946,
+    "crc": 2377252682
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_130.dat",
+    "offset": 577970678,
+    "compressed": 2445438,
+    "size": 5800211,
+    "crc": 1681623359
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_131.dat",
+    "offset": 580416220,
+    "compressed": 2445470,
+    "size": 5800183,
+    "crc": 3517300112
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_132.dat",
+    "offset": 582861794,
+    "compressed": 2444007,
+    "size": 5800159,
+    "crc": 378573196
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_133.dat",
+    "offset": 585305905,
+    "compressed": 2445031,
+    "size": 5800210,
+    "crc": 470489697
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_134.dat",
+    "offset": 587751040,
+    "compressed": 2444457,
+    "size": 5800277,
+    "crc": 4052838989
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_135.dat",
+    "offset": 590195601,
+    "compressed": 2444655,
+    "size": 5800181,
+    "crc": 3024662237
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_136.dat",
+    "offset": 592640360,
+    "compressed": 2445060,
+    "size": 5800327,
+    "crc": 988543433
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_137.dat",
+    "offset": 595085524,
+    "compressed": 2444506,
+    "size": 5800269,
+    "crc": 3656063229
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_138.dat",
+    "offset": 597530134,
+    "compressed": 2444989,
+    "size": 5800440,
+    "crc": 972787427
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_139.dat",
+    "offset": 599975227,
+    "compressed": 2444495,
+    "size": 5800395,
+    "crc": 3507337244
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_14.dat",
+    "offset": 602419826,
+    "compressed": 2424388,
+    "size": 5801860,
+    "crc": 3672439875
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_140.dat",
+    "offset": 604844317,
+    "compressed": 2444718,
+    "size": 5800307,
+    "crc": 1028217943
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_141.dat",
+    "offset": 607289139,
+    "compressed": 2446424,
+    "size": 5800333,
+    "crc": 3545362141
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_142.dat",
+    "offset": 609735667,
+    "compressed": 2445163,
+    "size": 5800319,
+    "crc": 141784653
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_143.dat",
+    "offset": 612180934,
+    "compressed": 2445795,
+    "size": 5800315,
+    "crc": 1011526028
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_144.dat",
+    "offset": 614626833,
+    "compressed": 2446011,
+    "size": 5800400,
+    "crc": 776627711
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_145.dat",
+    "offset": 617072948,
+    "compressed": 2446285,
+    "size": 5800350,
+    "crc": 235380587
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_146.dat",
+    "offset": 619519337,
+    "compressed": 2447270,
+    "size": 5800469,
+    "crc": 2218731536
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_147.dat",
+    "offset": 621966711,
+    "compressed": 2447125,
+    "size": 5800365,
+    "crc": 4014282581
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_148.dat",
+    "offset": 624413940,
+    "compressed": 2447641,
+    "size": 5800410,
+    "crc": 3743669376
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_149.dat",
+    "offset": 626861685,
+    "compressed": 2447539,
+    "size": 5800462,
+    "crc": 607917751
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_15.dat",
+    "offset": 629309328,
+    "compressed": 2425312,
+    "size": 5801687,
+    "crc": 4064651798
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_150.dat",
+    "offset": 631734743,
+    "compressed": 2447316,
+    "size": 5800422,
+    "crc": 2760535642
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_151.dat",
+    "offset": 634182163,
+    "compressed": 2447558,
+    "size": 5800517,
+    "crc": 3902069992
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_152.dat",
+    "offset": 636629825,
+    "compressed": 2445650,
+    "size": 5800654,
+    "crc": 827008989
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_153.dat",
+    "offset": 639075579,
+    "compressed": 2443731,
+    "size": 5800829,
+    "crc": 1937632278
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_154.dat",
+    "offset": 641519414,
+    "compressed": 2445619,
+    "size": 5800800,
+    "crc": 1328446381
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_155.dat",
+    "offset": 643965137,
+    "compressed": 2443340,
+    "size": 5800826,
+    "crc": 877603940
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_156.dat",
+    "offset": 646408581,
+    "compressed": 2443299,
+    "size": 5800910,
+    "crc": 869868886
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_157.dat",
+    "offset": 648851984,
+    "compressed": 2443310,
+    "size": 5800802,
+    "crc": 485255229
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_158.dat",
+    "offset": 651295398,
+    "compressed": 2442053,
+    "size": 5800968,
+    "crc": 2112002690
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_159.dat",
+    "offset": 653737555,
+    "compressed": 2437906,
+    "size": 5801131,
+    "crc": 875771339
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_16.dat",
+    "offset": 656175565,
+    "compressed": 2424979,
+    "size": 5801676,
+    "crc": 1302030511
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_160.dat",
+    "offset": 658600647,
+    "compressed": 2440512,
+    "size": 5800988,
+    "crc": 4265159225
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_161.dat",
+    "offset": 661041263,
+    "compressed": 2436997,
+    "size": 5801137,
+    "crc": 2464657395
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_162.dat",
+    "offset": 663478364,
+    "compressed": 2437879,
+    "size": 5801064,
+    "crc": 1000410210
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_163.dat",
+    "offset": 665916347,
+    "compressed": 2436288,
+    "size": 5801136,
+    "crc": 3019351385
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_164.dat",
+    "offset": 668352739,
+    "compressed": 2436632,
+    "size": 5801101,
+    "crc": 3738969212
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_165.dat",
+    "offset": 670789475,
+    "compressed": 2435993,
+    "size": 5801175,
+    "crc": 2861978834
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_166.dat",
+    "offset": 673225572,
+    "compressed": 2436105,
+    "size": 5801083,
+    "crc": 1354352262
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_167.dat",
+    "offset": 675661781,
+    "compressed": 2429888,
+    "size": 5801524,
+    "crc": 2943641088
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_168.dat",
+    "offset": 678091773,
+    "compressed": 2432231,
+    "size": 5801420,
+    "crc": 1329004391
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_169.dat",
+    "offset": 680524108,
+    "compressed": 2433366,
+    "size": 5801143,
+    "crc": 3557100919
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_17.dat",
+    "offset": 682957578,
+    "compressed": 2424684,
+    "size": 5801726,
+    "crc": 1935089229
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_170.dat",
+    "offset": 685382365,
+    "compressed": 2430293,
+    "size": 5801588,
+    "crc": 74815265
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_171.dat",
+    "offset": 687812762,
+    "compressed": 2426107,
+    "size": 5801834,
+    "crc": 2997331725
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_172.dat",
+    "offset": 690238973,
+    "compressed": 2430448,
+    "size": 5801407,
+    "crc": 2191099879
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_173.dat",
+    "offset": 692669525,
+    "compressed": 2426823,
+    "size": 5801439,
+    "crc": 4276126642
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_174.dat",
+    "offset": 695096452,
+    "compressed": 2424011,
+    "size": 5801955,
+    "crc": 3508822493
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_175.dat",
+    "offset": 697520567,
+    "compressed": 2432108,
+    "size": 5801282,
+    "crc": 3007956602
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_176.dat",
+    "offset": 699952779,
+    "compressed": 2425370,
+    "size": 5802004,
+    "crc": 1327425416
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_177.dat",
+    "offset": 702378253,
+    "compressed": 2427792,
+    "size": 5801568,
+    "crc": 2696851685
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_178.dat",
+    "offset": 704806149,
+    "compressed": 2427398,
+    "size": 5801708,
+    "crc": 1556665010
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_179.dat",
+    "offset": 707233651,
+    "compressed": 2426958,
+    "size": 5801697,
+    "crc": 1257388854
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_18.dat",
+    "offset": 709660713,
+    "compressed": 2425720,
+    "size": 5801963,
+    "crc": 900146803
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_180.dat",
+    "offset": 712086536,
+    "compressed": 2423121,
+    "size": 5801941,
+    "crc": 3140146701
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_181.dat",
+    "offset": 714509761,
+    "compressed": 2422523,
+    "size": 5801835,
+    "crc": 2480203660
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_182.dat",
+    "offset": 716932388,
+    "compressed": 2427460,
+    "size": 5801527,
+    "crc": 1965143330
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_183.dat",
+    "offset": 719359952,
+    "compressed": 2421584,
+    "size": 5802096,
+    "crc": 1727789993
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_184.dat",
+    "offset": 721781640,
+    "compressed": 2422977,
+    "size": 5802247,
+    "crc": 1829833036
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_185.dat",
+    "offset": 724204721,
+    "compressed": 2423983,
+    "size": 5801926,
+    "crc": 144014457
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_186.dat",
+    "offset": 726628808,
+    "compressed": 2425124,
+    "size": 5801940,
+    "crc": 2166303524
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_187.dat",
+    "offset": 729054036,
+    "compressed": 2424209,
+    "size": 5801816,
+    "crc": 2864450955
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_188.dat",
+    "offset": 731478349,
+    "compressed": 2426661,
+    "size": 5801718,
+    "crc": 3360098996
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_189.dat",
+    "offset": 733905114,
+    "compressed": 2424214,
+    "size": 5801927,
+    "crc": 3489589872
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_19.dat",
+    "offset": 736329432,
+    "compressed": 2421003,
+    "size": 5802016,
+    "crc": 392610853
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_190.dat",
+    "offset": 738750538,
+    "compressed": 2425711,
+    "size": 5801811,
+    "crc": 1728153239
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_191.dat",
+    "offset": 741176353,
+    "compressed": 2424167,
+    "size": 5801741,
+    "crc": 1139512923
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_192.dat",
+    "offset": 743600624,
+    "compressed": 2424575,
+    "size": 5801589,
+    "crc": 1616942942
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_193.dat",
+    "offset": 746025303,
+    "compressed": 2425432,
+    "size": 5801539,
+    "crc": 3564395579
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_194.dat",
+    "offset": 748450839,
+    "compressed": 2424394,
+    "size": 5801729,
+    "crc": 130099631
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_195.dat",
+    "offset": 750875337,
+    "compressed": 2424864,
+    "size": 5801796,
+    "crc": 3780607422
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_196.dat",
+    "offset": 753300305,
+    "compressed": 2424272,
+    "size": 5801694,
+    "crc": 488437593
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_197.dat",
+    "offset": 755724681,
+    "compressed": 2425212,
+    "size": 5801748,
+    "crc": 1462567275
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_198.dat",
+    "offset": 758149997,
+    "compressed": 2426547,
+    "size": 5801579,
+    "crc": 3447440116
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_199.dat",
+    "offset": 760576648,
+    "compressed": 2425112,
+    "size": 5801437,
+    "crc": 2939263674
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_2.dat",
+    "offset": 763001864,
+    "compressed": 2425339,
+    "size": 5801737,
+    "crc": 4118516675
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_20.dat",
+    "offset": 765427305,
+    "compressed": 2425224,
+    "size": 5802012,
+    "crc": 625847237
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_200.dat",
+    "offset": 767852632,
+    "compressed": 2426429,
+    "size": 5801607,
+    "crc": 129038233
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_201.dat",
+    "offset": 770279165,
+    "compressed": 2424274,
+    "size": 5801692,
+    "crc": 516000277
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_202.dat",
+    "offset": 772703543,
+    "compressed": 2425471,
+    "size": 5801688,
+    "crc": 348764418
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_21.dat",
+    "offset": 775129118,
+    "compressed": 2423004,
+    "size": 5802156,
+    "crc": 1917535939
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_22.dat",
+    "offset": 777552225,
+    "compressed": 2424204,
+    "size": 5802052,
+    "crc": 1338510114
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_23.dat",
+    "offset": 779976532,
+    "compressed": 2426616,
+    "size": 5801712,
+    "crc": 778929168
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_24.dat",
+    "offset": 782403251,
+    "compressed": 2425936,
+    "size": 5801881,
+    "crc": 1281522514
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_25.dat",
+    "offset": 784829290,
+    "compressed": 2424168,
+    "size": 5801876,
+    "crc": 626751940
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_26.dat",
+    "offset": 787253561,
+    "compressed": 2425283,
+    "size": 5801725,
+    "crc": 4054534970
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_27.dat",
+    "offset": 789678947,
+    "compressed": 2425023,
+    "size": 5801977,
+    "crc": 1225846250
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_28.dat",
+    "offset": 792104073,
+    "compressed": 2426737,
+    "size": 5801816,
+    "crc": 4270259708
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_29.dat",
+    "offset": 794530913,
+    "compressed": 2429189,
+    "size": 5801680,
+    "crc": 4187965527
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_3.dat",
+    "offset": 796960205,
+    "compressed": 2425736,
+    "size": 5801608,
+    "crc": 1094759854
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_30.dat",
+    "offset": 799386043,
+    "compressed": 2427058,
+    "size": 5801607,
+    "crc": 1040959057
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_31.dat",
+    "offset": 801813204,
+    "compressed": 2427923,
+    "size": 5801607,
+    "crc": 2406435010
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_32.dat",
+    "offset": 804241230,
+    "compressed": 2431360,
+    "size": 5801359,
+    "crc": 3850037470
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_33.dat",
+    "offset": 806672693,
+    "compressed": 2432630,
+    "size": 5801398,
+    "crc": 3125013813
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_34.dat",
+    "offset": 809105426,
+    "compressed": 2429709,
+    "size": 5801380,
+    "crc": 1487076331
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_35.dat",
+    "offset": 811535238,
+    "compressed": 2436002,
+    "size": 5801100,
+    "crc": 2513199391
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_36.dat",
+    "offset": 813971343,
+    "compressed": 2434649,
+    "size": 5801228,
+    "crc": 2451449518
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_37.dat",
+    "offset": 816406095,
+    "compressed": 2433949,
+    "size": 5801278,
+    "crc": 879870748
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_38.dat",
+    "offset": 818840147,
+    "compressed": 2437024,
+    "size": 5801094,
+    "crc": 584638648
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_39.dat",
+    "offset": 821277274,
+    "compressed": 2435708,
+    "size": 5801093,
+    "crc": 2273581297
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_4.dat",
+    "offset": 823713085,
+    "compressed": 2424015,
+    "size": 5801645,
+    "crc": 1012690536
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_40.dat",
+    "offset": 826137202,
+    "compressed": 2436098,
+    "size": 5801146,
+    "crc": 3908108170
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_41.dat",
+    "offset": 828573403,
+    "compressed": 2440041,
+    "size": 5800968,
+    "crc": 3982685524
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_42.dat",
+    "offset": 831013547,
+    "compressed": 2441411,
+    "size": 5800887,
+    "crc": 1654285127
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_43.dat",
+    "offset": 833455061,
+    "compressed": 2442089,
+    "size": 5800921,
+    "crc": 119425723
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_44.dat",
+    "offset": 835897253,
+    "compressed": 2441922,
+    "size": 5800947,
+    "crc": 1634559775
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_45.dat",
+    "offset": 838339278,
+    "compressed": 2441284,
+    "size": 5801067,
+    "crc": 4081784173
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_46.dat",
+    "offset": 840780665,
+    "compressed": 2442374,
+    "size": 5800914,
+    "crc": 1696698839
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_47.dat",
+    "offset": 843223142,
+    "compressed": 2444400,
+    "size": 5800702,
+    "crc": 3946107995
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_48.dat",
+    "offset": 845667645,
+    "compressed": 2446050,
+    "size": 5800510,
+    "crc": 3950077726
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_49.dat",
+    "offset": 848113798,
+    "compressed": 2445655,
+    "size": 5800670,
+    "crc": 4192824111
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_5.dat",
+    "offset": 850559556,
+    "compressed": 2423739,
+    "size": 5801833,
+    "crc": 1398272824
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_50.dat",
+    "offset": 852983397,
+    "compressed": 2447145,
+    "size": 5800596,
+    "crc": 3654441953
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_51.dat",
+    "offset": 855430645,
+    "compressed": 2448030,
+    "size": 5800490,
+    "crc": 922102742
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_52.dat",
+    "offset": 857878778,
+    "compressed": 2447617,
+    "size": 5800448,
+    "crc": 4214455412
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_53.dat",
+    "offset": 860326498,
+    "compressed": 2447055,
+    "size": 5800428,
+    "crc": 801726874
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_54.dat",
+    "offset": 862773656,
+    "compressed": 2447900,
+    "size": 5800444,
+    "crc": 3197943666
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_55.dat",
+    "offset": 865221659,
+    "compressed": 2446653,
+    "size": 5800447,
+    "crc": 2317393512
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_56.dat",
+    "offset": 867668415,
+    "compressed": 2446725,
+    "size": 5800268,
+    "crc": 2477251459
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_57.dat",
+    "offset": 870115243,
+    "compressed": 2446501,
+    "size": 5800398,
+    "crc": 1808157701
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_58.dat",
+    "offset": 872561847,
+    "compressed": 2445731,
+    "size": 5800285,
+    "crc": 4102735443
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_59.dat",
+    "offset": 875007681,
+    "compressed": 2445640,
+    "size": 5800303,
+    "crc": 2818881694
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_6.dat",
+    "offset": 877453424,
+    "compressed": 2425247,
+    "size": 5801739,
+    "crc": 238087208
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_60.dat",
+    "offset": 879878773,
+    "compressed": 2445393,
+    "size": 5800262,
+    "crc": 3320632370
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_61.dat",
+    "offset": 882324269,
+    "compressed": 2445265,
+    "size": 5800336,
+    "crc": 3206107682
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_62.dat",
+    "offset": 884769637,
+    "compressed": 2444207,
+    "size": 5800208,
+    "crc": 3923255480
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_63.dat",
+    "offset": 887213947,
+    "compressed": 2444452,
+    "size": 5800127,
+    "crc": 3250563281
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_64.dat",
+    "offset": 889658502,
+    "compressed": 2445221,
+    "size": 5800234,
+    "crc": 3991750242
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_65.dat",
+    "offset": 892103826,
+    "compressed": 2444927,
+    "size": 5800252,
+    "crc": 2487070603
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_66.dat",
+    "offset": 894548856,
+    "compressed": 2444555,
+    "size": 5800249,
+    "crc": 493853989
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_67.dat",
+    "offset": 896993514,
+    "compressed": 2445005,
+    "size": 5800360,
+    "crc": 2699086925
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_68.dat",
+    "offset": 899438622,
+    "compressed": 2444187,
+    "size": 5800301,
+    "crc": 376218284
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_69.dat",
+    "offset": 901882912,
+    "compressed": 2444901,
+    "size": 5800217,
+    "crc": 495167233
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_7.dat",
+    "offset": 904327916,
+    "compressed": 2422880,
+    "size": 5801813,
+    "crc": 2044761706
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_70.dat",
+    "offset": 906750898,
+    "compressed": 2445067,
+    "size": 5800328,
+    "crc": 290315367
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_71.dat",
+    "offset": 909196068,
+    "compressed": 2445302,
+    "size": 5800190,
+    "crc": 2570317073
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_72.dat",
+    "offset": 911641473,
+    "compressed": 2445145,
+    "size": 5800154,
+    "crc": 2021886287
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_73.dat",
+    "offset": 914086721,
+    "compressed": 2445503,
+    "size": 5800186,
+    "crc": 2321882005
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_74.dat",
+    "offset": 916532327,
+    "compressed": 2444391,
+    "size": 5800127,
+    "crc": 3847535517
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_75.dat",
+    "offset": 918976821,
+    "compressed": 2444556,
+    "size": 5799991,
+    "crc": 3149128115
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_76.dat",
+    "offset": 921421480,
+    "compressed": 2444900,
+    "size": 5800080,
+    "crc": 3510776018
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_77.dat",
+    "offset": 923866483,
+    "compressed": 2445088,
+    "size": 5800090,
+    "crc": 1256416150
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_78.dat",
+    "offset": 926311674,
+    "compressed": 2444696,
+    "size": 5800122,
+    "crc": 2408862858
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_79.dat",
+    "offset": 928756473,
+    "compressed": 2444212,
+    "size": 5799942,
+    "crc": 337401108
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_8.dat",
+    "offset": 931200788,
+    "compressed": 2424031,
+    "size": 5801612,
+    "crc": 3430199223
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_80.dat",
+    "offset": 933624921,
+    "compressed": 2444078,
+    "size": 5799988,
+    "crc": 497590754
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_81.dat",
+    "offset": 936069102,
+    "compressed": 2443775,
+    "size": 5800044,
+    "crc": 84338614
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_82.dat",
+    "offset": 938512980,
+    "compressed": 2444130,
+    "size": 5799904,
+    "crc": 3806738660
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_83.dat",
+    "offset": 940957213,
+    "compressed": 2444758,
+    "size": 5799799,
+    "crc": 1164182064
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_84.dat",
+    "offset": 943402074,
+    "compressed": 2444799,
+    "size": 5800108,
+    "crc": 388724458
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_85.dat",
+    "offset": 945846976,
+    "compressed": 2444219,
+    "size": 5799890,
+    "crc": 1222922440
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_86.dat",
+    "offset": 948291298,
+    "compressed": 2444743,
+    "size": 5799973,
+    "crc": 354961684
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_87.dat",
+    "offset": 950736144,
+    "compressed": 2443974,
+    "size": 5799825,
+    "crc": 2137558376
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_88.dat",
+    "offset": 953180221,
+    "compressed": 2445025,
+    "size": 5799804,
+    "crc": 762712474
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_89.dat",
+    "offset": 955625349,
+    "compressed": 2444892,
+    "size": 5799992,
+    "crc": 1326655929
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_9.dat",
+    "offset": 958070344,
+    "compressed": 2426679,
+    "size": 5801699,
+    "crc": 3937071818
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_90.dat",
+    "offset": 960497125,
+    "compressed": 2445025,
+    "size": 5799940,
+    "crc": 1686164106
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_91.dat",
+    "offset": 962942253,
+    "compressed": 2444555,
+    "size": 5799936,
+    "crc": 3605154743
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_92.dat",
+    "offset": 965386911,
+    "compressed": 2445746,
+    "size": 5799883,
+    "crc": 1073371364
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_93.dat",
+    "offset": 967832760,
+    "compressed": 2445401,
+    "size": 5799799,
+    "crc": 3476477726
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_94.dat",
+    "offset": 970278264,
+    "compressed": 2445015,
+    "size": 5799926,
+    "crc": 650190438
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_95.dat",
+    "offset": 972723382,
+    "compressed": 2444646,
+    "size": 5799899,
+    "crc": 1371144347
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_96.dat",
+    "offset": 975168131,
+    "compressed": 2445540,
+    "size": 5799896,
+    "crc": 195589871
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_97.dat",
+    "offset": 977613774,
+    "compressed": 2444405,
+    "size": 5799926,
+    "crc": 3576869904
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_98.dat",
+    "offset": 980058282,
+    "compressed": 2444937,
+    "size": 5799836,
+    "crc": 3510757964
+  },
+  {
+    "name": "R_55/Exp_2/Muestra_99.dat",
+    "offset": 982503322,
+    "compressed": 2444049,
+    "size": 5799913,
+    "crc": 2834581739
+  },
+  {
+    "name": "R_55/Exp_3/",
+    "offset": 984947474,
+    "compressed": 0,
+    "size": 0,
+    "crc": 0
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_1.dat",
+    "offset": 984947547,
+    "compressed": 2425622,
+    "size": 5801666,
+    "crc": 1455264936
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_10.dat",
+    "offset": 987373271,
+    "compressed": 2424663,
+    "size": 5801805,
+    "crc": 3438519530
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_100.dat",
+    "offset": 989798037,
+    "compressed": 2445569,
+    "size": 5799935,
+    "crc": 4211083575
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_101.dat",
+    "offset": 992243710,
+    "compressed": 2444869,
+    "size": 5799876,
+    "crc": 2477660138
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_102.dat",
+    "offset": 994688683,
+    "compressed": 2443798,
+    "size": 5799859,
+    "crc": 2706727999
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_103.dat",
+    "offset": 997132585,
+    "compressed": 2444880,
+    "size": 5799902,
+    "crc": 522084595
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_104.dat",
+    "offset": 999577569,
+    "compressed": 2445400,
+    "size": 5799865,
+    "crc": 3431377673
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_105.dat",
+    "offset": 1002023073,
+    "compressed": 2444806,
+    "size": 5799930,
+    "crc": 292385498
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_106.dat",
+    "offset": 1004467983,
+    "compressed": 2444458,
+    "size": 5799910,
+    "crc": 3230319113
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_107.dat",
+    "offset": 1006912545,
+    "compressed": 2445901,
+    "size": 5799849,
+    "crc": 417002514
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_108.dat",
+    "offset": 1009358550,
+    "compressed": 2445472,
+    "size": 5799795,
+    "crc": 3905681411
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_109.dat",
+    "offset": 1011804126,
+    "compressed": 2445320,
+    "size": 5799947,
+    "crc": 649442087
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_11.dat",
+    "offset": 1014249550,
+    "compressed": 2424782,
+    "size": 5801860,
+    "crc": 50532500
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_110.dat",
+    "offset": 1016674435,
+    "compressed": 2444827,
+    "size": 5799887,
+    "crc": 3901018648
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_111.dat",
+    "offset": 1019119366,
+    "compressed": 2444967,
+    "size": 5799773,
+    "crc": 1298448299
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_112.dat",
+    "offset": 1021564437,
+    "compressed": 2445083,
+    "size": 5799840,
+    "crc": 298007943
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_113.dat",
+    "offset": 1024009624,
+    "compressed": 2444296,
+    "size": 5799919,
+    "crc": 662493148
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_114.dat",
+    "offset": 1026454024,
+    "compressed": 2445104,
+    "size": 5799907,
+    "crc": 4125525520
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_115.dat",
+    "offset": 1028899232,
+    "compressed": 2445086,
+    "size": 5800042,
+    "crc": 405365316
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_116.dat",
+    "offset": 1031344422,
+    "compressed": 2444527,
+    "size": 5799979,
+    "crc": 1189127396
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_117.dat",
+    "offset": 1033789053,
+    "compressed": 2444318,
+    "size": 5799965,
+    "crc": 3306021260
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_118.dat",
+    "offset": 1036233475,
+    "compressed": 2444535,
+    "size": 5800026,
+    "crc": 4132290501
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_119.dat",
+    "offset": 1038678114,
+    "compressed": 2444564,
+    "size": 5799974,
+    "crc": 3741821198
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_12.dat",
+    "offset": 1041122782,
+    "compressed": 2423779,
+    "size": 5802021,
+    "crc": 1488777484
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_120.dat",
+    "offset": 1043546664,
+    "compressed": 2442851,
+    "size": 5799998,
+    "crc": 3567214159
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_121.dat",
+    "offset": 1045989619,
+    "compressed": 2443406,
+    "size": 5799996,
+    "crc": 4021752224
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_122.dat",
+    "offset": 1048433129,
+    "compressed": 2443184,
+    "size": 5800006,
+    "crc": 4122304852
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_123.dat",
+    "offset": 1050876417,
+    "compressed": 2444478,
+    "size": 5800003,
+    "crc": 45171531
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_124.dat",
+    "offset": 1053320999,
+    "compressed": 2444500,
+    "size": 5800033,
+    "crc": 3857313151
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_125.dat",
+    "offset": 1055765603,
+    "compressed": 2445238,
+    "size": 5800038,
+    "crc": 77478236
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_126.dat",
+    "offset": 1058210945,
+    "compressed": 2444470,
+    "size": 5800098,
+    "crc": 1247557875
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_127.dat",
+    "offset": 1060655519,
+    "compressed": 2443752,
+    "size": 5800015,
+    "crc": 3715095814
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_128.dat",
+    "offset": 1063099375,
+    "compressed": 2444226,
+    "size": 5800091,
+    "crc": 1941506669
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_129.dat",
+    "offset": 1065543705,
+    "compressed": 2445558,
+    "size": 5800147,
+    "crc": 3270214273
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_13.dat",
+    "offset": 1067989367,
+    "compressed": 2423842,
+    "size": 5801716,
+    "crc": 3214840881
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_130.dat",
+    "offset": 1070413312,
+    "compressed": 2445495,
+    "size": 5800237,
+    "crc": 2569302455
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_131.dat",
+    "offset": 1072858911,
+    "compressed": 2445442,
+    "size": 5800309,
+    "crc": 1790522296
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_132.dat",
+    "offset": 1075304457,
+    "compressed": 2444718,
+    "size": 5800195,
+    "crc": 100872565
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_133.dat",
+    "offset": 1077749279,
+    "compressed": 2444737,
+    "size": 5800246,
+    "crc": 1941187321
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_134.dat",
+    "offset": 1080194120,
+    "compressed": 2445161,
+    "size": 5800299,
+    "crc": 2995601701
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_135.dat",
+    "offset": 1082639385,
+    "compressed": 2444660,
+    "size": 5800371,
+    "crc": 2333867155
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_136.dat",
+    "offset": 1085084149,
+    "compressed": 2444093,
+    "size": 5800295,
+    "crc": 3904754178
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_137.dat",
+    "offset": 1087528346,
+    "compressed": 2444792,
+    "size": 5800321,
+    "crc": 1186415333
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_138.dat",
+    "offset": 1089973242,
+    "compressed": 2444947,
+    "size": 5800344,
+    "crc": 342515131
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_139.dat",
+    "offset": 1092418293,
+    "compressed": 2444430,
+    "size": 5800325,
+    "crc": 4117943022
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_14.dat",
+    "offset": 1094862827,
+    "compressed": 2425150,
+    "size": 5801899,
+    "crc": 4173829542
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_140.dat",
+    "offset": 1097288080,
+    "compressed": 2444344,
+    "size": 5800310,
+    "crc": 4268625984
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_141.dat",
+    "offset": 1099732528,
+    "compressed": 2446229,
+    "size": 5800391,
+    "crc": 3713034687
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_142.dat",
+    "offset": 1102178861,
+    "compressed": 2445372,
+    "size": 5800370,
+    "crc": 358558126
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_143.dat",
+    "offset": 1104624337,
+    "compressed": 2445532,
+    "size": 5800372,
+    "crc": 1098446283
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_144.dat",
+    "offset": 1107069973,
+    "compressed": 2445780,
+    "size": 5800363,
+    "crc": 2148398625
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_145.dat",
+    "offset": 1109515857,
+    "compressed": 2445952,
+    "size": 5800485,
+    "crc": 3596604408
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_146.dat",
+    "offset": 1111961913,
+    "compressed": 2446480,
+    "size": 5800337,
+    "crc": 1586362079
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_147.dat",
+    "offset": 1114408497,
+    "compressed": 2447730,
+    "size": 5800426,
+    "crc": 3972805296
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_148.dat",
+    "offset": 1116856331,
+    "compressed": 2447586,
+    "size": 5800498,
+    "crc": 1533981227
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_149.dat",
+    "offset": 1119304021,
+    "compressed": 2446851,
+    "size": 5800591,
+    "crc": 1811478520
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_15.dat",
+    "offset": 1121750976,
+    "compressed": 2424132,
+    "size": 5802036,
+    "crc": 1631384300
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_150.dat",
+    "offset": 1124175211,
+    "compressed": 2447475,
+    "size": 5800540,
+    "crc": 2327653224
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_151.dat",
+    "offset": 1126622790,
+    "compressed": 2446642,
+    "size": 5800585,
+    "crc": 3089120280
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_152.dat",
+    "offset": 1129069536,
+    "compressed": 2445371,
+    "size": 5800712,
+    "crc": 2822720219
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_153.dat",
+    "offset": 1131515011,
+    "compressed": 2446778,
+    "size": 5800604,
+    "crc": 1214934677
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_154.dat",
+    "offset": 1133961893,
+    "compressed": 2443803,
+    "size": 5800785,
+    "crc": 3272407684
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_155.dat",
+    "offset": 1136405800,
+    "compressed": 2442968,
+    "size": 5800871,
+    "crc": 1408196367
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_156.dat",
+    "offset": 1138848872,
+    "compressed": 2445899,
+    "size": 5800724,
+    "crc": 1117468066
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_157.dat",
+    "offset": 1141294875,
+    "compressed": 2439135,
+    "size": 5800964,
+    "crc": 472069858
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_158.dat",
+    "offset": 1143734114,
+    "compressed": 2442127,
+    "size": 5800918,
+    "crc": 1192688555
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_159.dat",
+    "offset": 1146176345,
+    "compressed": 2437014,
+    "size": 5801173,
+    "crc": 3215228834
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_16.dat",
+    "offset": 1148613463,
+    "compressed": 2425230,
+    "size": 5801957,
+    "crc": 1480541025
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_160.dat",
+    "offset": 1151038796,
+    "compressed": 2437990,
+    "size": 5801067,
+    "crc": 4178465610
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_161.dat",
+    "offset": 1153476890,
+    "compressed": 2440974,
+    "size": 5800873,
+    "crc": 247107220
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_162.dat",
+    "offset": 1155917968,
+    "compressed": 2437604,
+    "size": 5801180,
+    "crc": 3351625427
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_163.dat",
+    "offset": 1158355676,
+    "compressed": 2437439,
+    "size": 5801120,
+    "crc": 2276526799
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_164.dat",
+    "offset": 1160793219,
+    "compressed": 2436782,
+    "size": 5801245,
+    "crc": 4087557088
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_165.dat",
+    "offset": 1163230105,
+    "compressed": 2433781,
+    "size": 5801232,
+    "crc": 1659487158
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_166.dat",
+    "offset": 1165663990,
+    "compressed": 2435112,
+    "size": 5801220,
+    "crc": 2353522611
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_167.dat",
+    "offset": 1168099206,
+    "compressed": 2431964,
+    "size": 5801388,
+    "crc": 3607581373
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_168.dat",
+    "offset": 1170531274,
+    "compressed": 2434539,
+    "size": 5801262,
+    "crc": 1536372700
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_169.dat",
+    "offset": 1172965917,
+    "compressed": 2434320,
+    "size": 5801267,
+    "crc": 3230643494
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_17.dat",
+    "offset": 1175400341,
+    "compressed": 2422752,
+    "size": 5802142,
+    "crc": 2644688133
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_170.dat",
+    "offset": 1177823196,
+    "compressed": 2427169,
+    "size": 5801742,
+    "crc": 3718191557
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_171.dat",
+    "offset": 1180250469,
+    "compressed": 2433268,
+    "size": 5801358,
+    "crc": 2264944516
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_172.dat",
+    "offset": 1182683841,
+    "compressed": 2428882,
+    "size": 5801620,
+    "crc": 753921938
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_173.dat",
+    "offset": 1185112827,
+    "compressed": 2431592,
+    "size": 5801326,
+    "crc": 3753803189
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_174.dat",
+    "offset": 1187544523,
+    "compressed": 2429501,
+    "size": 5801435,
+    "crc": 1698416032
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_175.dat",
+    "offset": 1189974128,
+    "compressed": 2425956,
+    "size": 5801770,
+    "crc": 1556083919
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_176.dat",
+    "offset": 1192400188,
+    "compressed": 2422007,
+    "size": 5802418,
+    "crc": 35354484
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_177.dat",
+    "offset": 1194822299,
+    "compressed": 2425937,
+    "size": 5801902,
+    "crc": 379340845
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_178.dat",
+    "offset": 1197248340,
+    "compressed": 2427617,
+    "size": 5801546,
+    "crc": 1819429956
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_179.dat",
+    "offset": 1199676061,
+    "compressed": 2427562,
+    "size": 5801660,
+    "crc": 1739703775
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_18.dat",
+    "offset": 1202103727,
+    "compressed": 2423043,
+    "size": 5801955,
+    "crc": 3585385057
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_180.dat",
+    "offset": 1204526873,
+    "compressed": 2423806,
+    "size": 5802051,
+    "crc": 3271549446
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_181.dat",
+    "offset": 1206950783,
+    "compressed": 2423734,
+    "size": 5802024,
+    "crc": 305780639
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_182.dat",
+    "offset": 1209374621,
+    "compressed": 2422622,
+    "size": 5802026,
+    "crc": 2223220350
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_183.dat",
+    "offset": 1211797347,
+    "compressed": 2427400,
+    "size": 5801700,
+    "crc": 1608415857
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_184.dat",
+    "offset": 1214224851,
+    "compressed": 2424329,
+    "size": 5802065,
+    "crc": 4103546415
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_185.dat",
+    "offset": 1216649284,
+    "compressed": 2425371,
+    "size": 5801891,
+    "crc": 514499085
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_186.dat",
+    "offset": 1219074759,
+    "compressed": 2422834,
+    "size": 5802015,
+    "crc": 3136776885
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_187.dat",
+    "offset": 1221497697,
+    "compressed": 2424648,
+    "size": 5802112,
+    "crc": 3972740896
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_188.dat",
+    "offset": 1223922449,
+    "compressed": 2422800,
+    "size": 5802045,
+    "crc": 273084691
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_189.dat",
+    "offset": 1226345353,
+    "compressed": 2426725,
+    "size": 5801688,
+    "crc": 2155398795
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_19.dat",
+    "offset": 1228772182,
+    "compressed": 2425858,
+    "size": 5801920,
+    "crc": 4015944775
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_190.dat",
+    "offset": 1231198143,
+    "compressed": 2422141,
+    "size": 5801817,
+    "crc": 3084720246
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_191.dat",
+    "offset": 1233620388,
+    "compressed": 2424096,
+    "size": 5801691,
+    "crc": 230509896
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_192.dat",
+    "offset": 1236044588,
+    "compressed": 2423063,
+    "size": 5802056,
+    "crc": 1619283860
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_193.dat",
+    "offset": 1238467755,
+    "compressed": 2424210,
+    "size": 5801796,
+    "crc": 3113866292
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_194.dat",
+    "offset": 1240892069,
+    "compressed": 2424960,
+    "size": 5801572,
+    "crc": 1907110104
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_195.dat",
+    "offset": 1243317133,
+    "compressed": 2425544,
+    "size": 5801324,
+    "crc": 856441072
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_196.dat",
+    "offset": 1245742781,
+    "compressed": 2424038,
+    "size": 5801915,
+    "crc": 69704119
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_197.dat",
+    "offset": 1248166923,
+    "compressed": 2423688,
+    "size": 5801990,
+    "crc": 470494537
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_198.dat",
+    "offset": 1250590715,
+    "compressed": 2426318,
+    "size": 5801399,
+    "crc": 820739381
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_199.dat",
+    "offset": 1253017137,
+    "compressed": 2425743,
+    "size": 5801712,
+    "crc": 1377131861
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_2.dat",
+    "offset": 1255442984,
+    "compressed": 2424748,
+    "size": 5801602,
+    "crc": 4255377814
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_20.dat",
+    "offset": 1257867834,
+    "compressed": 2423832,
+    "size": 5802095,
+    "crc": 4188028797
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_200.dat",
+    "offset": 1260291769,
+    "compressed": 2424854,
+    "size": 5801644,
+    "crc": 707641493
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_201.dat",
+    "offset": 1262716727,
+    "compressed": 2423107,
+    "size": 5801737,
+    "crc": 1332358671
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_202.dat",
+    "offset": 1265139938,
+    "compressed": 2425455,
+    "size": 5801506,
+    "crc": 61131071
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_21.dat",
+    "offset": 1267565497,
+    "compressed": 2425119,
+    "size": 5801935,
+    "crc": 3527131442
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_22.dat",
+    "offset": 1269990719,
+    "compressed": 2423485,
+    "size": 5801959,
+    "crc": 2175575738
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_23.dat",
+    "offset": 1272414307,
+    "compressed": 2426073,
+    "size": 5801913,
+    "crc": 2386896520
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_24.dat",
+    "offset": 1274840483,
+    "compressed": 2428260,
+    "size": 5801640,
+    "crc": 2281994845
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_25.dat",
+    "offset": 1277268846,
+    "compressed": 2428030,
+    "size": 5801521,
+    "crc": 2036029602
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_26.dat",
+    "offset": 1279696979,
+    "compressed": 2424661,
+    "size": 5801981,
+    "crc": 3213332140
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_27.dat",
+    "offset": 1282121743,
+    "compressed": 2424655,
+    "size": 5801784,
+    "crc": 839012435
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_28.dat",
+    "offset": 1284546501,
+    "compressed": 2429906,
+    "size": 5801511,
+    "crc": 1223500026
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_29.dat",
+    "offset": 1286976510,
+    "compressed": 2422275,
+    "size": 5802340,
+    "crc": 3344407628
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_3.dat",
+    "offset": 1289398888,
+    "compressed": 2426082,
+    "size": 5801416,
+    "crc": 1295950674
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_30.dat",
+    "offset": 1291825072,
+    "compressed": 2429512,
+    "size": 5801442,
+    "crc": 1191285916
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_31.dat",
+    "offset": 1294254687,
+    "compressed": 2429771,
+    "size": 5801459,
+    "crc": 807176687
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_32.dat",
+    "offset": 1296684561,
+    "compressed": 2431114,
+    "size": 5801421,
+    "crc": 1480443712
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_33.dat",
+    "offset": 1299115778,
+    "compressed": 2430651,
+    "size": 5801299,
+    "crc": 4112605078
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_34.dat",
+    "offset": 1301546532,
+    "compressed": 2430809,
+    "size": 5801437,
+    "crc": 340581651
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_35.dat",
+    "offset": 1303977444,
+    "compressed": 2430818,
+    "size": 5801430,
+    "crc": 2333312046
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_36.dat",
+    "offset": 1306408365,
+    "compressed": 2434920,
+    "size": 5801235,
+    "crc": 2479329223
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_37.dat",
+    "offset": 1308843388,
+    "compressed": 2437770,
+    "size": 5801108,
+    "crc": 2592388192
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_38.dat",
+    "offset": 1311281261,
+    "compressed": 2436996,
+    "size": 5801142,
+    "crc": 382477262
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_39.dat",
+    "offset": 1313718360,
+    "compressed": 2436943,
+    "size": 5801038,
+    "crc": 1119436105
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_4.dat",
+    "offset": 1316155406,
+    "compressed": 2425300,
+    "size": 5801583,
+    "crc": 2668905745
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_40.dat",
+    "offset": 1318580808,
+    "compressed": 2438817,
+    "size": 5801030,
+    "crc": 912590883
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_41.dat",
+    "offset": 1321019728,
+    "compressed": 2436777,
+    "size": 5801121,
+    "crc": 109879418
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_42.dat",
+    "offset": 1323456608,
+    "compressed": 2439058,
+    "size": 5800991,
+    "crc": 3994646953
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_43.dat",
+    "offset": 1325895769,
+    "compressed": 2441586,
+    "size": 5800919,
+    "crc": 268763967
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_44.dat",
+    "offset": 1328337458,
+    "compressed": 2442523,
+    "size": 5800862,
+    "crc": 3506493382
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_45.dat",
+    "offset": 1330780084,
+    "compressed": 2440623,
+    "size": 5800986,
+    "crc": 2805623264
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_46.dat",
+    "offset": 1333220810,
+    "compressed": 2443950,
+    "size": 5800734,
+    "crc": 350707999
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_47.dat",
+    "offset": 1335664863,
+    "compressed": 2442055,
+    "size": 5801006,
+    "crc": 3692008388
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_48.dat",
+    "offset": 1338107021,
+    "compressed": 2444351,
+    "size": 5800758,
+    "crc": 3369806644
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_49.dat",
+    "offset": 1340551475,
+    "compressed": 2445591,
+    "size": 5800792,
+    "crc": 701810143
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_5.dat",
+    "offset": 1342997169,
+    "compressed": 2425423,
+    "size": 5801769,
+    "crc": 4075616879
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_50.dat",
+    "offset": 1345422694,
+    "compressed": 2446859,
+    "size": 5800502,
+    "crc": 2632443076
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_51.dat",
+    "offset": 1347869656,
+    "compressed": 2446685,
+    "size": 5800519,
+    "crc": 779647475
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_52.dat",
+    "offset": 1350316444,
+    "compressed": 2447829,
+    "size": 5800456,
+    "crc": 517434129
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_53.dat",
+    "offset": 1352764376,
+    "compressed": 2447706,
+    "size": 5800414,
+    "crc": 1926217840
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_54.dat",
+    "offset": 1355212185,
+    "compressed": 2447125,
+    "size": 5800375,
+    "crc": 3862811225
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_55.dat",
+    "offset": 1357659413,
+    "compressed": 2446448,
+    "size": 5800346,
+    "crc": 1914189391
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_56.dat",
+    "offset": 1360105964,
+    "compressed": 2445948,
+    "size": 5800539,
+    "crc": 2953106681
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_57.dat",
+    "offset": 1362552015,
+    "compressed": 2446238,
+    "size": 5800504,
+    "crc": 4224035397
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_58.dat",
+    "offset": 1364998356,
+    "compressed": 2446034,
+    "size": 5800292,
+    "crc": 3532547392
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_59.dat",
+    "offset": 1367444493,
+    "compressed": 2445989,
+    "size": 5800338,
+    "crc": 2835247660
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_6.dat",
+    "offset": 1369890585,
+    "compressed": 2423878,
+    "size": 5801885,
+    "crc": 4003556520
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_60.dat",
+    "offset": 1372314565,
+    "compressed": 2445754,
+    "size": 5800266,
+    "crc": 3565789798
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_61.dat",
+    "offset": 1374760422,
+    "compressed": 2445086,
+    "size": 5800358,
+    "crc": 895626206
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_62.dat",
+    "offset": 1377205611,
+    "compressed": 2444921,
+    "size": 5800283,
+    "crc": 3777228910
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_63.dat",
+    "offset": 1379650635,
+    "compressed": 2444939,
+    "size": 5800253,
+    "crc": 1233621742
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_64.dat",
+    "offset": 1382095677,
+    "compressed": 2444302,
+    "size": 5800329,
+    "crc": 939255091
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_65.dat",
+    "offset": 1384540082,
+    "compressed": 2444176,
+    "size": 5800380,
+    "crc": 2118531558
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_66.dat",
+    "offset": 1386984361,
+    "compressed": 2443998,
+    "size": 5800325,
+    "crc": 438398953
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_67.dat",
+    "offset": 1389428462,
+    "compressed": 2444951,
+    "size": 5800330,
+    "crc": 1442654173
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_68.dat",
+    "offset": 1391873516,
+    "compressed": 2444677,
+    "size": 5800232,
+    "crc": 48163152
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_69.dat",
+    "offset": 1394318296,
+    "compressed": 2445130,
+    "size": 5800260,
+    "crc": 3516695342
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_7.dat",
+    "offset": 1396763529,
+    "compressed": 2424045,
+    "size": 5801596,
+    "crc": 2422909815
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_70.dat",
+    "offset": 1399187676,
+    "compressed": 2444524,
+    "size": 5800309,
+    "crc": 993348283
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_71.dat",
+    "offset": 1401632303,
+    "compressed": 2445243,
+    "size": 5800134,
+    "crc": 3235549137
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_72.dat",
+    "offset": 1404077649,
+    "compressed": 2445603,
+    "size": 5800149,
+    "crc": 910928394
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_73.dat",
+    "offset": 1406523355,
+    "compressed": 2445544,
+    "size": 5800254,
+    "crc": 54735304
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_74.dat",
+    "offset": 1408969002,
+    "compressed": 2445301,
+    "size": 5800099,
+    "crc": 2561081286
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_75.dat",
+    "offset": 1411414406,
+    "compressed": 2444790,
+    "size": 5800029,
+    "crc": 3666482248
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_76.dat",
+    "offset": 1413859299,
+    "compressed": 2445052,
+    "size": 5800003,
+    "crc": 120204941
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_77.dat",
+    "offset": 1416304454,
+    "compressed": 2444991,
+    "size": 5799971,
+    "crc": 1703385495
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_78.dat",
+    "offset": 1418749548,
+    "compressed": 2443954,
+    "size": 5800061,
+    "crc": 523988451
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_79.dat",
+    "offset": 1421193605,
+    "compressed": 2443491,
+    "size": 5800085,
+    "crc": 3779713669
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_8.dat",
+    "offset": 1423637199,
+    "compressed": 2423710,
+    "size": 5801760,
+    "crc": 1845921355
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_80.dat",
+    "offset": 1426061011,
+    "compressed": 2443317,
+    "size": 5800050,
+    "crc": 3489555364
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_81.dat",
+    "offset": 1428504431,
+    "compressed": 2444410,
+    "size": 5799894,
+    "crc": 2114429672
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_82.dat",
+    "offset": 1430948944,
+    "compressed": 2443513,
+    "size": 5800027,
+    "crc": 3736989333
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_83.dat",
+    "offset": 1433392560,
+    "compressed": 2444193,
+    "size": 5799980,
+    "crc": 1459625909
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_84.dat",
+    "offset": 1435836856,
+    "compressed": 2443504,
+    "size": 5799924,
+    "crc": 489279246
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_85.dat",
+    "offset": 1438280463,
+    "compressed": 2443430,
+    "size": 5799895,
+    "crc": 1618884412
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_86.dat",
+    "offset": 1440723996,
+    "compressed": 2444555,
+    "size": 5800012,
+    "crc": 3210923013
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_87.dat",
+    "offset": 1443168654,
+    "compressed": 2444930,
+    "size": 5800032,
+    "crc": 738821656
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_88.dat",
+    "offset": 1445613687,
+    "compressed": 2444307,
+    "size": 5799862,
+    "crc": 3907500184
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_89.dat",
+    "offset": 1448058097,
+    "compressed": 2444367,
+    "size": 5799982,
+    "crc": 3439589979
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_9.dat",
+    "offset": 1450502567,
+    "compressed": 2425158,
+    "size": 5801592,
+    "crc": 1182905196
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_90.dat",
+    "offset": 1452927827,
+    "compressed": 2444756,
+    "size": 5799974,
+    "crc": 1610664815
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_91.dat",
+    "offset": 1455372686,
+    "compressed": 2445006,
+    "size": 5799927,
+    "crc": 1437955779
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_92.dat",
+    "offset": 1457817795,
+    "compressed": 2445678,
+    "size": 5799885,
+    "crc": 2912297734
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_93.dat",
+    "offset": 1460263576,
+    "compressed": 2445727,
+    "size": 5799916,
+    "crc": 3147519748
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_94.dat",
+    "offset": 1462709406,
+    "compressed": 2444899,
+    "size": 5799908,
+    "crc": 20328325
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_95.dat",
+    "offset": 1465154408,
+    "compressed": 2445115,
+    "size": 5799879,
+    "crc": 3736054151
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_96.dat",
+    "offset": 1467599626,
+    "compressed": 2445942,
+    "size": 5799816,
+    "crc": 2541180837
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_97.dat",
+    "offset": 1470045671,
+    "compressed": 2445539,
+    "size": 5799972,
+    "crc": 964008267
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_98.dat",
+    "offset": 1472491313,
+    "compressed": 2445124,
+    "size": 5799828,
+    "crc": 2969321991
+  },
+  {
+    "name": "R_55/Exp_3/Muestra_99.dat",
+    "offset": 1474936540,
+    "compressed": 2444879,
+    "size": 5799960,
+    "crc": 2272503351
+  }
+]
