@@ -1,0 +1,5 @@
+# Signed, reference-controlled intervention design
+
+Freeze the two FIP-103 probes and weights. Model ideal X and Y quarter turns, +Z preparation and +Z readout. Compare phase commands -0.3, 0, +0.3 degrees on Y alone against a common frame shift. Verify per-word probabilities independently using complex two-state amplitudes and the earlier real rotation model. Calculate adjacent arm contrasts for each probe at a calibrated positive visibility of 0.8.
+
+Predefine four two-sided Hoeffding tests at size 0.0125 each. For planning require at most 0.05 wrong-sign or missed detection per test under the specified model. Use the smaller of the two predicted adjacent gaps per probe. Assign each signed arm counts proportional to absolute word weight, and the zero arm sqrt(2) times the unrounded signed counts. Round each count upward to an even integer. Verify finite-count bounds. This design calculation consumes zero hardware outcomes. Record the assumptions needed to interpret an actual intervention.
