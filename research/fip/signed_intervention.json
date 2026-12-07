@@ -1,0 +1,67 @@
+{
+  "probes": [
+    {
+      "length": 19,
+      "scores": [
+        -0.00413223210266235,
+        -1.249000902703301e-16,
+        0.004241865314957089
+      ],
+      "adjacent_gaps": [
+        0.0041322321026622255,
+        0.004241865314957214
+      ],
+      "shots_per_signed_arm": {
+        "xxxxxxxxxxxxxxxxxxx": 40398,
+        "xxxxxxxxxxxxxxxxxxy": 242388,
+        "xyxyxyxyxyxyxyxyxxx": 201990,
+        "yxxxxxxxxxxxxxxxxxx": 90896,
+        "yxyxyxyxyxyxyxyxyxx": 40398,
+        "yyyyyyyyyyyyyyyyyxx": 50498
+      },
+      "shots_reference": {
+        "xxxxxxxxxxxxxxxxxxx": 57132,
+        "xxxxxxxxxxxxxxxxxxy": 342788,
+        "xyxyxyxyxyxyxyxyxxx": 285658,
+        "yxxxxxxxxxxxxxxxxxx": 128546,
+        "yxyxyxyxyxyxyxyxyxx": 57132,
+        "yyyyyyyyyyyyyyyyyxx": 71416
+      },
+      "total": 2275808,
+      "threshold": 0.0023368443000841787,
+      "miss_bound_per_test": 0.04999830690448532
+    },
+    {
+      "length": 10,
+      "scores": [
+        -0.004172064548846333,
+        -2.7755575615628914e-17,
+        0.004204960825101439
+      ],
+      "adjacent_gaps": [
+        0.004172064548846305,
+        0.004204960825101467
+      ],
+      "shots_per_signed_arm": {
+        "xxxxxxxyyy": 291824,
+        "xxxxyxyyyy": 291824,
+        "xyxyxyxyxx": 291824,
+        "yxxxxxxxxx": 291824,
+        "yxyxyxyxyy": 291824,
+        "yyyxxxxxxx": 291824
+      },
+      "shots_reference": {
+        "xxxxxxxyyy": 412700,
+        "xxxxyxyyyy": 412700,
+        "xyxyxyxyxx": 412700,
+        "yxxxxxxxxx": 412700,
+        "yxyxyxyxyy": 412700,
+        "yyyxxxxxxx": 412700
+      },
+      "total": 5978088,
+      "threshold": 0.0023593710976450573,
+      "miss_bound_per_test": 0.049998570775305465
+    }
+  ],
+  "total": 8253896
+}
