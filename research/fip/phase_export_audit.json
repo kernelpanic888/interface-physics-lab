@@ -1,0 +1,22 @@
+{
+  "parts": {
+    "docProps/app.xml": 177,
+    "docProps/core.xml": 177,
+    "xl/theme/theme1.xml": 177,
+    "xl/worksheets/sheet1.xml": 177,
+    "xl/styles.xml": 177,
+    "_rels/.rels": 177,
+    "xl/workbook.xml": 177,
+    "xl/_rels/workbook.xml.rels": 177,
+    "[Content_Types].xml": 177
+  },
+  "schemas": [
+    [
+      "visible",
+      "A",
+      "probability",
+      177
+    ]
+  ],
+  "synthetic_max_abs_cosine_difference": 2.067790383364354e-15
+}
