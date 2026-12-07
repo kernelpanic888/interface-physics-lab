@@ -1,0 +1,326 @@
+{
+  "2014_04_17-compensatedTraining.txt": {
+    "counts": {
+      "xxxxxxxxxxxxxxxxxxx": [
+        1194,
+        2850
+      ],
+      "xxxxxxxxxxxxxxxxxxy": [
+        706,
+        1425
+      ],
+      "xxxyxyxyxyxyxyxyxyx": [
+        1457,
+        2850
+      ],
+      "xxyyyyyyyyyyyyyyyyx": [
+        641,
+        1425
+      ],
+      "xxyyyyyyyyyyyyyyyyy": [
+        572,
+        1425
+      ],
+      "xyxyxyxyxyxyxyxyxxx": [
+        1446,
+        2850
+      ],
+      "xyyyyyyyyyyyyyyyyxx": [
+        698,
+        1425
+      ],
+      "yxxxxxxxxxxxxxxxxxx": [
+        674,
+        1425
+      ],
+      "yxyxyxyxyxyxyxyxyxx": [
+        1465,
+        2850
+      ],
+      "yyyyyyyyyyyyyyyyyxx": [
+        583,
+        1425
+      ]
+    },
+    "observed": 0.001138043760307456,
+    "interval": [
+      -0.011608441723754543,
+      0.013884529244369455
+    ],
+    "gain": -0.9580701754385966,
+    "modeled": [
+      0.004948710419438416,
+      -0.00508000580811024
+    ]
+  },
+  "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt": {
+    "counts": {
+      "xxxxxxxxxxxxxxxxxxx": [
+        115,
+        280
+      ],
+      "xxxxxxxxxxxxxxxxxxy": [
+        137,
+        280
+      ],
+      "xxxyxyxyxyxyxyxyxyx": [
+        154,
+        280
+      ],
+      "xxyyyyyyyyyyyyyyyyx": [
+        131,
+        280
+      ],
+      "xxyyyyyyyyyyyyyyyyy": [
+        139,
+        280
+      ],
+      "xyxyxyxyxyxyxyxyxxx": [
+        136,
+        280
+      ],
+      "xyyyyyyyyyyyyyyyyxx": [
+        136,
+        280
+      ],
+      "yxxxxxxxxxxxxxxxxxx": [
+        138,
+        280
+      ],
+      "yxyxyxyxyxyxyxyxyxx": [
+        142,
+        280
+      ],
+      "yyyyyyyyyyyyyyyyyxx": [
+        130,
+        280
+      ]
+    },
+    "observed": 0.0029601666769808552,
+    "interval": [
+      -0.029459035286160812,
+      0.03537936864012252
+    ],
+    "gain": -0.9696428571428571,
+    "modeled": [
+      0.005008486678003713,
+      -0.005141368004513171
+    ]
+  },
+  "2015_02_09-GSTCompensatedDrift_condensed.txt": {
+    "counts": {
+      "xxxxxxxxxxxxxxxxxxx": [
+        140,
+        300
+      ],
+      "xxxxxxxxxxxxxxxxxxy": [
+        159,
+        300
+      ],
+      "xxxyxyxyxyxyxyxyxyx": [
+        147,
+        300
+      ],
+      "xxyyyyyyyyyyyyyyyyx": [
+        134,
+        300
+      ],
+      "xxyyyyyyyyyyyyyyyyy": [
+        136,
+        300
+      ],
+      "xyxyxyxyxyxyxyxyxxx": [
+        140,
+        300
+      ],
+      "xyyyyyyyyyyyyyyyyxx": [
+        152,
+        300
+      ],
+      "yxxxxxxxxxxxxxxxxxx": [
+        147,
+        300
+      ],
+      "yxyxyxyxyxyxyxyxyxx": [
+        151,
+        300
+      ],
+      "yyyyyyyyyyyyyyyyyxx": [
+        139,
+        300
+      ]
+    },
+    "observed": -0.008078521773211993,
+    "interval": [
+      -0.03939844640379134,
+      0.023241402857367352
+    ],
+    "gain": -0.9699999999999999,
+    "modeled": [
+      0.005010331424478116,
+      -0.00514326169438592
+    ]
+  },
+  "2015_03_02-GST_condensed.txt": {
+    "counts": {
+      "xxxxxxxxxxxxxxxxxxx": [
+        76,
+        140
+      ],
+      "xxxxxxxxxxxxxxxxxxy": [
+        64,
+        140
+      ],
+      "xxxyxyxyxyxyxyxyxyx": [
+        67,
+        140
+      ],
+      "xxyyyyyyyyyyyyyyyyx": [
+        60,
+        140
+      ],
+      "xxyyyyyyyyyyyyyyyyy": [
+        69,
+        140
+      ],
+      "xyxyxyxyxyxyxyxyxxx": [
+        61,
+        140
+      ],
+      "xyyyyyyyyyyyyyyyyxx": [
+        53,
+        140
+      ],
+      "yxxxxxxxxxxxxxxxxxx": [
+        64,
+        140
+      ],
+      "yxyxyxyxyxyxyxyxyxx": [
+        71,
+        140
+      ],
+      "yyyyyyyyyyyyyyyyyxx": [
+        73,
+        140
+      ]
+    },
+    "observed": 0.027258213762638563,
+    "interval": [
+      -0.01858946133494885,
+      0.07310588886022598
+    ],
+    "gain": -0.9892857142857143,
+    "modeled": [
+      0.00510994773409587,
+      -0.0052455209475143596
+    ]
+  },
+  "2015_03_19-GSTBest_condensed.txt": {
+    "counts": {
+      "xxxxxxxxxxxxxxxxxxx": [
+        10,
+        20
+      ],
+      "xxxxxxxxxxxxxxxxxxy": [
+        13,
+        20
+      ],
+      "xxxyxyxyxyxyxyxyxyx": [
+        12,
+        20
+      ],
+      "xxyyyyyyyyyyyyyyyyx": [
+        12,
+        20
+      ],
+      "xxyyyyyyyyyyyyyyyyy": [
+        10,
+        20
+      ],
+      "xyxyxyxyxyxyxyxyxxx": [
+        11,
+        20
+      ],
+      "xyyyyyyyyyyyyyyyyxx": [
+        10,
+        20
+      ],
+      "yxxxxxxxxxxxxxxxxxx": [
+        12,
+        20
+      ],
+      "yxyxyxyxyxyxyxyxyxx": [
+        10,
+        20
+      ],
+      "yyyyyyyyyyyyyyyyyxx": [
+        7,
+        20
+      ]
+    },
+    "observed": -0.03129061204282435,
+    "interval": [
+      -0.15259215854152963,
+      0.09001093445588093
+    ],
+    "gain": -1.0,
+    "modeled": [
+      0.005165290128327955,
+      -0.005302331643696825
+    ]
+  },
+  "2015_03_30-GST_BB1_XYXY_8192_condensed.txt": {
+    "counts": {
+      "xxxxxxxxxxxxxxxxxxx": [
+        30,
+        50
+      ],
+      "xxxxxxxxxxxxxxxxxxy": [
+        24,
+        50
+      ],
+      "xxxyxyxyxyxyxyxyxyx": [
+        26,
+        50
+      ],
+      "xxyyyyyyyyyyyyyyyyx": [
+        30,
+        50
+      ],
+      "xxyyyyyyyyyyyyyyyyy": [
+        24,
+        50
+      ],
+      "xyxyxyxyxyxyxyxyxxx": [
+        24,
+        50
+      ],
+      "xyyyyyyyyyyyyyyyyxx": [
+        22,
+        50
+      ],
+      "yxxxxxxxxxxxxxxxxxx": [
+        28,
+        50
+      ],
+      "yxyxyxyxyxyxyxyxyxx": [
+        21,
+        50
+      ],
+      "yyyyyyyyyyyyyyyyyxx": [
+        23,
+        50
+      ]
+    },
+    "observed": -0.01003537760174923,
+    "interval": [
+      -0.08675321172909554,
+      0.06668245652559708
+    ],
+    "gain": -1.0,
+    "modeled": [
+      0.005165290128327955,
+      -0.005302331643696825
+    ]
+  }
+}
