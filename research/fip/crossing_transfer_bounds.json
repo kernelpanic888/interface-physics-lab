@@ -1,0 +1,149 @@
+{
+  "108": {
+    "mean_interval": [
+      -0.001205,
+      -0.001095
+    ],
+    "sd_upper": 0.001525,
+    "bounds": [
+      {
+        "command": -0.027,
+        "max_disagreeing": 0
+      },
+      {
+        "command": -0.021,
+        "max_disagreeing": 0
+      },
+      {
+        "command": -0.015,
+        "max_disagreeing": 0
+      },
+      {
+        "command": -0.009,
+        "max_disagreeing": 1
+      },
+      {
+        "command": -0.003,
+        "max_disagreeing": 20
+      },
+      {
+        "command": 0.003,
+        "max_disagreeing": 6
+      },
+      {
+        "command": 0.009,
+        "max_disagreeing": 1
+      },
+      {
+        "command": 0.015,
+        "max_disagreeing": 0
+      },
+      {
+        "command": 0.021,
+        "max_disagreeing": 0
+      },
+      {
+        "command": 0.027,
+        "max_disagreeing": 0
+      }
+    ]
+  },
+  "204": {
+    "mean_interval": [
+      -0.00099,
+      -0.00097
+    ],
+    "sd_upper": 0.0011,
+    "bounds": [
+      {
+        "command": -0.027,
+        "max_disagreeing": 0
+      },
+      {
+        "command": -0.021,
+        "max_disagreeing": 0
+      },
+      {
+        "command": -0.015,
+        "max_disagreeing": 0
+      },
+      {
+        "command": -0.009,
+        "max_disagreeing": 0
+      },
+      {
+        "command": -0.003,
+        "max_disagreeing": 11
+      },
+      {
+        "command": 0.003,
+        "max_disagreeing": 3
+      },
+      {
+        "command": 0.009,
+        "max_disagreeing": 0
+      },
+      {
+        "command": 0.015,
+        "max_disagreeing": 0
+      },
+      {
+        "command": 0.021,
+        "max_disagreeing": 0
+      },
+      {
+        "command": 0.027,
+        "max_disagreeing": 0
+      }
+    ]
+  },
+  "300": {
+    "mean_interval": [
+      -0.00113,
+      -0.00111
+    ],
+    "sd_upper": 0.00087,
+    "bounds": [
+      {
+        "command": -0.027,
+        "max_disagreeing": 0
+      },
+      {
+        "command": -0.021,
+        "max_disagreeing": 0
+      },
+      {
+        "command": -0.015,
+        "max_disagreeing": 0
+      },
+      {
+        "command": -0.009,
+        "max_disagreeing": 0
+      },
+      {
+        "command": -0.003,
+        "max_disagreeing": 8
+      },
+      {
+        "command": 0.003,
+        "max_disagreeing": 2
+      },
+      {
+        "command": 0.009,
+        "max_disagreeing": 0
+      },
+      {
+        "command": 0.015,
+        "max_disagreeing": 0
+      },
+      {
+        "command": 0.021,
+        "max_disagreeing": 0
+      },
+      {
+        "command": 0.027,
+        "max_disagreeing": 0
+      }
+    ]
+  }
+}
