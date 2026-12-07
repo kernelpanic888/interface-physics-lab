@@ -1,0 +1,3 @@
+# Does an orthogonal readout show a residual at the failed February lengths?
+
+Define h(w)=p(wY)−p(wYYY), with a nominal ±X sensitivity control G=[h(Y)−h(YYY)]/2. For each file fit h(X^n) on a constant and the two FIP-90 raw phasor components using complete short lengths 0–7 (at least four and rank three). Freeze the fit and compare observed minus predicted h at 128,256,512, retaining missing inputs. Report residual divided by G as a calibration-relative contrast, not physical tomography. Propagate count uncertainty by 10,000 independent Jeffreys draws per unique word reused across roles, seed 9101. Publish marginal intervals and all dates. This conditional diagnostic cannot guarantee readout stability; an interval containing zero is not evidence of exact planarity.
