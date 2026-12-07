@@ -1,0 +1,68 @@
+[
+  {
+    "shape": "rectangle",
+    "tau": 0.025,
+    "integral_correction": 0.03183098862656304,
+    "simulated_slopes": [
+      0.3818309886179926,
+      0.38183098861828074
+    ],
+    "start_separation": 0.375,
+    "effective_ratio": 1.2732395450625216
+  },
+  {
+    "shape": "rectangle",
+    "tau": 0.05,
+    "integral_correction": 0.06366197725312608,
+    "simulated_slopes": [
+      0.4136619772336651,
+      0.41366197723598574
+    ],
+    "start_separation": 0.39999999999999997,
+    "effective_ratio": 1.2732395450625216
+  },
+  {
+    "shape": "rectangle",
+    "tau": 0.1,
+    "integral_correction": 0.12732395450625217,
+    "simulated_slopes": [
+      0.47732395444878234,
+      0.47732395446733394
+    ],
+    "start_separation": 0.44999999999999996,
+    "effective_ratio": 1.2732395450625216
+  },
+  {
+    "shape": "gaussian",
+    "tau": 0.025,
+    "integral_correction": 0.02879519176549801,
+    "simulated_slopes": [
+      0.3787952165158599,
+      0.3787951979306544
+    ],
+    "start_separation": 0.375,
+    "effective_ratio": 1.1518076706199203
+  },
+  {
+    "shape": "gaussian",
+    "tau": 0.05,
+    "integral_correction": 0.05759038353099602,
+    "simulated_slopes": [
+      0.4075904330312857,
+      0.40759039586119994
+    ],
+    "start_separation": 0.39999999999999997,
+    "effective_ratio": 1.1518076706199203
+  },
+  {
+    "shape": "gaussian",
+    "tau": 0.1,
+    "integral_correction": 0.11518076706199204,
+    "simulated_slopes": [
+      0.4651808660590931,
+      0.46518079172152965
+    ],
+    "start_separation": 0.44999999999999996,
+    "effective_ratio": 1.1518076706199203
+  }
+]
