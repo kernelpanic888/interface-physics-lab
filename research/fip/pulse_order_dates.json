@@ -1,0 +1,3075 @@
+{
+  "anchor_file": "2014_04_17-compensatedTraining.txt",
+  "anchor": {
+    "n": 0,
+    "first": [
+      9,
+      1425
+    ],
+    "second": [
+      2749,
+      2850
+    ],
+    "delta": -0.9582456140350878,
+    "radius": 0.067867806828852,
+    "resolved": true
+  },
+  "files": {
+    "2014_12_02-GSTCompensatedDrift_randomized_condensed.txt": {
+      "tests": [
+        {
+          "n": 0,
+          "first": [
+            6,
+            280
+          ],
+          "second": [
+            278,
+            280
+          ],
+          "delta": -0.9714285714285714,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 2,
+          "first": [
+            278,
+            280
+          ],
+          "second": [
+            4,
+            280
+          ],
+          "delta": 0.9785714285714286,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 4,
+          "first": [
+            4,
+            280
+          ],
+          "second": [
+            274,
+            280
+          ],
+          "delta": -0.9642857142857143,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 6,
+          "first": [
+            274,
+            280
+          ],
+          "second": [
+            1,
+            280
+          ],
+          "delta": 0.975,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 8,
+          "first": [
+            1,
+            280
+          ],
+          "second": [
+            275,
+            280
+          ],
+          "delta": -0.9785714285714285,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 10,
+          "first": [
+            275,
+            280
+          ],
+          "second": [
+            1,
+            280
+          ],
+          "delta": 0.9785714285714285,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 12,
+          "first": [
+            1,
+            280
+          ],
+          "second": [
+            277,
+            280
+          ],
+          "delta": -0.9857142857142858,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 14,
+          "first": [
+            277,
+            280
+          ],
+          "second": [
+            4,
+            280
+          ],
+          "delta": 0.9750000000000001,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 16,
+          "first": [
+            4,
+            280
+          ],
+          "second": [
+            276,
+            280
+          ],
+          "delta": -0.9714285714285715,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 18,
+          "first": [
+            276,
+            280
+          ],
+          "second": [
+            0,
+            280
+          ],
+          "delta": 0.9857142857142858,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 20,
+          "first": [
+            0,
+            280
+          ],
+          "second": [
+            273,
+            280
+          ],
+          "delta": -0.975,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 32,
+          "first": [
+            3,
+            280
+          ],
+          "second": [
+            275,
+            280
+          ],
+          "delta": -0.9714285714285714,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 34,
+          "first": [
+            275,
+            280
+          ],
+          "second": [
+            5,
+            280
+          ],
+          "delta": 0.9642857142857142,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 36,
+          "first": [
+            5,
+            280
+          ],
+          "second": [
+            270,
+            280
+          ],
+          "delta": -0.9464285714285714,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 64,
+          "first": [
+            5,
+            280
+          ],
+          "second": [
+            274,
+            280
+          ],
+          "delta": -0.9607142857142856,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 66,
+          "first": [
+            274,
+            280
+          ],
+          "second": [
+            11,
+            280
+          ],
+          "delta": 0.9392857142857143,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 68,
+          "first": [
+            11,
+            280
+          ],
+          "second": [
+            275,
+            280
+          ],
+          "delta": -0.9428571428571428,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 128,
+          "first": [
+            10,
+            280
+          ],
+          "second": [
+            266,
+            280
+          ],
+          "delta": -0.9142857142857143,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 130,
+          "first": [
+            266,
+            280
+          ],
+          "second": [
+            11,
+            280
+          ],
+          "delta": 0.9107142857142857,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 132,
+          "first": [
+            11,
+            280
+          ],
+          "second": [
+            262,
+            280
+          ],
+          "delta": -0.8964285714285715,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 256,
+          "first": [
+            30,
+            280
+          ],
+          "second": [
+            233,
+            280
+          ],
+          "delta": -0.7250000000000001,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 258,
+          "first": [
+            233,
+            280
+          ],
+          "second": [
+            37,
+            280
+          ],
+          "delta": 0.7000000000000001,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 260,
+          "first": [
+            37,
+            280
+          ],
+          "second": [
+            246,
+            280
+          ],
+          "delta": -0.7464285714285714,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 512,
+          "first": [
+            112,
+            280
+          ],
+          "second": [
+            163,
+            280
+          ],
+          "delta": -0.18214285714285716,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 514,
+          "first": [
+            163,
+            280
+          ],
+          "second": [
+            105,
+            280
+          ],
+          "delta": 0.20714285714285718,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 516,
+          "first": [
+            105,
+            280
+          ],
+          "second": [
+            179,
+            280
+          ],
+          "delta": -0.26428571428571423,
+          "radius": 0.17679158923858124,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        }
+      ],
+      "available_lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518
+      ]
+    },
+    "2015_02_09-GSTCompensatedDrift_condensed.txt": {
+      "tests": [
+        {
+          "n": 0,
+          "first": [
+            2,
+            300
+          ],
+          "second": [
+            295,
+            300
+          ],
+          "delta": -0.9766666666666666,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 2,
+          "first": [
+            295,
+            300
+          ],
+          "second": [
+            1,
+            300
+          ],
+          "delta": 0.98,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 4,
+          "first": [
+            1,
+            300
+          ],
+          "second": [
+            290,
+            300
+          ],
+          "delta": -0.9633333333333334,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 6,
+          "first": [
+            290,
+            300
+          ],
+          "second": [
+            3,
+            300
+          ],
+          "delta": 0.9566666666666667,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 8,
+          "first": [
+            3,
+            300
+          ],
+          "second": [
+            295,
+            300
+          ],
+          "delta": -0.9733333333333333,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 10,
+          "first": [
+            295,
+            300
+          ],
+          "second": [
+            1,
+            300
+          ],
+          "delta": 0.98,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 12,
+          "first": [
+            1,
+            300
+          ],
+          "second": [
+            297,
+            300
+          ],
+          "delta": -0.9866666666666667,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 14,
+          "first": [
+            297,
+            300
+          ],
+          "second": [
+            3,
+            300
+          ],
+          "delta": 0.98,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 16,
+          "first": [
+            3,
+            300
+          ],
+          "second": [
+            291,
+            300
+          ],
+          "delta": -0.96,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 18,
+          "first": [
+            291,
+            300
+          ],
+          "second": [
+            5,
+            300
+          ],
+          "delta": 0.9533333333333333,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 20,
+          "first": [
+            5,
+            300
+          ],
+          "second": [
+            294,
+            300
+          ],
+          "delta": -0.9633333333333333,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 32,
+          "first": [
+            4,
+            300
+          ],
+          "second": [
+            286,
+            300
+          ],
+          "delta": -0.9400000000000001,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 34,
+          "first": [
+            286,
+            300
+          ],
+          "second": [
+            3,
+            300
+          ],
+          "delta": 0.9433333333333334,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 36,
+          "first": [
+            3,
+            300
+          ],
+          "second": [
+            292,
+            300
+          ],
+          "delta": -0.9633333333333334,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 64,
+          "first": [
+            7,
+            300
+          ],
+          "second": [
+            292,
+            300
+          ],
+          "delta": -0.9500000000000001,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 66,
+          "first": [
+            292,
+            300
+          ],
+          "second": [
+            10,
+            300
+          ],
+          "delta": 0.9400000000000001,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 68,
+          "first": [
+            10,
+            300
+          ],
+          "second": [
+            280,
+            300
+          ],
+          "delta": -0.9,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 128,
+          "first": [
+            26,
+            300
+          ],
+          "second": [
+            276,
+            300
+          ],
+          "delta": -0.8333333333333334,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 130,
+          "first": [
+            276,
+            300
+          ],
+          "second": [
+            19,
+            300
+          ],
+          "delta": 0.8566666666666667,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 132,
+          "first": [
+            19,
+            300
+          ],
+          "second": [
+            279,
+            300
+          ],
+          "delta": -0.8666666666666667,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 256,
+          "first": [
+            90,
+            300
+          ],
+          "second": [
+            218,
+            300
+          ],
+          "delta": -0.4266666666666667,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 258,
+          "first": [
+            218,
+            300
+          ],
+          "second": [
+            90,
+            300
+          ],
+          "delta": 0.4266666666666667,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 260,
+          "first": [
+            90,
+            300
+          ],
+          "second": [
+            205,
+            300
+          ],
+          "delta": -0.38333333333333336,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 512,
+          "first": [
+            219,
+            300
+          ],
+          "second": [
+            74,
+            300
+          ],
+          "delta": 0.4833333333333333,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": false,
+          "constant_correct": false
+        },
+        {
+          "n": 514,
+          "first": [
+            74,
+            300
+          ],
+          "second": [
+            212,
+            300
+          ],
+          "delta": -0.45999999999999996,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": 1,
+          "correct": false,
+          "constant_correct": true
+        },
+        {
+          "n": 516,
+          "first": [
+            212,
+            300
+          ],
+          "second": [
+            70,
+            300
+          ],
+          "delta": 0.47333333333333333,
+          "radius": 0.1707969016809234,
+          "resolved": true,
+          "predicted": -1,
+          "correct": false,
+          "constant_correct": false
+        }
+      ],
+      "available_lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518
+      ]
+    },
+    "2015_03_02-GST_condensed.txt": {
+      "tests": [
+        {
+          "n": 0,
+          "first": [
+            0,
+            140
+          ],
+          "second": [
+            139,
+            140
+          ],
+          "delta": -0.9928571428571429,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 2,
+          "first": [
+            139,
+            140
+          ],
+          "second": [
+            0,
+            140
+          ],
+          "delta": 0.9928571428571429,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 4,
+          "first": [
+            0,
+            140
+          ],
+          "second": [
+            137,
+            140
+          ],
+          "delta": -0.9785714285714285,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 6,
+          "first": [
+            137,
+            140
+          ],
+          "second": [
+            0,
+            140
+          ],
+          "delta": 0.9785714285714285,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 8,
+          "first": [
+            0,
+            140
+          ],
+          "second": [
+            138,
+            140
+          ],
+          "delta": -0.9857142857142858,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 10,
+          "first": [
+            138,
+            140
+          ],
+          "second": [
+            2,
+            140
+          ],
+          "delta": 0.9714285714285715,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 12,
+          "first": [
+            2,
+            140
+          ],
+          "second": [
+            137,
+            140
+          ],
+          "delta": -0.9642857142857143,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 14,
+          "first": [
+            137,
+            140
+          ],
+          "second": [
+            0,
+            140
+          ],
+          "delta": 0.9785714285714285,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 16,
+          "first": [
+            0,
+            140
+          ],
+          "second": [
+            139,
+            140
+          ],
+          "delta": -0.9928571428571429,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 18,
+          "first": [
+            139,
+            140
+          ],
+          "second": [
+            1,
+            140
+          ],
+          "delta": 0.9857142857142858,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 20,
+          "first": [
+            1,
+            140
+          ],
+          "second": [
+            139,
+            140
+          ],
+          "delta": -0.9857142857142858,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 32,
+          "first": [
+            1,
+            140
+          ],
+          "second": [
+            139,
+            140
+          ],
+          "delta": -0.9857142857142858,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 34,
+          "first": [
+            139,
+            140
+          ],
+          "second": [
+            1,
+            140
+          ],
+          "delta": 0.9857142857142858,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 36,
+          "first": [
+            1,
+            140
+          ],
+          "second": [
+            138,
+            140
+          ],
+          "delta": -0.9785714285714286,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 64,
+          "first": [
+            1,
+            140
+          ],
+          "second": [
+            135,
+            140
+          ],
+          "delta": -0.9571428571428572,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 66,
+          "first": [
+            135,
+            140
+          ],
+          "second": [
+            1,
+            140
+          ],
+          "delta": 0.9571428571428572,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 68,
+          "first": [
+            1,
+            140
+          ],
+          "second": [
+            139,
+            140
+          ],
+          "delta": -0.9857142857142858,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 128,
+          "first": [
+            0,
+            140
+          ],
+          "second": [
+            139,
+            140
+          ],
+          "delta": -0.9928571428571429,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 130,
+          "first": [
+            139,
+            140
+          ],
+          "second": [
+            2,
+            140
+          ],
+          "delta": 0.9785714285714286,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 132,
+          "first": [
+            2,
+            140
+          ],
+          "second": [
+            139,
+            140
+          ],
+          "delta": -0.9785714285714286,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 256,
+          "first": [
+            3,
+            140
+          ],
+          "second": [
+            139,
+            140
+          ],
+          "delta": -0.9714285714285714,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 258,
+          "first": [
+            139,
+            140
+          ],
+          "second": [
+            1,
+            140
+          ],
+          "delta": 0.9857142857142858,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 260,
+          "first": [
+            1,
+            140
+          ],
+          "second": [
+            137,
+            140
+          ],
+          "delta": -0.9714285714285714,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 512,
+          "first": [
+            3,
+            140
+          ],
+          "second": [
+            135,
+            140
+          ],
+          "delta": -0.9428571428571428,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 514,
+          "first": [
+            135,
+            140
+          ],
+          "second": [
+            4,
+            140
+          ],
+          "delta": 0.9357142857142857,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 516,
+          "first": [
+            4,
+            140
+          ],
+          "second": [
+            137,
+            140
+          ],
+          "delta": -0.95,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 1024,
+          "first": [
+            5,
+            140
+          ],
+          "second": [
+            135,
+            140
+          ],
+          "delta": -0.9285714285714286,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 1026,
+          "first": [
+            135,
+            140
+          ],
+          "second": [
+            7,
+            140
+          ],
+          "delta": 0.9142857142857143,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 1028,
+          "first": [
+            7,
+            140
+          ],
+          "second": [
+            134,
+            140
+          ],
+          "delta": -0.9071428571428571,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 2048,
+          "first": [
+            16,
+            140
+          ],
+          "second": [
+            121,
+            140
+          ],
+          "delta": -0.75,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 2050,
+          "first": [
+            121,
+            140
+          ],
+          "second": [
+            11,
+            140
+          ],
+          "delta": 0.7857142857142858,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 2052,
+          "first": [
+            11,
+            140
+          ],
+          "second": [
+            115,
+            140
+          ],
+          "delta": -0.7428571428571429,
+          "radius": 0.25002106321469486,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        }
+      ],
+      "available_lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        2048,
+        2049,
+        2050,
+        2051,
+        2052,
+        2053,
+        2054
+      ]
+    },
+    "2015_03_19-GSTBest_condensed.txt": {
+      "tests": [
+        {
+          "n": 0,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 2,
+          "first": [
+            20,
+            20
+          ],
+          "second": [
+            0,
+            20
+          ],
+          "delta": 1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 4,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 6,
+          "first": [
+            20,
+            20
+          ],
+          "second": [
+            0,
+            20
+          ],
+          "delta": 1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 8,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 10,
+          "first": [
+            20,
+            20
+          ],
+          "second": [
+            0,
+            20
+          ],
+          "delta": 1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 12,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 14,
+          "first": [
+            20,
+            20
+          ],
+          "second": [
+            0,
+            20
+          ],
+          "delta": 1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 16,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            19,
+            20
+          ],
+          "delta": -0.95,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 18,
+          "first": [
+            19,
+            20
+          ],
+          "second": [
+            0,
+            20
+          ],
+          "delta": 0.95,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 20,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 32,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 34,
+          "first": [
+            20,
+            20
+          ],
+          "second": [
+            0,
+            20
+          ],
+          "delta": 1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 36,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 64,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            19,
+            20
+          ],
+          "delta": -0.95,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 66,
+          "first": [
+            19,
+            20
+          ],
+          "second": [
+            0,
+            20
+          ],
+          "delta": 0.95,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 68,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 128,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 130,
+          "first": [
+            20,
+            20
+          ],
+          "second": [
+            0,
+            20
+          ],
+          "delta": 1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 132,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 256,
+          "first": [
+            1,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -0.95,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 258,
+          "first": [
+            20,
+            20
+          ],
+          "second": [
+            1,
+            20
+          ],
+          "delta": 0.95,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 260,
+          "first": [
+            1,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -0.95,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 512,
+          "first": [
+            1,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -0.95,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 514,
+          "first": [
+            20,
+            20
+          ],
+          "second": [
+            0,
+            20
+          ],
+          "delta": 1.0,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 516,
+          "first": [
+            0,
+            20
+          ],
+          "second": [
+            19,
+            20
+          ],
+          "delta": -0.95,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 1024,
+          "first": [
+            1,
+            20
+          ],
+          "second": [
+            17,
+            20
+          ],
+          "delta": -0.7999999999999999,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 1026,
+          "first": [
+            17,
+            20
+          ],
+          "second": [
+            1,
+            20
+          ],
+          "delta": 0.7999999999999999,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 1028,
+          "first": [
+            1,
+            20
+          ],
+          "second": [
+            18,
+            20
+          ],
+          "delta": -0.85,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 2048,
+          "first": [
+            4,
+            20
+          ],
+          "second": [
+            20,
+            20
+          ],
+          "delta": -0.8,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 2050,
+          "first": [
+            20,
+            20
+          ],
+          "second": [
+            1,
+            20
+          ],
+          "delta": 0.95,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 2052,
+          "first": [
+            1,
+            20
+          ],
+          "second": [
+            16,
+            20
+          ],
+          "delta": -0.75,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 4096,
+          "first": [
+            5,
+            20
+          ],
+          "second": [
+            18,
+            20
+          ],
+          "delta": -0.65,
+          "radius": 0.6614935557940419,
+          "resolved": false,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 4098,
+          "first": [
+            18,
+            20
+          ],
+          "second": [
+            2,
+            20
+          ],
+          "delta": 0.8,
+          "radius": 0.6614935557940419,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 4100,
+          "first": [
+            2,
+            20
+          ],
+          "second": [
+            14,
+            20
+          ],
+          "delta": -0.6,
+          "radius": 0.6614935557940419,
+          "resolved": false,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        }
+      ],
+      "available_lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        2048,
+        2049,
+        2050,
+        2051,
+        2052,
+        2053,
+        2054,
+        4096,
+        4097,
+        4098,
+        4099,
+        4100,
+        4101,
+        4102
+      ]
+    },
+    "2015_03_30-GST_BB1_XYXY_8192_condensed.txt": {
+      "tests": [
+        {
+          "n": 0,
+          "first": [
+            0,
+            50
+          ],
+          "second": [
+            50,
+            50
+          ],
+          "delta": -1.0,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 2,
+          "first": [
+            50,
+            50
+          ],
+          "second": [
+            0,
+            50
+          ],
+          "delta": 1.0,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 4,
+          "first": [
+            0,
+            50
+          ],
+          "second": [
+            50,
+            50
+          ],
+          "delta": -1.0,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 6,
+          "first": [
+            50,
+            50
+          ],
+          "second": [
+            0,
+            50
+          ],
+          "delta": 1.0,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 8,
+          "first": [
+            0,
+            50
+          ],
+          "second": [
+            50,
+            50
+          ],
+          "delta": -1.0,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 10,
+          "first": [
+            50,
+            50
+          ],
+          "second": [
+            0,
+            50
+          ],
+          "delta": 1.0,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 12,
+          "first": [
+            0,
+            50
+          ],
+          "second": [
+            48,
+            50
+          ],
+          "delta": -0.96,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 14,
+          "first": [
+            48,
+            50
+          ],
+          "second": [
+            1,
+            50
+          ],
+          "delta": 0.94,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 16,
+          "first": [
+            1,
+            50
+          ],
+          "second": [
+            49,
+            50
+          ],
+          "delta": -0.96,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 18,
+          "first": [
+            49,
+            50
+          ],
+          "second": [
+            0,
+            50
+          ],
+          "delta": 0.98,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 20,
+          "first": [
+            0,
+            50
+          ],
+          "second": [
+            48,
+            50
+          ],
+          "delta": -0.96,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 32,
+          "first": [
+            0,
+            50
+          ],
+          "second": [
+            50,
+            50
+          ],
+          "delta": -1.0,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 34,
+          "first": [
+            50,
+            50
+          ],
+          "second": [
+            1,
+            50
+          ],
+          "delta": 0.98,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 36,
+          "first": [
+            1,
+            50
+          ],
+          "second": [
+            50,
+            50
+          ],
+          "delta": -0.98,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 64,
+          "first": [
+            0,
+            50
+          ],
+          "second": [
+            49,
+            50
+          ],
+          "delta": -0.98,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 66,
+          "first": [
+            49,
+            50
+          ],
+          "second": [
+            1,
+            50
+          ],
+          "delta": 0.96,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 68,
+          "first": [
+            1,
+            50
+          ],
+          "second": [
+            48,
+            50
+          ],
+          "delta": -0.94,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 128,
+          "first": [
+            0,
+            50
+          ],
+          "second": [
+            50,
+            50
+          ],
+          "delta": -1.0,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 130,
+          "first": [
+            50,
+            50
+          ],
+          "second": [
+            0,
+            50
+          ],
+          "delta": 1.0,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 132,
+          "first": [
+            0,
+            50
+          ],
+          "second": [
+            49,
+            50
+          ],
+          "delta": -0.98,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 256,
+          "first": [
+            1,
+            50
+          ],
+          "second": [
+            49,
+            50
+          ],
+          "delta": -0.96,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 258,
+          "first": [
+            49,
+            50
+          ],
+          "second": [
+            0,
+            50
+          ],
+          "delta": 0.98,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 260,
+          "first": [
+            0,
+            50
+          ],
+          "second": [
+            50,
+            50
+          ],
+          "delta": -1.0,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 512,
+          "first": [
+            1,
+            50
+          ],
+          "second": [
+            46,
+            50
+          ],
+          "delta": -0.9,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 514,
+          "first": [
+            46,
+            50
+          ],
+          "second": [
+            0,
+            50
+          ],
+          "delta": 0.92,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 516,
+          "first": [
+            0,
+            50
+          ],
+          "second": [
+            50,
+            50
+          ],
+          "delta": -1.0,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 1024,
+          "first": [
+            0,
+            50
+          ],
+          "second": [
+            47,
+            50
+          ],
+          "delta": -0.94,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 1026,
+          "first": [
+            47,
+            50
+          ],
+          "second": [
+            3,
+            50
+          ],
+          "delta": 0.8799999999999999,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 1028,
+          "first": [
+            3,
+            50
+          ],
+          "second": [
+            50,
+            50
+          ],
+          "delta": -0.94,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 2048,
+          "first": [
+            7,
+            50
+          ],
+          "second": [
+            44,
+            50
+          ],
+          "delta": -0.74,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 2050,
+          "first": [
+            44,
+            50
+          ],
+          "second": [
+            2,
+            50
+          ],
+          "delta": 0.84,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 2052,
+          "first": [
+            2,
+            50
+          ],
+          "second": [
+            45,
+            50
+          ],
+          "delta": -0.86,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 4096,
+          "first": [
+            12,
+            50
+          ],
+          "second": [
+            37,
+            50
+          ],
+          "delta": -0.5,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 4098,
+          "first": [
+            37,
+            50
+          ],
+          "second": [
+            9,
+            50
+          ],
+          "delta": 0.56,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 4100,
+          "first": [
+            9,
+            50
+          ],
+          "second": [
+            42,
+            50
+          ],
+          "delta": -0.6599999999999999,
+          "radius": 0.41836525876656877,
+          "resolved": true,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        },
+        {
+          "n": 8192,
+          "first": [
+            21,
+            50
+          ],
+          "second": [
+            21,
+            50
+          ],
+          "delta": 0.0,
+          "radius": 0.41836525876656877,
+          "resolved": false,
+          "predicted": -1,
+          "correct": false,
+          "constant_correct": false
+        },
+        {
+          "n": 8194,
+          "first": [
+            21,
+            50
+          ],
+          "second": [
+            13,
+            50
+          ],
+          "delta": 0.15999999999999998,
+          "radius": 0.41836525876656877,
+          "resolved": false,
+          "predicted": 1,
+          "correct": true,
+          "constant_correct": false
+        },
+        {
+          "n": 8196,
+          "first": [
+            13,
+            50
+          ],
+          "second": [
+            31,
+            50
+          ],
+          "delta": -0.36,
+          "radius": 0.41836525876656877,
+          "resolved": false,
+          "predicted": -1,
+          "correct": true,
+          "constant_correct": true
+        }
+      ],
+      "available_lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        2048,
+        2049,
+        2050,
+        2051,
+        2052,
+        2053,
+        2054,
+        4096,
+        4097,
+        4098,
+        4099,
+        4100,
+        4101,
+        4102,
+        8192,
+        8193,
+        8194,
+        8195,
+        8196,
+        8197,
+        8198
+      ]
+    }
+  },
+  "summary": {
+    "total": 157,
+    "correct": 153,
+    "constant_correct": 96,
+    "resolved": 152,
+    "resolved_wrong": 3,
+    "equal_file_correct": 0.97165991902834,
+    "equal_file_constant_correct": 0.6102284557547716
+  }
+}
