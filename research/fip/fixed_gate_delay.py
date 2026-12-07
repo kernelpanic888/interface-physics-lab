@@ -8,7 +8,7 @@ import numpy as np
 from shared_delay import fit, predict
 
 
-def run(directory):
+def run(directory, fixed_time=.05):
     root=Path(__file__).parent
     prior=json.loads((root/'bias_transfer.json').read_text())
     diag=json.loads((root/'bias_transfer_diagnostic.json').read_text())
@@ -25,7 +25,7 @@ def run(directory):
     for i,(row,previous) in enumerate(zip(prior,old)):
         x,t,y=[np.concatenate([scan[j] for k,scan in enumerate(scans) if k!=i]) for j in range(3)]
         tx,ty=[np.array([p[k] for p in row['points']]) for k in ['x','observed']]
-        p,n=fit(x,t,y,False,fixed_time=.05)
+        p,n=fit(x,t,y,False,fixed_time=fixed_time)
         v=predict(p,tx,row['delay'])
         result.append(dict(delay=row['delay'],params=p.tolist(),successful_starts=n,
                            fixed_mae=float(np.mean(abs(v-ty))), predictions=v.tolist(),
