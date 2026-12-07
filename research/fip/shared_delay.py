@@ -14,13 +14,15 @@ def predict(p,x,t):
     return b+a*np.exp(-decay*t)*np.cos((k*t+k0)*x+w*t+phi)
 
 
-def fit(x,t,y,free):
+def fit(x,t,y,free,fixed_time=0.):
     lower=np.array([0,0,0,0,-2,-20,-np.pi])
     upper=np.array([1,1,10,15,2,20,np.pi])
     active=np.array([0,1,2,3,4,5,6] if free else [0,1,2,3,5,6])
     def expand(p):
         result=np.zeros(7)
         result[active]=p
+        if not free:
+            result[4]=result[3]*fixed_time
         return result
     candidates=[]
     for k,k0,w,phi in itertools.product([4.,7.,10.],[-.5,.5] if free else [0.],[-6.,0.,6.],[-1.,1.]):
