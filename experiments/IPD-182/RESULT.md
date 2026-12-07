@@ -1,0 +1,9 @@
+# IPD-182 — Frequency signature favors column 1 but fails the frozen identification criterion
+
+The paper arXiv:1203.6508 describes a central oscillator N1 at 3333 Hz, and leaves at approximately 2240 +/- 200 Hz. The expected ratio is about 1.49. We froze a generous accepted interval 1.2–1.9 and required a unique highest frequency channel consistently under FFT and mean-level upward crossings, in all six weak-endpoint records and two windows. This uses a source-derived physical signature rather than the recognition score, although the previous D results are already known.
+
+24 metric/window/record comparisons were completed on the pinned R55 archive. Column 1 ranks highest in all 12 crossing measurements and 11/12 dominant-frequency measurements (column 5 wins one). Crossing ratios are about 1.135–1.198. FFT ratios are about 1.005–1.017. None reaches the frozen lower bound 1.2. The criterion returns no candidate. There is indirect directional support for column 1 but the quantitative source signature is not recovered. This can be affected by finite coupling at the endpoints, the observed voltage component, the spectral-versus-geometric phase frequency convention, or differences in circuit calibration. It cannot independently certify the wiring.
+
+The prior conditional IPD-181 result (zero strict troughs for column 1, five for column 4) is unchanged; no selection by recognition scores. The next step is to apply the same source-frequency audit across the other resistance conditions, especially those for which source-specific weak phases are archived. A source mapping or explicit author-provided channel table is still required for a definitive graph-level replication.
+
+Reproduce with scripts/check_ipd182.py <R_55.zip>. All frequency vectors, ratios and ranks are in results/IPD-182-hub-frequency/frequency.json. [Original experiment](https://doi.org/10.1103/PhysRevLett.108.168702) · [Dataset](https://doi.org/10.5281/zenodo.14146078).
