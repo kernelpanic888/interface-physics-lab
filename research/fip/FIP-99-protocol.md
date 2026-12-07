@@ -1,0 +1,3 @@
+# Reverse the order of paired half turns
+
+Compare X(XXYY)^kY and X(YYXX)^kY for k=1,2,4,8 with nominal +Z preparation and +Z outcome, common quarter-turn error ε, equatorial Y-axis angle π/2+δ. Primary k=8 and target |δ|=0.3°. Derive expected branch difference for ε=0, compute Jacobian at the origin alongside a single-X readout, and evaluate exact Bloch predictions at ε=−1°,0°,1°. Report design-only sample sizes for a prespecified two-sided test of zero branch difference (α=.05, power at least .8 via independent-shot Hoeffding bounds), with common readout contrast 1 and 0.8. Audit exact words in all six FIP-37 archives; report outcomes where both branches exist. Identify a nuisance that can mimic the contrast. No unrecorded sequence counts as a hardware result.
