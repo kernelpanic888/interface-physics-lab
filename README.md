@@ -7,6 +7,12 @@ TMI · Experimental Interface Physics Laboratory
 
 **Public research repository. IPD-08 audited; IPD-09 completed with model-dependent results; IPD-10 diagnostic controls completed. See current state below.**
 
+## Research status · Paused pending new experimental data
+
+We have reached the limits of the available experimental data. We significantly improved our ability to predict the response of a physical system. However, several competing models explain the observed effect almost equally well.
+
+Further progress requires a new controlled experiment designed to distinguish those models. We are open to collaboration with experimental research groups and will resume the investigation when new data become available.
+
 ## IPD-01 — Interface Detection Benchmark
 Can deviations from autonomous dynamics detect experimentally controlled coupling?
 
