@@ -1,3 +1,5 @@
 # Does an independent cosine level repair the pair-period calibration?
 
 Retain FIP-95 files, search interval, nuisance model and evaluation words. Audit (XY)^3 in every archive. Compare the unanchored k=4,8,16,32 fit with adding k=0, adding k=3 if present, and adding both if present. No substitution of another positive length. Primary comparison is zero-anchored vs orthogonal and vs unanchored on the same long words. Report weighted design rank at 120°, all minima, and per-date error including alternating and other words. The empty circuit also sets the readout endpoint in every forecasting model. No claim of independent replication from reusing these known targets.
+
+Exploratory April-only extension after inspecting coverage and the primary five-file results: April contains k=3 and 193 long mixed words, but none of k=4,8,16,32 or the required FIP-92 calibration. Evaluate separately, using nominal 90° constituent pulses and its actual intermediate k=5,9,17,33. Compare adding zero, three and both. This base already includes k divisible by three. Do not pool this comparison with the primary test.
