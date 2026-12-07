@@ -17,4 +17,4 @@ The joint features are observational indicators, not a parameter-only physical p
 
 Next: test whether graph characteristics and nominal input settings alone predict D on held-out original configurations, and a distinct reduced dynamical model can forecast phase/conditioning before observing signals. No calibration of physical effective gain or independent channel wiring has been established.
 
-Reproduce scripts/check_ipd185.py <outputs directory>, using pinned source ZIPs and original records. All 1,485 feature records, input hashes, 260 fold predictions (including all six hub assumptions) are retained in results/IPD-185-predictive-state.
+Reproduce scripts/check_ipd185.py <outputs directory>, using pinned source ZIPs and original records. All 1,485 feature records, input hashes, 200 fold predictions (including all six hub assumptions) are retained in results/IPD-185-predictive-state.
