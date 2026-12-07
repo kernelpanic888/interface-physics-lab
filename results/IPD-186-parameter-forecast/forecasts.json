@@ -1,0 +1,1629 @@
+{
+  "graph_features": {
+    "R1": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.06241496598639456,
+      0.054545162783393664,
+      2.891610716553721
+    ],
+    "R2": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.011904761904761904,
+      0.04201058389461042,
+      2.9485281576338824
+    ],
+    "R3": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.07840136054421767,
+      0.03151624748178516,
+      2.86733242926894
+    ],
+    "R4": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.11241496598639455,
+      0.039860766604414836,
+      2.9351242638345183
+    ],
+    "R5": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.06700680272108844,
+      0.03753249788796366,
+      2.8189848640153077
+    ],
+    "R6": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.11071428571428572,
+      0.050742589857729066,
+      2.9937323261734394
+    ],
+    "R7": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.029081632653061223,
+      0.018528803787254793,
+      2.923066672407771
+    ],
+    "R8": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.049999999999999996,
+      0.03074062851455686,
+      2.9741308505182427
+    ],
+    "R9": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.08027210884353742,
+      0.026789787500298035,
+      2.817364334821036
+    ],
+    "R10": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.05272108843537415,
+      0.02439933902877865,
+      2.871132900856907
+    ],
+    "R11": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.1403061224489796,
+      0.044140165712474665,
+      2.802949540270371
+    ],
+    "R12": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.05408163265306122,
+      0.025808700675893442,
+      2.9850742170728033
+    ],
+    "R13": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.01717687074829932,
+      0.022170220943029464,
+      2.96502695299909
+    ],
+    "R14": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.10051020408163265,
+      0.0317751544008022,
+      2.9176483152862107
+    ],
+    "R15": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.05340136054421769,
+      0.04213010925365032,
+      2.873912787364525
+    ],
+    "R16": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.13962585034013605,
+      0.020110830039047175,
+      2.914973381242286
+    ],
+    "R17": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.12074829931972787,
+      0.0207971932934871,
+      3.0192608568133266
+    ],
+    "R18": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.1598639455782313,
+      0.017852628992179258,
+      2.924736657322931
+    ],
+    "R19": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.1193877551020408,
+      0.024549200632034345,
+      2.938053931112838
+    ],
+    "R20": [
+      3.0,
+      1.7320508075688772,
+      0.25,
+      0.033673469387755096,
+      0.026661582669951514,
+      2.901462067517759
+    ]
+  },
+  "inputs": {
+    "results/IPD-185-predictive-state/features.json": "5164b8a47c347aba7c89a60e7cd8e44176c2af557d16d63b0aee4555bc0cb013",
+    "results/IPD-142-full-feedback/R1-adjacency.txt": "0a46027480ddc35b14d9459e1142032b3b5e12c0fd159a9fb5db7c70ec5d5257",
+    "results/IPD-142-full-feedback/R2-adjacency.txt": "b7e6cb7b9745257434493a0962728168dc013d79b3fabadd8e90bfafd1f0aa3f",
+    "results/IPD-142-full-feedback/R3-adjacency.txt": "70c6e67562a410fa1b1028eadb1b8bba94200b6f2e2c384fab96d5525f506999",
+    "results/IPD-142-full-feedback/R4-adjacency.txt": "c7da614b6181209b257920000f5743ac1ec627bf14fd677798584c152bd9883b",
+    "results/IPD-142-full-feedback/R5-adjacency.txt": "3f9650c7751f489e8a64e2d70978ed7279e42f7683a529b43def5682fa13f5ef",
+    "results/IPD-142-full-feedback/R6-adjacency.txt": "fd684ee85b0748ad9394dca64763f30b2ee3243980c9b3d43eab728977dc890d",
+    "results/IPD-142-full-feedback/R7-adjacency.txt": "462fcd70ca191fcd9bea713276d34194acd185f4aa3e5f9b31b6eabf345d277e",
+    "results/IPD-142-full-feedback/R8-adjacency.txt": "bca39338073e11abb7a3d65b3432fc4b42d85dcbb155acbabdcb99b3239f4d06",
+    "results/IPD-142-full-feedback/R9-adjacency.txt": "98fde25bc5344e1217559898094d4c1d8a4bd491ab250835f13d209126f96328",
+    "results/IPD-142-full-feedback/R10-adjacency.txt": "fea333d00b75195e3623a880b551c013af808227b0e9665ad3bc459fea1bc15f",
+    "results/IPD-142-full-feedback/R11-adjacency.txt": "55e9ab703ce5b1fc3fe1a173e380c06fa339d6c3e814a6231db672c37e629857",
+    "results/IPD-142-full-feedback/R12-adjacency.txt": "5e86ea8ca7c8814f29fa70fc3d85bcdb08320d1950ceaf01e435d2f232966498",
+    "results/IPD-142-full-feedback/R13-adjacency.txt": "7f5327d5c5fa946c792d2dc77c1435d53e4017683af646b2568be917e5399598",
+    "results/IPD-142-full-feedback/R14-adjacency.txt": "c6086ef9888473515df70cec692cba4937b26e691b3db41dfac7c84829b388fa",
+    "results/IPD-142-full-feedback/R15-adjacency.txt": "265b0bcde9d0a212eb04e1a73c18a50879744ca16aff1c26cb94cbaabfa80f8e",
+    "results/IPD-142-full-feedback/R16-adjacency.txt": "d6fedb15eac4ed277489db8a3bd633e4422da319e25121cbceefd29fa3f6f2b6",
+    "results/IPD-142-full-feedback/R17-adjacency.txt": "a308b146183a08f25a9f6168435183e272d4093d0a7de6f7bf836b8d8dfeaec6",
+    "results/IPD-142-full-feedback/R18-adjacency.txt": "ee5af71db9a3e9857655fc29a65172e16c7db36a4d7d297ec8d9f4212c67340d",
+    "results/IPD-142-full-feedback/R19-adjacency.txt": "9201b393d4ea92cb12b6f7942e13c216266d12cfdc1fd80d44776650a0760099",
+    "results/IPD-142-full-feedback/R20-adjacency.txt": "8a8010d5dffe1b310a75c32dbf29b76d9b3e42fe722ff1ecd34a6b6215515453"
+  },
+  "folds": [
+    {
+      "network": "R1",
+      "mae": {
+        "global": 0.05171721466364326,
+        "setting_mean": 0.0366752695230139,
+        "additive": 0.03168002148822111,
+        "interaction": 0.031782529357947585
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7623299319727892,
+          "global": 0.7103945379321319,
+          "setting_mean": 0.7507142111230457,
+          "additive": 0.7358257391996736,
+          "interaction": 0.7512211918814632
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.6764455782312926,
+          "global": 0.7103945379321319,
+          "setting_mean": 0.7507142111230457,
+          "additive": 0.7358257391996736,
+          "interaction": 0.7512211918814632
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.6377551020408162,
+          "global": 0.7103945379321319,
+          "setting_mean": 0.6130243764172336,
+          "additive": 0.5989364267886625,
+          "interaction": 0.5856595931043542
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.5881519274376417,
+          "global": 0.7103945379321319,
+          "setting_mean": 0.6130243764172336,
+          "additive": 0.5989364267886625,
+          "interaction": 0.5856595931043542
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.7343395691609977,
+          "global": 0.7103945379321319,
+          "setting_mean": 0.7674450262561165,
+          "additive": 0.7524592821517382,
+          "interaction": 0.7502744714276302
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.7159863945578231,
+          "global": 0.7103945379321319,
+          "setting_mean": 0.7674450262561165,
+          "additive": 0.7524592821517382,
+          "interaction": 0.7502744714276302
+        }
+      ]
+    },
+    {
+      "network": "R2",
+      "mae": {
+        "global": 0.058421723952738945,
+        "setting_mean": 0.04405296475315277,
+        "additive": 0.028493296502248727,
+        "interaction": 0.029642801255583922
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7453231292517006,
+          "global": 0.7113691968015275,
+          "setting_mean": 0.7509454439670605,
+          "additive": 0.7300719572579873,
+          "interaction": 0.7385153146322101
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.6846655328798186,
+          "global": 0.7113691968015275,
+          "setting_mean": 0.7509454439670605,
+          "additive": 0.7300719572579873,
+          "interaction": 0.7385153146322101
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.5828373015873016,
+          "global": 0.7113691968015275,
+          "setting_mean": 0.6151353085093687,
+          "additive": 0.595051415611096,
+          "interaction": 0.570896394559452
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.5628543083900227,
+          "global": 0.7113691968015275,
+          "setting_mean": 0.6151353085093687,
+          "additive": 0.595051415611096,
+          "interaction": 0.570896394559452
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.7076955782312925,
+          "global": 0.7113691968015275,
+          "setting_mean": 0.7680268379281537,
+          "additive": 0.7470540407890742,
+          "interaction": 0.7627166690728742
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.7205215419501133,
+          "global": 0.7113691968015275,
+          "setting_mean": 0.7680268379281537,
+          "additive": 0.7470540407890742,
+          "interaction": 0.7627166690728742
+        }
+      ]
+    },
+    {
+      "network": "R3",
+      "mae": {
+        "global": 0.03336155368580185,
+        "setting_mean": 0.03265542328042329,
+        "additive": 0.036936153307165265,
+        "interaction": 0.03762816763471081
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7189625850340136,
+          "global": 0.7083053616183315,
+          "setting_mean": 0.7502237737200144,
+          "additive": 0.7639737110025483,
+          "interaction": 0.7635714295268462
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.7384495464852608,
+          "global": 0.7083053616183315,
+          "setting_mean": 0.7502237737200144,
+          "additive": 0.7639737110025483,
+          "interaction": 0.7635714295268462
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.69359410430839,
+          "global": 0.7083053616183315,
+          "setting_mean": 0.6092798961689939,
+          "additive": 0.6238492746000802,
+          "interaction": 0.6228140281523404
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.6746031746031745,
+          "global": 0.7083053616183315,
+          "setting_mean": 0.6092798961689939,
+          "additive": 0.6238492746000802,
+          "interaction": 0.6228140281523404
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.7646683673469388,
+          "global": 0.7083053616183315,
+          "setting_mean": 0.7654124149659864,
+          "additive": 0.7790740461947647,
+          "interaction": 0.7805171242053637
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.7628968253968254,
+          "global": 0.7083053616183315,
+          "setting_mean": 0.7654124149659864,
+          "additive": 0.7790740461947647,
+          "interaction": 0.7805171242053637
+        }
+      ]
+    },
+    {
+      "network": "R4",
+      "mae": {
+        "global": 0.07297530366922594,
+        "setting_mean": 0.02993408620758244,
+        "additive": 0.03194864436662912,
+        "interaction": 0.037075686624956694
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7423469387755102,
+          "global": 0.7090077624617097,
+          "setting_mean": 0.7501212107650078,
+          "additive": 0.736380598501125,
+          "interaction": 0.7404003491412705
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.7189625850340136,
+          "global": 0.7090077624617097,
+          "setting_mean": 0.7501212107650078,
+          "additive": 0.736380598501125,
+          "interaction": 0.7404003491412705
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.5721371882086169,
+          "global": 0.7090077624617097,
+          "setting_mean": 0.6134793829812627,
+          "additive": 0.6005331999486807,
+          "interaction": 0.6118685629570134
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.6364795918367347,
+          "global": 0.7090077624617097,
+          "setting_mean": 0.6134793829812627,
+          "additive": 0.6005331999486807,
+          "interaction": 0.6118685629570134
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.8071145124716553,
+          "global": 0.7090077624617097,
+          "setting_mean": 0.7634226936388591,
+          "additive": 0.7496047471722214,
+          "interaction": 0.7342236203972387
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.7960600907029477,
+          "global": 0.7090077624617097,
+          "setting_mean": 0.7634226936388591,
+          "additive": 0.7496047471722214,
+          "interaction": 0.7342236203972387
+        }
+      ]
+    },
+    {
+      "network": "R5",
+      "mae": {
+        "global": 0.12289134708464285,
+        "setting_mean": 0.06805083144368858,
+        "additive": 0.06832947164653976,
+        "interaction": 0.06761328328232806
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.796343537414966,
+          "global": 0.7085651877710148,
+          "setting_mean": 0.7484279896168994,
+          "additive": 0.7718414762788596,
+          "interaction": 0.7736256522069891
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.7293083900226758,
+          "global": 0.7085651877710148,
+          "setting_mean": 0.7484279896168994,
+          "additive": 0.7718414762788596,
+          "interaction": 0.7736256522069891
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.5892857142857143,
+          "global": 0.7085651877710148,
+          "setting_mean": 0.6167446145124716,
+          "additive": 0.6409237021924807,
+          "interaction": 0.6389495749401465
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.49525226757369617,
+          "global": 0.7085651877710148,
+          "setting_mean": 0.6167446145124716,
+          "additive": 0.6409237021924807,
+          "interaction": 0.6389495749401465
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.847718253968254,
+          "global": 0.7085651877710148,
+          "setting_mean": 0.7605229591836735,
+          "additive": 0.7838661262551291,
+          "interaction": 0.7840405640954299
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.8656462585034015,
+          "global": 0.7085651877710148,
+          "setting_mean": 0.7605229591836735,
+          "additive": 0.7838661262551291,
+          "interaction": 0.7840405640954299
+        }
+      ]
+    },
+    {
+      "network": "R6",
+      "mae": {
+        "global": 0.07420688792086037,
+        "setting_mean": 0.031224514659665043,
+        "additive": 0.0491204866288202,
+        "interaction": 0.05112494333988773
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7675028344671202,
+          "global": 0.7096710029040856,
+          "setting_mean": 0.747562731232844,
+          "additive": 0.688132857053614,
+          "interaction": 0.687395425576984
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.7910289115646258,
+          "global": 0.7096710029040856,
+          "setting_mean": 0.747562731232844,
+          "additive": 0.688132857053614,
+          "interaction": 0.687395425576984
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.5680272108843537,
+          "global": 0.7096710029040856,
+          "setting_mean": 0.6145889276763337,
+          "additive": 0.5559321570061531,
+          "interaction": 0.5738939624040951
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.5984268707482993,
+          "global": 0.7096710029040856,
+          "setting_mean": 0.6145889276763337,
+          "additive": 0.5559321570061531,
+          "interaction": 0.5738939624040951
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.7421343537414965,
+          "global": 0.7096710029040856,
+          "setting_mean": 0.7668613498030791,
+          "additive": 0.7073192743530919,
+          "interaction": 0.6899482818183188
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.7303713151927438,
+          "global": 0.7096710029040856,
+          "setting_mean": 0.7668613498030791,
+          "additive": 0.7073192743530919,
+          "interaction": 0.6899482818183188
+        }
+      ]
+    },
+    {
+      "network": "R7",
+      "mae": {
+        "global": 0.13678665910808768,
+        "setting_mean": 0.08922914926204402,
+        "additive": 0.08950564641231167,
+        "interaction": 0.08771634742394845
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.6287556689342403,
+          "global": 0.7100458238851096,
+          "setting_mean": 0.7515403091060986,
+          "additive": 0.7628106754633925,
+          "interaction": 0.7653551711007444
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.7786281179138321,
+          "global": 0.7100458238851096,
+          "setting_mean": 0.7515403091060986,
+          "additive": 0.7628106754633925,
+          "interaction": 0.7653551711007444
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.4923469387755102,
+          "global": 0.7100458238851096,
+          "setting_mean": 0.6179623165055496,
+          "additive": 0.6300092990988931,
+          "interaction": 0.6260777322678129
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.5459183673469388,
+          "global": 0.7100458238851096,
+          "setting_mean": 0.6179623165055496,
+          "additive": 0.6300092990988931,
+          "interaction": 0.6260777322678129
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.8866213151927438,
+          "global": 0.7100458238851096,
+          "setting_mean": 0.7606348460436806,
+          "additive": 0.7718523371862213,
+          "interaction": 0.7732886673202307
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.8224914965986395,
+          "global": 0.7100458238851096,
+          "setting_mean": 0.7606348460436806,
+          "additive": 0.7718523371862213,
+          "interaction": 0.7732886673202307
+        }
+      ]
+    },
+    {
+      "network": "R8",
+      "mae": {
+        "global": 0.09120208756017034,
+        "setting_mean": 0.030912474638978355,
+        "additive": 0.04984397158775955,
+        "interaction": 0.04985150537396943
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.8178146258503403,
+          "global": 0.7078279776823009,
+          "setting_mean": 0.7466639067907865,
+          "additive": 0.7233655625488925,
+          "interaction": 0.7250344162384993
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.7748724489795918,
+          "global": 0.7078279776823009,
+          "setting_mean": 0.7466639067907865,
+          "additive": 0.7233655625488925,
+          "interaction": 0.7250344162384993
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.6216695011337867,
+          "global": 0.7078279776823009,
+          "setting_mean": 0.6131176154672396,
+          "additive": 0.5905957031516452,
+          "interaction": 0.5822455847469501
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.6006944444444444,
+          "global": 0.7078279776823009,
+          "setting_mean": 0.6131176154672396,
+          "additive": 0.5905957031516452,
+          "interaction": 0.5822455847469501
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.7996031746031746,
+          "global": 0.7078279776823009,
+          "setting_mean": 0.763702410788877,
+          "additive": 0.7403050054772267,
+          "interaction": 0.7469636688336854
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.7929421768707482,
+          "global": 0.7078279776823009,
+          "setting_mean": 0.763702410788877,
+          "additive": 0.7403050054772267,
+          "interaction": 0.7469636688336854
+        }
+      ]
+    },
+    {
+      "network": "R9",
+      "mae": {
+        "global": 0.12422404390606147,
+        "setting_mean": 0.10757859430321827,
+        "additive": 0.0896423080099187,
+        "interaction": 0.08963592723790305
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.8288690476190476,
+          "global": 0.703787618848709,
+          "setting_mean": 0.7464606456617735,
+          "additive": 0.7641488329619739,
+          "interaction": 0.7617567974227184
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.7715419501133787,
+          "global": 0.703787618848709,
+          "setting_mean": 0.7464606456617735,
+          "additive": 0.7641488329619739,
+          "interaction": 0.7617567974227184
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.7001133786848072,
+          "global": 0.703787618848709,
+          "setting_mean": 0.6095577485380117,
+          "additive": 0.628041882914513,
+          "interaction": 0.6279311225062137
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.6575255102040816,
+          "global": 0.703787618848709,
+          "setting_mean": 0.6095577485380117,
+          "additive": 0.628041882914513,
+          "interaction": 0.6279311225062137
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.9564200680272108,
+          "global": 0.703787618848709,
+          "setting_mean": 0.7553444623463421,
+          "additive": 0.7729809995495391,
+          "interaction": 0.7755029378131408
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.9537273242630385,
+          "global": 0.703787618848709,
+          "setting_mean": 0.7553444623463421,
+          "additive": 0.7729809995495391,
+          "interaction": 0.7755029378131408
+        }
+      ]
+    },
+    {
+      "network": "R10",
+      "mae": {
+        "global": 0.07427609201575365,
+        "setting_mean": 0.03614691490631339,
+        "additive": 0.03489937641723354,
+        "interaction": 0.03489937641723354
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7513463718820862,
+          "global": 0.7076209869912877,
+          "setting_mean": 0.7476037564148467,
+          "additive": 0.7642463590510277,
+          "interaction": 0.7620812590118186
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.8056264172335601,
+          "global": 0.7076209869912877,
+          "setting_mean": 0.7476037564148467,
+          "additive": 0.7642463590510277,
+          "interaction": 0.7620812590118186
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.5994897959183674,
+          "global": 0.7076209869912877,
+          "setting_mean": 0.6114654195011336,
+          "additive": 0.6288995240961153,
+          "interaction": 0.6196450126864511
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.6856575963718821,
+          "global": 0.7076209869912877,
+          "setting_mean": 0.6114654195011336,
+          "additive": 0.6288995240961153,
+          "interaction": 0.6196450126864511
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.7600623582766439,
+          "global": 0.7076209869912877,
+          "setting_mean": 0.7637937850578829,
+          "additive": 0.7803422596205578,
+          "interaction": 0.7917773903353025
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.8290107709750566,
+          "global": 0.7076209869912877,
+          "setting_mean": 0.7637937850578829,
+          "additive": 0.7803422596205578,
+          "interaction": 0.7917773903353025
+        }
+      ]
+    },
+    {
+      "network": "R11",
+      "mae": {
+        "global": 0.07375478212727589,
+        "setting_mean": 0.05734885328400371,
+        "additive": 0.09375322199010287,
+        "interaction": 0.09523706447020053
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.8167517006802721,
+          "global": 0.7109185413931655,
+          "setting_mean": 0.7498247105859889,
+          "additive": 0.8040919656579909,
+          "interaction": 0.7997216730391773
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.6558248299319728,
+          "global": 0.7109185413931655,
+          "setting_mean": 0.7498247105859889,
+          "additive": 0.8040919656579909,
+          "interaction": 0.7997216730391773
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.6013321995464853,
+          "global": 0.7109185413931655,
+          "setting_mean": 0.6134775182002625,
+          "additive": 0.6685374895070653,
+          "interaction": 0.6845405801591804
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.6073554421768707,
+          "global": 0.7109185413931655,
+          "setting_mean": 0.6134775182002625,
+          "additive": 0.6685374895070653,
+          "interaction": 0.6845405801591804
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.6527777777777777,
+          "global": 0.7109185413931655,
+          "setting_mean": 0.7694533953932451,
+          "additive": 0.8236065302047398,
+          "interaction": 0.8120549669929177
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.7212301587301587,
+          "global": 0.7109185413931655,
+          "setting_mean": 0.7694533953932451,
+          "additive": 0.8236065302047398,
+          "interaction": 0.8120549669929177
+        }
+      ]
+    },
+    {
+      "network": "R12",
+      "mae": {
+        "global": 0.0642124905517762,
+        "setting_mean": 0.06607789314556227,
+        "additive": 0.06603587413647627,
+        "interaction": 0.07013759502936161
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.8050595238095237,
+          "global": 0.7098052671360943,
+          "setting_mean": 0.7474340613438358,
+          "additive": 0.7293663670068999,
+          "interaction": 0.727667814021424
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.758361678004535,
+          "global": 0.7098052671360943,
+          "setting_mean": 0.7474340613438358,
+          "additive": 0.7293663670068999,
+          "interaction": 0.727667814021424
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.7042233560090704,
+          "global": 0.7098052671360943,
+          "setting_mean": 0.6128658700322234,
+          "additive": 0.5955805489005874,
+          "interaction": 0.5866740118880568
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.5277069160997733,
+          "global": 0.7098052671360943,
+          "setting_mean": 0.6128658700322234,
+          "additive": 0.5955805489005874,
+          "interaction": 0.5866740118880568
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.6665249433106576,
+          "global": 0.7098052671360943,
+          "setting_mean": 0.7691158700322234,
+          "additive": 0.7509221186680295,
+          "interaction": 0.7615287283612096
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.7203089569160998,
+          "global": 0.7098052671360943,
+          "setting_mean": 0.7691158700322234,
+          "additive": 0.7509221186680295,
+          "interaction": 0.7615287283612096
+        }
+      ]
+    },
+    {
+      "network": "R13",
+      "mae": {
+        "global": 0.06117372631313728,
+        "setting_mean": 0.04123092950630545,
+        "additive": 0.03779859902229834,
+        "interaction": 0.03854619865276774
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.741000566893424,
+          "global": 0.7112280950391852,
+          "setting_mean": 0.7495692355889725,
+          "additive": 0.7459139914971178,
+          "interaction": 0.7400401379967555
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.7412840136054422,
+          "global": 0.7112280950391852,
+          "setting_mean": 0.7495692355889725,
+          "additive": 0.7459139914971178,
+          "interaction": 0.7400401379967555
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.5515164399092971,
+          "global": 0.7112280950391852,
+          "setting_mean": 0.6153012740183792,
+          "additive": 0.6124266576100744,
+          "interaction": 0.5906754368020835
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.5878684807256236,
+          "global": 0.7112280950391852,
+          "setting_mean": 0.6153012740183792,
+          "additive": 0.6124266576100744,
+          "interaction": 0.5906754368020835
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.7059948979591837,
+          "global": 0.7112280950391852,
+          "setting_mean": 0.7688137755102041,
+          "additive": 0.7650466445583423,
+          "interaction": 0.7927102132527486
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.6923185941043084,
+          "global": 0.7112280950391852,
+          "setting_mean": 0.7688137755102041,
+          "additive": 0.7650466445583423,
+          "interaction": 0.7927102132527486
+        }
+      ]
+    },
+    {
+      "network": "R14",
+      "mae": {
+        "global": 0.0853081364124597,
+        "setting_mean": 0.05443357898715042,
+        "additive": 0.05443357898715042,
+        "interaction": 0.05623079014267005
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7292375283446711,
+          "global": 0.70875104427736,
+          "setting_mean": 0.7488643483709274,
+          "additive": 0.7488158392507959,
+          "interaction": 0.7481671230461766
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.7798327664399093,
+          "global": 0.70875104427736,
+          "setting_mean": 0.7488643483709274,
+          "additive": 0.7488158392507959,
+          "interaction": 0.7481671230461766
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.49567743764172334,
+          "global": 0.70875104427736,
+          "setting_mean": 0.6140611946533,
+          "additive": 0.6147964247989685,
+          "interaction": 0.621070479777725
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.6908304988662133,
+          "global": 0.70875104427736,
+          "setting_mean": 0.6140611946533,
+          "additive": 0.6147964247989685,
+          "interaction": 0.621070479777725
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.76296768707483,
+          "global": 0.70875104427736,
+          "setting_mean": 0.763327589807853,
+          "additive": 0.7631949920747161,
+          "interaction": 0.7575760536082711
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.8438208616780044,
+          "global": 0.70875104427736,
+          "setting_mean": 0.763327589807853,
+          "additive": 0.7631949920747161,
+          "interaction": 0.7575760536082711
+        }
+      ]
+    },
+    {
+      "network": "R15",
+      "mae": {
+        "global": 0.030882016549309704,
+        "setting_mean": 0.0364956289533358,
+        "additive": 0.036434192348572224,
+        "interaction": 0.04253440819703791
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7271116780045351,
+          "global": 0.7093459094163982,
+          "setting_mean": 0.7501417233560091,
+          "additive": 0.7500992290847419,
+          "interaction": 0.7568497250941245
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.7334183673469387,
+          "global": 0.7093459094163982,
+          "setting_mean": 0.7501417233560091,
+          "additive": 0.7500992290847419,
+          "interaction": 0.7568497250941245
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.7093962585034013,
+          "global": 0.7093459094163982,
+          "setting_mean": 0.610671022795083,
+          "additive": 0.6114394046898676,
+          "interaction": 0.5995177827829906
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.6059382086167799,
+          "global": 0.7093459094163982,
+          "setting_mean": 0.610671022795083,
+          "additive": 0.6114394046898676,
+          "interaction": 0.5995177827829906
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.7487953514739228,
+          "global": 0.7093459094163982,
+          "setting_mean": 0.7672249820981024,
+          "additive": 0.7670831665550789,
+          "interaction": 0.772212892257304
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.709892290249433,
+          "global": 0.7093459094163982,
+          "setting_mean": 0.7672249820981024,
+          "additive": 0.7670831665550789,
+          "interaction": 0.772212892257304
+        }
+      ]
+    },
+    {
+      "network": "R16",
+      "mae": {
+        "global": 0.07707844346315522,
+        "setting_mean": 0.05042057027489355,
+        "additive": 0.04655612244897959,
+        "interaction": 0.049994702482744215
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7322137188208617,
+          "global": 0.7080430490909815,
+          "setting_mean": 0.7486853293949159,
+          "additive": 0.7624959306736628,
+          "interaction": 0.7560561364767344
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.7836592970521542,
+          "global": 0.7080430490909815,
+          "setting_mean": 0.7486853293949159,
+          "additive": 0.7624959306736628,
+          "interaction": 0.7560561364767344
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.7358985260770975,
+          "global": 0.7080430490909815,
+          "setting_mean": 0.6115978189521423,
+          "additive": 0.6262054406404401,
+          "interaction": 0.6451478865080315
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.5442176870748299,
+          "global": 0.7080430490909815,
+          "setting_mean": 0.6115978189521423,
+          "additive": 0.6262054406404401,
+          "interaction": 0.6451478865080315
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.7754393424036281,
+          "global": 0.7080430490909815,
+          "setting_mean": 0.7638459989258862,
+          "additive": 0.7775684567771275,
+          "interaction": 0.7651236023023342
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.8116496598639455,
+          "global": 0.7080430490909815,
+          "setting_mean": 0.7638459989258862,
+          "additive": 0.7775684567771275,
+          "interaction": 0.7651236023023342
+        }
+      ]
+    },
+    {
+      "network": "R17",
+      "mae": {
+        "global": 0.070046768707483,
+        "setting_mean": 0.10558079225842389,
+        "additive": 0.10321331231982202,
+        "interaction": 0.10461964168620595
+      },
+      "actual_trough": false,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7230725623582765,
+          "global": 0.7119118480725624,
+          "setting_mean": 0.7513407775390859,
+          "additive": 0.7452031884228421,
+          "interaction": 0.738802633885852
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.6918934240362812,
+          "global": 0.7119118480725624,
+          "setting_mean": 0.7513407775390859,
+          "additive": 0.7452031884228421,
+          "interaction": 0.738802633885852
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.6242913832199546,
+          "global": 0.7119118480725624,
+          "setting_mean": 0.6092202231769901,
+          "additive": 0.6039089163535492,
+          "interaction": 0.6018365083608676
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.7461734693877551,
+          "global": 0.7119118480725624,
+          "setting_mean": 0.6092202231769901,
+          "additive": 0.6039089163535492,
+          "interaction": 0.6018365083608676
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.5824121315192743,
+          "global": 0.7119118480725624,
+          "setting_mean": 0.7751745435016112,
+          "additive": 0.7688983859786085,
+          "interaction": 0.7774455206220687
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.5741921768707483,
+          "global": 0.7119118480725624,
+          "setting_mean": 0.7751745435016112,
+          "additive": 0.7688983859786085,
+          "interaction": 0.7774455206220687
+        }
+      ]
+    },
+    {
+      "network": "R18",
+      "mae": {
+        "global": 0.07232967504740685,
+        "setting_mean": 0.05537840136054419,
+        "additive": 0.05537840136054419,
+        "interaction": 0.05613787089765596
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7903911564625851,
+          "global": 0.7085707821140153,
+          "setting_mean": 0.7502032611290129,
+          "additive": 0.7675565578865753,
+          "interaction": 0.7663899623915787
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.6678004535147393,
+          "global": 0.7085707821140153,
+          "setting_mean": 0.7502032611290129,
+          "additive": 0.7675565578865753,
+          "interaction": 0.7663899623915787
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.5680980725623583,
+          "global": 0.7085707821140153,
+          "setting_mean": 0.6116127372001433,
+          "additive": 0.6297717928177569,
+          "interaction": 0.655053092361493
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.7114512471655328,
+          "global": 0.7085707821140153,
+          "setting_mean": 0.6116127372001433,
+          "additive": 0.6297717928177569,
+          "interaction": 0.655053092361493
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.7594246031746033,
+          "global": 0.7085707821140153,
+          "setting_mean": 0.7638963480128894,
+          "additive": 0.7811700338001966,
+          "interaction": 0.7571461945632679
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.8257511337868482,
+          "global": 0.7085707821140153,
+          "setting_mean": 0.7638963480128894,
+          "additive": 0.7811700338001966,
+          "interaction": 0.7571461945632679
+        }
+      ]
+    },
+    {
+      "network": "R19",
+      "mae": {
+        "global": 0.072998509832783,
+        "setting_mean": 0.030004326291920253,
+        "additive": 0.02928783155605948,
+        "interaction": 0.0315894820963493
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7591411564625851,
+          "global": 0.7088672822930342,
+          "setting_mean": 0.7471468850698174,
+          "additive": 0.7492963692773997,
+          "interaction": 0.7423914176565303
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.8151927437641723,
+          "global": 0.7088672822930342,
+          "setting_mean": 0.7471468850698174,
+          "additive": 0.7492963692773997,
+          "interaction": 0.7423914176565303
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.5780895691609977,
+          "global": 0.7088672822930342,
+          "setting_mean": 0.6132667979472491,
+          "additive": 0.6161946547543812,
+          "interaction": 0.6289094042857366
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.6386054421768708,
+          "global": 0.7088672822930342,
+          "setting_mean": 0.6132667979472491,
+          "additive": 0.6161946547543812,
+          "interaction": 0.6289094042857366
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.7293083900226758,
+          "global": 0.7088672822930342,
+          "setting_mean": 0.7661881638620361,
+          "additive": 0.7682269429603613,
+          "interaction": 0.7624533509094588
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.7687783446712018,
+          "global": 0.7088672822930342,
+          "setting_mean": 0.7661881638620361,
+          "additive": 0.7682269429603613,
+          "interaction": 0.7624533509094588
+        }
+      ]
+    },
+    {
+      "network": "R20",
+      "mae": {
+        "global": 0.07387205613239446,
+        "setting_mean": 0.03306008075744917,
+        "additive": 0.032431027966742264,
+        "interaction": 0.032431027966742264
+      },
+      "actual_trough": true,
+      "predicted_trough": {
+        "global": false,
+        "setting_mean": true,
+        "additive": true,
+        "interaction": true
+      },
+      "predictions": [
+        {
+          "setting": 5,
+          "repeat": 1,
+          "actual": 0.7609835600907031,
+          "global": 0.7092936955483949,
+          "setting_mean": 0.7494834556629669,
+          "additive": 0.7554856337966958,
+          "interaction": 0.7561128467864269
+        },
+        {
+          "setting": 5,
+          "repeat": 3,
+          "actual": 0.7245606575963719,
+          "global": 0.7092936955483949,
+          "setting_mean": 0.7494834556629669,
+          "additive": 0.7554856337966958,
+          "interaction": 0.7561128467864269
+        },
+        {
+          "setting": 20,
+          "repeat": 1,
+          "actual": 0.5321003401360545,
+          "global": 0.7092936955483949,
+          "setting_mean": 0.6139866034132953,
+          "additive": 0.6207765539438242,
+          "interaction": 0.6067662926219763
+        },
+        {
+          "setting": 20,
+          "repeat": 3,
+          "actual": 0.6572420634920635,
+          "global": 0.7092936955483949,
+          "setting_mean": 0.6139866034132953,
+          "additive": 0.6207765539438242,
+          "interaction": 0.6067662926219763
+        },
+        {
+          "setting": 95,
+          "repeat": 1,
+          "actual": 0.7662981859410432,
+          "global": 0.7092936955483949,
+          "setting_mean": 0.7644110275689224,
+          "additive": 0.7703264174938955,
+          "interaction": 0.7837168149688324
+        },
+        {
+          "setting": 95,
+          "repeat": 3,
+          "actual": 0.7993197278911565,
+          "global": 0.7092936955483949,
+          "setting_mean": 0.7644110275689224,
+          "additive": 0.7703264174938955,
+          "interaction": 0.7837168149688324
+        }
+      ]
+    }
+  ]
+}
