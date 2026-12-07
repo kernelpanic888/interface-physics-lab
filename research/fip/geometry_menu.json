@@ -1,0 +1,34 @@
+{
+  "strict": {
+    "words": [
+      "xy",
+      "yx"
+    ],
+    "length": 2,
+    "x_counts": [
+      1,
+      1
+    ],
+    "nominal": 0.5,
+    "common_angle_slope": 0.0,
+    "contrast_tilt_slope": 0.0,
+    "shared_words": 310,
+    "matched_pairs": 119
+  },
+  "relaxed": {
+    "words": [
+      "xx",
+      "yy"
+    ],
+    "length": 2,
+    "x_counts": [
+      2,
+      0
+    ],
+    "nominal": 0.0,
+    "common_angle_slope": 0.0,
+    "contrast_tilt_slope": 0.0,
+    "shared_words": 310,
+    "matched_pairs": 518
+  }
+}
