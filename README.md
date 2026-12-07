@@ -14,7 +14,7 @@ TMI · Experimental Interface Physics Laboratory
 - [The Interface Principle](https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-principle/): conditional prediction, FIP through 118.
 - [Explicit bilingual research bridge and evidence boundaries](research/THREE-READER-BRIDGE.md).
 
-Latest cumulative archive: [concept DOI 10.5281/zenodo.24764727](https://doi.org/10.5281/zenodo.24764727).
+Latest cumulative archive: [v0.16.0 DOI 10.5281/zenodo.24943791](https://doi.org/10.5281/zenodo.24943791); [concept DOI 10.5281/zenodo.24764727](https://doi.org/10.5281/zenodo.24764727).
 
 ## Research status · Paused pending new experimental data
 

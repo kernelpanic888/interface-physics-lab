@@ -1,0 +1,15 @@
+{
+  "version": "0.16.0",
+  "doi": "10.5281/zenodo.24943791",
+  "concept_doi": "10.5281/zenodo.24764727",
+  "verified_tag": "v0.16.0",
+  "commit": "4712a2cd1810a3656aaea07ec0c005079e40182d",
+  "archive_files": [
+    {
+      "key": "kernelpanic888/interface-physics-lab-v0.16.0.zip",
+      "size": 1192366109,
+      "checksum": "md5:b00ee2b78188f46806a2cb5cecbfe51a"
+    }
+  ],
+  "verification": "Public Zenodo API metadata, visible archive listing; full ZIP bytes not downloaded or checksum-recomputed in this check."
+}
